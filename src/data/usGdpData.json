@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T11:11:55+00:00",
+  "generatedAt": "2026-12-07T02:33:01+00:00",
   "source": "iFinD EDB",
   "sourceProviders": [
     "iFinD EDB"
@@ -152,7 +152,7 @@
       "id": "real-gdp",
       "label": "头条增长",
       "title": "实际GDP环比折年",
-      "value": 3.4,
+      "value": 4.3,
       "unit": "%",
       "observation": "20260930",
       "source": "iFinD EDB"
@@ -161,7 +161,7 @@
       "id": "pdfp",
       "label": "私人内需",
       "title": "PDFP环比折年",
-      "value": 4.9,
+      "value": 5.8,
       "unit": "%",
       "observation": "20260930",
       "source": "iFinD EDB"
@@ -170,9 +170,9 @@
       "id": "gdo",
       "label": "双核算均值",
       "title": "GDP/GDI均值环比折年",
-      "value": 2.4328466744491406,
+      "value": 4.3534339790700205,
       "unit": "%",
-      "observation": "20260630",
+      "observation": "20260930",
       "source": "iFinD EDB"
     },
     {
@@ -188,9 +188,9 @@
       "id": "wei",
       "label": "周度温度计",
       "title": "WEI经济活动指数",
-      "value": 3.47,
+      "value": 3.75,
       "unit": "原始值",
-      "observation": "20261030",
+      "observation": "20261127",
       "source": "iFinD EDB"
     }
   ],
@@ -851,12 +851,12 @@
                 24125.479,
                 24274.383,
                 24408.011,
-                24611.077
+                24665.201
               ],
               "color": "#1859b8",
               "unit": "十亿美元",
               "frequency": "季",
-              "latestValue": 24611.077,
+              "latestValue": 24665.201,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -1910,7 +1910,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261130"
               ],
               "values": [
                 1.2417,
@@ -2833,13 +2834,14 @@
                 0.6167,
                 0.4333,
                 0.2833,
-                0.125
+                0.125,
+                -0.05
               ],
               "color": "#1859b8",
               "unit": "%",
               "frequency": "月",
-              "latestValue": 0.125,
-              "latestObservation": "20260930",
+              "latestValue": -0.05,
+              "latestObservation": "20261130",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -2847,7 +2849,7 @@
                 "name": "美国:劳动力人数:16岁及以上:季调:当月同比",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261130"
               },
               "transformLabel": "12个月移动平均"
             },
@@ -4221,12 +4223,12 @@
                 0.2,
                 2.5,
                 2.2,
-                3.4
+                4.3
               ],
               "color": "#17233b",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 3.4,
+              "latestValue": 4.3,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -4879,12 +4881,12 @@
                 0.3,
                 2.3,
                 2.8,
-                1.7
+                2.6
               ],
               "color": "#2f7fa3",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 1.7,
+              "latestValue": 2.6,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -5537,12 +5539,12 @@
                 0.5,
                 2.3,
                 3.8,
-                5.0
+                5.8
               ],
               "color": "#855c9c",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 5.0,
+              "latestValue": 5.8,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -6195,12 +6197,12 @@
                 1.8,
                 1.8,
                 4.6,
-                4.9
+                5.8
               ],
               "color": "#2f8a7a",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 4.9,
+              "latestValue": 5.8,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -6870,12 +6872,12 @@
                 1.28,
                 0.49,
                 2.51,
-                2.52
+                2.78
               ],
               "color": "#1859b8",
               "unit": "百分点",
               "frequency": "季",
-              "latestValue": 2.52,
+              "latestValue": 2.78,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -7529,12 +7531,12 @@
                 0.19,
                 1.25,
                 0.82,
-                3.27
+                3.74
               ],
               "color": "#c94c4c",
               "unit": "百分点",
               "frequency": "季",
-              "latestValue": 3.27,
+              "latestValue": 3.74,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -8188,12 +8190,12 @@
                 -1.01,
                 0.8,
                 -0.01,
-                0.9
+                0.97
               ],
               "color": "#8a9096",
               "unit": "百分点",
               "frequency": "季",
-              "latestValue": 0.9,
+              "latestValue": 0.97,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -8847,12 +8849,12 @@
                 -0.25,
                 -0.04,
                 -1.1,
-                -3.32
+                -3.21
               ],
               "color": "#a56a12",
               "unit": "百分点",
               "frequency": "季",
-              "latestValue": -3.32,
+              "latestValue": -3.21,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -9513,12 +9515,12 @@
               0.2,
               2.5,
               2.2,
-              3.4
+              4.3
             ],
             "color": "#17233b",
             "unit": "%",
             "frequency": "季",
-            "latestValue": 3.4,
+            "latestValue": 4.3,
             "latestObservation": "20260930",
             "source": {
               "provider": "iFinD EDB",
@@ -10181,12 +10183,12 @@
                 2.046,
                 2.6392,
                 2.1916,
-                2.0657
+                2.2902
               ],
               "color": "#1859b8",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 2.0657,
+              "latestValue": 2.2902,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -10516,7 +10518,8 @@
                 "20250930",
                 "20251231",
                 "20260331",
-                "20260630"
+                "20260630",
+                "20260930"
               ],
               "values": [
                 3.6616,
@@ -10832,13 +10835,14 @@
                 3.1288,
                 2.7222,
                 2.9931,
-                2.7456
+                2.6483,
+                2.8648
               ],
               "color": "#c94c4c",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 2.7456,
-              "latestObservation": "20260630",
+              "latestValue": 2.8648,
+              "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国经济分析局",
@@ -10846,7 +10850,7 @@
                 "name": "美国:不变价:GDI:折年数:季调:当季值",
                 "rawUnit": "百万美元",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260630"
+                "latestObservation": "20260930"
               },
               "transformLabel": "百万美元转十亿美元后计算4季同比"
             },
@@ -11167,7 +11171,8 @@
                 "20250930",
                 "20251231",
                 "20260331",
-                "20260630"
+                "20260630",
+                "20260930"
               ],
               "values": [
                 3.1332,
@@ -11483,13 +11488,14 @@
                 2.864,
                 2.3838,
                 2.8163,
-                2.4686
+                2.42,
+                2.5775
               ],
               "color": "#8a9096",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 2.4686,
-              "latestObservation": "20260630",
+              "latestValue": 2.5775,
+              "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国经济分析局",
@@ -11497,7 +11503,7 @@
                 "name": "美国:不变价:GDP和GDI均值:折年数:季调:当季值",
                 "rawUnit": "百万美元",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260630"
+                "latestObservation": "20260930"
               },
               "transformLabel": "BEA官方简单均值水平计算4季同比"
             }
@@ -12153,12 +12159,12 @@
                 5.1219,
                 5.748,
                 6.3103,
-                5.8676
+                6.0157
               ],
               "color": "#c94c4c",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 5.8676,
+              "latestValue": 6.0157,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -12806,12 +12812,12 @@
                 2.046,
                 2.6392,
                 2.1916,
-                2.0657
+                2.2902
               ],
               "color": "#1859b8",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 2.0657,
+              "latestValue": 2.2902,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -13459,12 +13465,12 @@
                 3.0143,
                 3.0288,
                 4.0298,
-                3.7252
+                3.6424
               ],
               "color": "#ba7a2e",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 3.7252,
+              "latestValue": 3.6424,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -14486,7 +14492,11 @@
                 "20261009",
                 "20261016",
                 "20261023",
-                "20261030"
+                "20261030",
+                "20261106",
+                "20261113",
+                "20261120",
+                "20261127"
               ],
               "values": [
                 1.42,
@@ -15471,13 +15481,17 @@
                 3.03,
                 3.26,
                 2.95,
-                3.47
+                3.48,
+                2.91,
+                3.21,
+                3.52,
+                3.75
               ],
               "color": "#1859b8",
               "unit": "",
               "frequency": "周",
-              "latestValue": 3.47,
-              "latestObservation": "20261030",
+              "latestValue": 3.75,
+              "latestObservation": "20261127",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "达拉斯联储",
@@ -15485,7 +15499,7 @@
                 "name": "美国:经济活动指数",
                 "rawUnit": "",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261030"
+                "latestObservation": "20261127"
               },
               "transformLabel": "iFinD单位字段为空；对应Dallas Fed Weekly Economic Index"
             },
@@ -16124,12 +16138,12 @@
                 2.046,
                 2.6392,
                 2.1916,
-                2.0657
+                2.2902
               ],
               "color": "#1859b8",
               "unit": "%",
               "frequency": "季",
-              "latestValue": 2.0657,
+              "latestValue": 2.2902,
               "latestObservation": "20260930",
               "source": {
                 "provider": "iFinD EDB",
@@ -17216,7 +17230,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 19.9732,
@@ -18271,14 +18286,15 @@
                 106.0581,
                 106.0514,
                 106.1756,
-                106.2156,
-                106.3258
+                106.1776,
+                106.2737,
+                106.2697
               ],
               "color": "#1859b8",
               "unit": "指数",
               "frequency": "月",
-              "latestValue": 106.3258,
-              "latestObservation": "20261031",
+              "latestValue": 106.2697,
+              "latestObservation": "20261130",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -18286,7 +18302,7 @@
                 "name": "美国:非农就业人数:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "2021-12=100"
             },
@@ -19238,7 +19254,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 37.189,
@@ -20185,13 +20202,14 @@
                 103.877,
                 104.2415,
                 104.5016,
-                104.7981
+                104.7981,
+                104.8122
               ],
               "color": "#2f7fa3",
               "unit": "指数",
               "frequency": "月",
-              "latestValue": 104.7981,
-              "latestObservation": "20261031",
+              "latestValue": 104.8122,
+              "latestObservation": "20261130",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -20199,7 +20217,7 @@
                 "name": "美国:就业人数:16岁及以上:季调:当月值",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "2021-12=100"
             },
@@ -20503,7 +20521,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261031"
               ],
               "values": [
                 59.7805,
@@ -20800,15 +20819,16 @@
                 111.0547,
                 111.4343,
                 111.895,
-                112.0822,
-                112.698,
-                112.7154
+                112.0913,
+                112.7952,
+                112.9225,
+                112.8839
               ],
               "color": "#ba7a2e",
               "unit": "指数",
               "frequency": "月",
-              "latestValue": 112.7154,
-              "latestObservation": "20260930",
+              "latestValue": 112.8839,
+              "latestObservation": "20261031",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国经济分析局",
@@ -20816,7 +20836,7 @@
                 "name": "美国:2017价:个人消费支出:折年数:季调:当月值",
                 "rawUnit": "百万美元",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261031"
               },
               "transformLabel": "2021-12=100"
             },
@@ -22116,7 +22136,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261031"
               ],
               "values": [
                 4.8462,
@@ -23407,17 +23428,18 @@
                 101.3251,
                 101.1544,
                 101.9928,
-                102.1384,
-                102.3748,
-                102.613,
-                102.6785,
-                103.3588
+                102.1078,
+                102.3811,
+                102.5801,
+                102.5084,
+                103.2546,
+                102.8067
               ],
               "color": "#6f7883",
               "unit": "指数",
               "frequency": "月",
-              "latestValue": 103.3588,
-              "latestObservation": "20260930",
+              "latestValue": 102.8067,
+              "latestObservation": "20261031",
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美联储",
@@ -23425,7 +23447,7 @@
                 "name": "美国:工业生产指数:季调:当月值",
                 "rawUnit": "2017年=100",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261031"
               },
               "transformLabel": "2021-12=100"
             }
@@ -23528,7 +23550,8 @@
       "potential_gdp": [],
       "potential_growth": [],
       "labor_force_yoy": [
-        "202510"
+        "202510",
+        "202610"
       ],
       "productivity_yoy": [],
       "nominal_consumption": [],
@@ -23554,14 +23577,14 @@
     },
     "accountingChecks": {
       "latestContributionPeriod": "20260930",
-      "latestContributionResidualPp": -0.03,
+      "latestContributionResidualPp": -0.02,
       "latestContributionTolerancePp": 0.07,
       "headlineResolutionPp": 0.1,
       "componentResolutionPp": 0.01,
       "contributionRoundingMethod": "头条0.1个百分点、四项贡献各0.01个百分点；最大舍入残差=0.1/2+4×0.01/2=0.07个百分点，不修改原值。",
       "latestDeflatorPeriod": "20260930",
-      "latestDeflatorIdentityResidual": -0.000257,
-      "latestGdpGdiMeanPeriod": "20260630",
+      "latestDeflatorIdentityResidual": -0.000403,
+      "latestGdpGdiMeanPeriod": "20260930",
       "latestGdpGdiMeanResidualBillion": 0.0
     },
     "note": "所有可更新时序均来自iFinD EDB并逐条核验指标码、名称、单位、频率与量级；异频序列保留各自观测日期。"
@@ -23571,6 +23594,6 @@
     "PPT用于定义研究顺序和解释；除明确标注的2022 vintage案例外，页面时序数值均由iFinD EDB重新提取。"
   ],
   "rawSnapshots": {
-    "ifind": "data/raw/daily-refresh/20261112-manual/gdp/20261112T111155+0000_ifind_gdp.json"
+    "ifind": "data/raw/daily-refresh/20261207-attempt-02/gdp/20261207T023301+0000_ifind_gdp.json"
   }
 }

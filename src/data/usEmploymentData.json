@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-12T11:12:52+00:00",
+  "generatedAt": "2026-12-07T02:33:03+00:00",
   "source": "iFinD EDB",
   "sourceProviders": [
     "iFinD EDB",
@@ -166,36 +166,36 @@
       "id": "payroll-momentum",
       "label": "CES趋势",
       "title": "新增非农3个月均值",
-      "value": 137.0,
+      "value": 47.0,
       "unit": "千人",
-      "observation": "20261031",
+      "observation": "20261130",
       "source": "iFinD EDB"
     },
     {
       "id": "unemployment",
       "label": "CPS结果",
       "title": "U3失业率",
-      "value": 4.1,
+      "value": 4.0,
       "unit": "%",
-      "observation": "20261031",
+      "observation": "20261130",
       "source": "iFinD EDB"
     },
     {
       "id": "vu",
       "label": "供需紧度",
       "title": "V/U",
-      "value": 1.0582,
+      "value": 1.0949,
       "unit": "倍",
-      "observation": "20260901",
+      "observation": "20261001",
       "source": "iFinD EDB"
     },
     {
       "id": "claims",
       "label": "周频哨兵",
       "title": "初请4周均值",
-      "value": 19.475,
+      "value": 19.4,
       "unit": "万人",
-      "observation": "20261030",
+      "observation": "20261127",
       "source": "iFinD EDB"
     },
     {
@@ -1279,7 +1279,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 177.0,
@@ -2333,13 +2334,14 @@
                 31.0,
                 -10.0,
                 186.0,
-                60.0,
-                165.0
+                3.0,
+                144.0,
+                -6.0
               ],
               "color": "#17233b",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 165.0,
+              "latestObservation": "20261130",
+              "latestValue": -6.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -2347,7 +2349,7 @@
                 "name": "美国:新增非农就业人数:当月值:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -3413,7 +3415,8 @@
               "20260731",
               "20260831",
               "20260930",
-              "20261031"
+              "20261031",
+              "20261130"
             ],
             "values": [
               57.0,
@@ -4465,13 +4468,14 @@
               80.6667,
               28.0,
               69.0,
-              78.6667,
-              137.0
+              59.6667,
+              111.0,
+              47.0
             ],
             "color": "#111418",
             "frequency": "月",
-            "latestObservation": "20261031",
-            "latestValue": 137.0,
+            "latestObservation": "20261130",
+            "latestValue": 47.0,
             "source": {
               "provider": "iFinD EDB",
               "institution": "美国劳工局",
@@ -4479,7 +4483,7 @@
               "name": "美国:新增非农就业人数:当月值:季调",
               "rawUnit": "千人",
               "url": "https://ft.51ifind.com",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             },
             "transformLabel": "由iFinD月度新增非农计算后向3个月移动平均"
           }
@@ -5539,7 +5543,8 @@
                 "20260701",
                 "20260801",
                 "20260901",
-                "20261001"
+                "20261001",
+                "20261101"
               ],
               "values": [
                 72.9167,
@@ -6583,12 +6588,13 @@
                 6.25,
                 12.5,
                 13.8333,
-                16.75
+                16.9167,
+                16.5833
               ],
               "color": "#a56a12",
               "frequency": "月",
-              "latestObservation": "20261001",
-              "latestValue": 16.75,
+              "latestObservation": "20261101",
+              "latestValue": 16.5833,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -6596,7 +6602,7 @@
                 "name": "美国:新增非农就业人数:私营:生产:采矿和伐木业:当月值:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261001"
+                "latestObservation": "20261101"
               },
               "transformLabel": "采矿与伐木+建筑+制造业新增就业之和，再计算12个月移动平均"
             },
@@ -7646,7 +7652,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 140.0,
@@ -8689,13 +8696,14 @@
                 34.5,
                 28.3333,
                 49.6667,
-                48.3333,
-                73.75
+                43.5833,
+                67.25,
+                63.3333
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 73.75,
+              "latestObservation": "20261130",
+              "latestValue": 63.3333,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -8703,7 +8711,7 @@
                 "name": "美国:新增非农就业人数:当月值:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "新增非农后向12个月移动平均"
             }
@@ -9170,7 +9178,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 1160.2,
@@ -9613,13 +9622,14 @@
                 2507.5,
                 2497.5,
                 2513.0,
-                2507.4,
-                2526.0
+                2494.7,
+                2498.8,
+                2510.1
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 2526.0,
+              "latestObservation": "20261130",
+              "latestValue": 2510.1,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -9627,7 +9637,7 @@
                 "name": "美国:非农企业:就业人数:私营部门:服务生产:专业和商务服务:行政和支持服务以及废物管理和补救服务:临时帮助服务:季调:当月值",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -9899,7 +9909,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 39.8,
@@ -10149,11 +10160,12 @@
                 40.4,
                 40.6,
                 40.5,
+                40.5,
                 40.5
               ],
               "color": "#a56a12",
               "frequency": "月",
-              "latestObservation": "20261031",
+              "latestObservation": "20261130",
               "latestValue": 40.5,
               "source": {
                 "provider": "iFinD EDB",
@@ -10162,7 +10174,7 @@
                 "name": "美国:平均每周工时:非农就业员工:私营企业:生产:制造业:季调:当月值",
                 "rawUnit": "小时",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -10417,7 +10429,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 34.2,
@@ -10667,11 +10680,12 @@
                 34.3,
                 34.4,
                 34.4,
+                34.4,
                 34.4
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
+              "latestObservation": "20261130",
               "latestValue": 34.4,
               "source": {
                 "provider": "iFinD EDB",
@@ -10680,7 +10694,7 @@
                 "name": "美国:平均每周工时:非农就业员工:私营企业:季调:当月值",
                 "rawUnit": "小时",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -11134,7 +11148,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 40.6,
@@ -11565,13 +11580,14 @@
                 53.6,
                 54.4,
                 59.4,
-                54.2,
-                57.6
+                51.6,
+                57.0,
+                56.8
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 57.6,
+              "latestObservation": "20261130",
+              "latestValue": 56.8,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -11579,7 +11595,7 @@
                 "name": "美国:就业扩散指数:私营企业:1个月跨度:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -12016,7 +12032,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 38.6,
@@ -12447,13 +12464,14 @@
                 57.0,
                 54.2,
                 55.2,
-                58.6,
-                60.4
+                57.8,
+                59.0,
+                55.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 60.4,
+              "latestObservation": "20261130",
+              "latestValue": 55.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -12461,7 +12479,7 @@
                 "name": "美国:就业扩散指数:私营企业:3个月跨度:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -13431,7 +13449,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 0.5,
@@ -14378,12 +14397,13 @@
                 1.7,
                 1.8,
                 1.8,
-                1.9
+                1.9,
+                1.8
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 1.9,
+              "latestObservation": "20261130",
+              "latestValue": 1.8,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -14391,7 +14411,7 @@
                 "name": "美国:失业率:U1:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -15343,7 +15363,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 3.4,
@@ -16290,12 +16311,13 @@
                 4.1,
                 4.1,
                 4.2,
-                4.1
+                4.1,
+                4.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.1,
+              "latestObservation": "20261130",
+              "latestValue": 4.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -16303,7 +16325,7 @@
                 "name": "美国:失业率:U3:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -16703,7 +16725,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 7.0,
@@ -17098,12 +17121,13 @@
                 4.4,
                 4.4,
                 4.4,
-                4.4
+                4.4,
+                4.2
               ],
               "color": "#8a9096",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.4,
+              "latestObservation": "20261130",
+              "latestValue": 4.2,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -17111,7 +17135,7 @@
                 "name": "美国:失业率:U4:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -17511,7 +17535,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 8.0,
@@ -17906,12 +17931,13 @@
                 5.1,
                 5.1,
                 5.0,
-                5.1
+                5.1,
+                4.9
               ],
               "color": "#6f7883",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 5.1,
+              "latestObservation": "20261130",
+              "latestValue": 4.9,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -17919,7 +17945,7 @@
                 "name": "美国:失业率:U5:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -18319,7 +18345,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 11.7,
@@ -18714,12 +18741,13 @@
                 7.9,
                 7.7,
                 7.6,
-                7.9
+                7.9,
+                7.5
               ],
               "color": "#a56a12",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 7.9,
+              "latestObservation": "20261130",
+              "latestValue": 7.5,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -18727,7 +18755,7 @@
                 "name": "美国:失业率:U6:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -19696,7 +19724,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 3.4,
@@ -20643,12 +20672,13 @@
                 4.1,
                 4.1,
                 4.2,
-                4.1
+                4.1,
+                4.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.1,
+              "latestObservation": "20261130",
+              "latestValue": 4.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -20656,7 +20686,7 @@
                 "name": "美国:失业率:U3:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -21608,7 +21638,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 6.4,
@@ -22555,12 +22586,13 @@
                 25.5,
                 27.0,
                 27.1,
-                27.6
+                27.6,
+                28.0
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 27.6,
+              "latestObservation": "20261130",
+              "latestValue": 28.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -22568,7 +22600,7 @@
                 "name": "美国:失业人数占比:27周及以上:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -23538,7 +23570,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 58.6,
@@ -24485,12 +24518,13 @@
                 61.4,
                 61.6,
                 61.8,
-                61.9
+                61.9,
+                61.8
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 61.9,
+              "latestObservation": "20261130",
+              "latestValue": 61.8,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -24498,7 +24532,7 @@
                 "name": "美国:劳动力参与率:16岁及以上:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -24572,7 +24606,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 81.2,
@@ -24641,12 +24676,13 @@
                 83.4,
                 83.4,
                 83.7,
-                83.7
+                83.7,
+                83.5
               ],
               "color": "#2f8a7a",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 83.7,
+              "latestObservation": "20261130",
+              "latestValue": 83.5,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -24654,7 +24690,7 @@
                 "name": "美国:劳动力参与率:25至54岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -25336,7 +25372,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 11.2,
@@ -25995,12 +26032,13 @@
                 6.3,
                 6.0,
                 7.0,
-                6.6
+                6.6,
+                6.4
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 6.6,
+              "latestObservation": "20261130",
+              "latestValue": 6.4,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -26008,7 +26046,7 @@
                 "name": "美国:失业率:黑人或非洲裔:16岁及以上:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -26658,7 +26696,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 7.3,
@@ -27303,12 +27342,13 @@
                 4.6,
                 4.8,
                 4.7,
-                4.7
+                4.7,
+                4.5
               ],
               "color": "#a56a12",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.7,
+              "latestObservation": "20261130",
+              "latestValue": 4.5,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -27316,7 +27356,7 @@
                 "name": "美国:失业率:西班牙或拉丁美洲裔:16岁及以上:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -28268,7 +28308,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 3.4,
@@ -29215,12 +29256,13 @@
                 4.1,
                 4.1,
                 4.2,
-                4.1
+                4.1,
+                4.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.1,
+              "latestObservation": "20261130",
+              "latestValue": 4.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -29228,7 +29270,7 @@
                 "name": "美国:失业率:U3:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -30108,7 +30150,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 4.5,
@@ -30983,12 +31026,13 @@
                 3.6,
                 3.7,
                 3.6,
-                3.7
+                3.7,
+                3.5
               ],
               "color": "#8a9096",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 3.7,
+              "latestObservation": "20261130",
+              "latestValue": 3.5,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -30996,7 +31040,7 @@
                 "name": "美国:失业率:白人:16岁及以上:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -31965,7 +32009,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 8.5,
@@ -32912,12 +32957,13 @@
                 12.1,
                 14.1,
                 14.5,
-                13.9
+                13.9,
+                13.5
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 13.9,
+              "latestObservation": "20261130",
+              "latestValue": 13.5,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -32925,7 +32971,7 @@
                 "name": "美国:失业率:16至19岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -33877,7 +33923,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 5.8,
@@ -34824,12 +34871,13 @@
                 7.1,
                 7.1,
                 8.0,
-                7.5
+                7.5,
+                7.7
               ],
               "color": "#a56a12",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 7.5,
+              "latestObservation": "20261130",
+              "latestValue": 7.7,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -34837,7 +34885,7 @@
                 "name": "美国:失业率:20-24岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -35789,7 +35837,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 2.5,
@@ -36736,12 +36785,13 @@
                 3.6,
                 3.6,
                 3.6,
-                3.6
+                3.6,
+                3.4
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 3.6,
+              "latestObservation": "20261130",
+              "latestValue": 3.4,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -36749,7 +36799,7 @@
                 "name": "美国:失业率:25-54岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -37701,7 +37751,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 2.3,
@@ -38648,12 +38699,13 @@
                 3.9,
                 3.9,
                 3.7,
-                3.7
+                3.7,
+                3.4
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 3.7,
+              "latestObservation": "20261130",
+              "latestValue": 3.4,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -38661,7 +38713,7 @@
                 "name": "美国:失业率:男性:25-54岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -39613,7 +39665,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 2.8,
@@ -40560,11 +40613,12 @@
                 3.3,
                 3.3,
                 3.4,
+                3.4,
                 3.4
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
+              "latestObservation": "20261130",
               "latestValue": 3.4,
               "source": {
                 "provider": "iFinD EDB",
@@ -40573,7 +40627,7 @@
                 "name": "美国:失业率:女性:25-54岁:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -41651,7 +41705,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 19.9732,
@@ -42706,13 +42761,14 @@
                 106.0581,
                 106.0514,
                 106.1756,
-                106.2156,
-                106.3258
+                106.1776,
+                106.2737,
+                106.2697
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 106.3258,
+              "latestObservation": "20261130",
+              "latestValue": 106.2697,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -42720,7 +42776,7 @@
                 "name": "美国:非农就业人数:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "2021-12=100"
             },
@@ -43673,7 +43729,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 37.189,
@@ -44620,12 +44677,13 @@
                 103.877,
                 104.2415,
                 104.5016,
-                104.7981
+                104.7981,
+                104.8122
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 104.7981,
+              "latestObservation": "20261130",
+              "latestValue": 104.8122,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -44633,7 +44691,7 @@
                 "name": "美国:就业人数:16岁及以上:季调:当月值",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "2021-12=100"
             }
@@ -44649,6 +44707,7 @@
       "sectorMonitor": {
         "history": {
           "periods": [
+            "202611",
             "202610",
             "202609",
             "202608",
@@ -44775,8 +44834,9 @@
               "depth": 0,
               "rowType": "total",
               "values": [
-                165.0,
-                60.0,
+                -6.0,
+                144.0,
+                3.0,
                 186.0,
                 -10.0,
                 31.0,
@@ -44893,7 +44953,7 @@
                 124.0,
                 218.0
               ],
-              "recent12mAverage": 73.75,
+              "recent12mAverage": 63.33,
               "baseline2018To2019": 177.96,
               "source": {
                 "provider": "BLS Public Data API",
@@ -44902,9 +44962,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 非农总计",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES0000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -44914,8 +44974,9 @@
               "depth": 1,
               "rowType": "subtotal",
               "values": [
-                159.0,
-                78.0,
+                6.0,
+                141.0,
+                21.0,
                 142.0,
                 28.0,
                 26.0,
@@ -45032,7 +45093,7 @@
                 121.0,
                 208.0
               ],
-              "recent12mAverage": 78.58,
+              "recent12mAverage": 66.83,
               "baseline2018To2019": 163.71,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45041,9 +45102,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 私营部门总计",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES0500000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45053,7 +45114,8 @@
               "depth": 2,
               "rowType": "subtotal",
               "values": [
-                15.0,
+                21.0,
+                17.0,
                 27.0,
                 40.0,
                 35.0,
@@ -45171,7 +45233,7 @@
                 36.0,
                 66.0
               ],
-              "recent12mAverage": 16.75,
+              "recent12mAverage": 16.58,
               "baseline2018To2019": 28.92,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45180,9 +45242,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 商品生产",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES0600000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45192,7 +45254,8 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                -1.0,
+                0.0,
+                1.0,
                 -2.0,
                 2.0,
                 -3.0,
@@ -45310,7 +45373,7 @@
                 4.0,
                 9.0
               ],
-              "recent12mAverage": -0.08,
+              "recent12mAverage": 0.17,
               "baseline2018To2019": -0.04,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45319,9 +45382,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 采矿与伐木",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES1000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45331,8 +45394,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                -3.0,
-                16.0,
+                8.0,
+                -4.0,
+                14.0,
                 17.0,
                 18.0,
                 3.0,
@@ -45449,7 +45513,7 @@
                 21.0,
                 41.0
               ],
-              "recent12mAverage": 10.33,
+              "recent12mAverage": 7.75,
               "baseline2018To2019": 18.17,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45458,9 +45522,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 建筑业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES2000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45470,8 +45534,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                19.0,
                 13.0,
+                20.0,
+                15.0,
                 21.0,
                 20.0,
                 13.0,
@@ -45588,7 +45653,7 @@
                 11.0,
                 16.0
               ],
-              "recent12mAverage": 6.5,
+              "recent12mAverage": 8.67,
               "baseline2018To2019": 10.79,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45597,9 +45662,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 制造业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES3000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45609,8 +45674,9 @@
               "depth": 2,
               "rowType": "subtotal",
               "values": [
-                144.0,
-                51.0,
+                -15.0,
+                124.0,
+                -6.0,
                 102.0,
                 -7.0,
                 12.0,
@@ -45727,7 +45793,7 @@
                 85.0,
                 142.0
               ],
-              "recent12mAverage": 61.83,
+              "recent12mAverage": 50.25,
               "baseline2018To2019": 134.79,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45736,9 +45802,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 私人服务",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES0800000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45748,8 +45814,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                -9.1,
-                8.1,
+                -2.4,
+                -9.5,
+                6.1,
                 4.5,
                 6.3,
                 4.6,
@@ -45866,7 +45933,7 @@
                 2.7,
                 2.4
               ],
-              "recent12mAverage": 1.18,
+              "recent12mAverage": 1.32,
               "baseline2018To2019": 3.02,
               "source": {
                 "provider": "BLS Public Data API",
@@ -45875,9 +45942,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 批发业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES4142000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45887,8 +45954,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                6.0,
-                12.7,
+                -5.7,
+                -3.4,
+                1.6,
                 3.4,
                 5.6,
                 9.6,
@@ -46005,7 +46073,7 @@
                 -29.3,
                 -21.2
               ],
-              "recent12mAverage": 5.27,
+              "recent12mAverage": 3.17,
               "baseline2018To2019": -7.94,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46014,9 +46082,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 零售业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES4200000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46026,8 +46094,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                24.8,
-                7.4,
+                -12.6,
+                24.9,
+                3.4,
                 6.1,
                 10.3,
                 -10.3,
@@ -46144,7 +46213,7 @@
                 14.0,
                 17.0
               ],
-              "recent12mAverage": 1.42,
+              "recent12mAverage": 4.95,
               "baseline2018To2019": 19.93,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46153,9 +46222,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 运输仓储",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES4300000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46165,8 +46234,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                0.1,
-                0.4,
+                -0.4,
+                -0.2,
+                -0.4,
                 2.1,
                 1.1,
                 0.2,
@@ -46283,7 +46353,7 @@
                 -0.2,
                 -0.7
               ],
-              "recent12mAverage": 0.8,
+              "recent12mAverage": 0.52,
               "baseline2018To2019": -0.27,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46292,9 +46362,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 公用事业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES4422000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46304,8 +46374,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                -1.0,
-                -11.0,
+                1.0,
+                2.0,
+                -10.0,
                 -21.0,
                 4.0,
                 -19.0,
@@ -46422,7 +46493,7 @@
                 -2.0,
                 -6.0
               ],
-              "recent12mAverage": -9.92,
+              "recent12mAverage": -9.08,
               "baseline2018To2019": 3.04,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46431,9 +46502,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 信息业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES5000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46443,8 +46514,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                7.0,
-                -14.0,
+                -5.0,
+                8.0,
+                -13.0,
                 -6.0,
                 -10.0,
                 2.0,
@@ -46561,7 +46633,7 @@
                 10.0,
                 1.0
               ],
-              "recent12mAverage": -8.25,
+              "recent12mAverage": -8.58,
               "baseline2018To2019": 13.58,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46570,9 +46642,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 金融活动",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES5500000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46582,8 +46654,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                70.0,
-                8.0,
+                17.0,
+                57.0,
+                -12.0,
                 30.0,
                 -6.0,
                 36.0,
@@ -46700,7 +46773,7 @@
                 30.0,
                 18.0
               ],
-              "recent12mAverage": 22.42,
+              "recent12mAverage": 16.42,
               "baseline2018To2019": 29.29,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46709,9 +46782,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 专业商业服务",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES6000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46721,8 +46794,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                53.0,
-                21.0,
+                24.0,
+                52.0,
+                11.0,
                 37.0,
                 14.0,
                 50.0,
@@ -46839,7 +46913,7 @@
                 29.0,
                 77.0
               ],
-              "recent12mAverage": 43.75,
+              "recent12mAverage": 40.17,
               "baseline2018To2019": 43.54,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46848,9 +46922,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 私人教育与医疗服务",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES6500000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46860,8 +46934,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                -13.0,
-                13.0,
+                -31.0,
+                -11.0,
+                0.0,
                 42.0,
                 -38.0,
                 -54.0,
@@ -46978,7 +47053,7 @@
                 24.0,
                 43.0
               ],
-              "recent12mAverage": 1.33,
+              "recent12mAverage": -1.17,
               "baseline2018To2019": 25.92,
               "source": {
                 "provider": "BLS Public Data API",
@@ -46987,9 +47062,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 休闲与酒店业",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES7000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46999,8 +47074,9 @@
               "depth": 3,
               "rowType": "detail",
               "values": [
-                6.0,
-                5.0,
+                0.0,
+                4.0,
+                7.0,
                 4.0,
                 6.0,
                 -7.0,
@@ -47117,7 +47193,7 @@
                 7.0,
                 12.0
               ],
-              "recent12mAverage": 3.83,
+              "recent12mAverage": 2.5,
               "baseline2018To2019": 4.67,
               "source": {
                 "provider": "BLS Public Data API",
@@ -47126,9 +47202,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 其他服务",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES8000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47138,7 +47214,8 @@
               "depth": 1,
               "rowType": "subtotal",
               "values": [
-                6.0,
+                -12.0,
+                3.0,
                 -18.0,
                 44.0,
                 -38.0,
@@ -47256,7 +47333,7 @@
                 3.0,
                 10.0
               ],
-              "recent12mAverage": -4.83,
+              "recent12mAverage": -3.5,
               "baseline2018To2019": 14.25,
               "source": {
                 "provider": "BLS Public Data API",
@@ -47265,9 +47342,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 政府总计",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES9000000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47277,8 +47354,9 @@
               "depth": 2,
               "rowType": "detail",
               "values": [
-                -1.0,
-                -3.0,
+                -7.0,
+                -2.0,
+                -2.0,
                 -5.0,
                 1.0,
                 0.0,
@@ -47395,7 +47473,7 @@
                 -2.0,
                 -1.0
               ],
-              "recent12mAverage": -5.92,
+              "recent12mAverage": -5.25,
               "baseline2018To2019": 1.79,
               "source": {
                 "provider": "BLS Public Data API",
@@ -47404,9 +47482,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 联邦政府",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES9091000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47416,8 +47494,9 @@
               "depth": 2,
               "rowType": "detail",
               "values": [
-                8.0,
-                -4.0,
+                -2.0,
+                5.0,
+                6.0,
                 -7.0,
                 20.0,
                 -5.0,
@@ -47534,7 +47613,7 @@
                 3.0,
                 4.0
               ],
-              "recent12mAverage": -1.17,
+              "recent12mAverage": 0.25,
               "baseline2018To2019": 3.83,
               "source": {
                 "provider": "BLS Public Data API",
@@ -47543,9 +47622,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 州政府",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES9092000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47555,8 +47634,9 @@
               "depth": 2,
               "rowType": "detail",
               "values": [
-                -1.0,
-                -11.0,
+                -3.0,
+                0.0,
+                -22.0,
                 56.0,
                 -59.0,
                 10.0,
@@ -47673,7 +47753,7 @@
                 2.0,
                 7.0
               ],
-              "recent12mAverage": 2.25,
+              "recent12mAverage": 1.5,
               "baseline2018To2019": 8.62,
               "source": {
                 "provider": "BLS Public Data API",
@@ -47682,9 +47762,9 @@
                 "name": "All employees, thousands, seasonally adjusted: 地方政府",
                 "rawUnit": "千人",
                 "url": "https://data.bls.gov/timeseries/CES9093000001",
-                "latestObservation": "202610",
+                "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
               }
             }
           ],
@@ -47694,8 +47774,9 @@
                 "id": "private-leaves",
                 "label": "私营叶子行业－私营总计",
                 "values": [
+                  -0.1,
                   -0.2,
-                  -0.4,
+                  -0.3,
                   0.1,
                   0.3,
                   0.1,
@@ -47818,6 +47899,7 @@
                 "id": "government-leaves",
                 "label": "联邦＋州＋地方－政府总计",
                 "values": [
+                  0.0,
                   0.0,
                   0.0,
                   0.0,
@@ -48058,6 +48140,7 @@
                   0.0,
                   0.0,
                   0.0,
+                  0.0,
                   0.0
                 ],
                 "tolerance": 3
@@ -48182,6 +48265,7 @@
                   0.0,
                   0.0,
                   0.0,
+                  0.0,
                   0.0
                 ],
                 "tolerance": 4
@@ -48190,8 +48274,9 @@
                 "id": "services-subtotal",
                 "label": "私人服务叶子－私人服务小计",
                 "values": [
+                  -0.1,
                   -0.2,
-                  -0.4,
+                  -0.3,
                   0.1,
                   0.3,
                   0.1,
@@ -48314,6 +48399,7 @@
                 "id": "private-subtotals",
                 "label": "商品生产＋私人服务－私营总计",
                 "values": [
+                  0.0,
                   0.0,
                   0.0,
                   0.0,
@@ -48554,6 +48640,7 @@
                   0.0,
                   0.0,
                   0.0,
+                  0.0,
                   0.0
                 ],
                 "tolerance": 0
@@ -48561,11 +48648,12 @@
             ],
             "note": "完整实得历史逐月对账，差额单位千人；父子加总容差沿用发布精度，跨源容差为0。只在双方所有输入有效时计算，否则null（未核验，不是通过）。历史修订差异或缺口保留真实残差，不通过取交集删月或倒填数据消除；严格拒绝更新合同仍用于最近12月及2018—19完整24月，其他历史残差披露但不据此覆盖原值。"
           },
-          "note": "本次BLS原始包水平始于201701；可计算月增历史201702—202610，仅为本次实得历史，非全部官方历史。需要连续前月水平才能差分；缺月为null。近12月与2018—19基准列是固定比较窗口，不随所选历史区间改变。"
+          "note": "本次BLS原始包水平始于201701；可计算月增历史201702—202611，仅为本次实得历史，非全部官方历史。需要连续前月水平才能差分；缺月为null。近12月与2018—19基准列是固定比较窗口，不随所选历史区间改变。"
         },
         "title": "行业就业广度与结构表",
         "description": "完整私营行业与联邦、州、地方政府；最近12个月月增量与2018—2019完整24个月基准。",
         "periods": [
+          "202611",
           "202610",
           "202609",
           "202608",
@@ -48576,8 +48664,7 @@
           "202603",
           "202602",
           "202601",
-          "202512",
-          "202511"
+          "202512"
         ],
         "rows": [
           {
@@ -48587,8 +48674,9 @@
             "depth": 0,
             "rowType": "total",
             "values": [
-              165.0,
-              60.0,
+              -6.0,
+              144.0,
+              3.0,
               186.0,
               -10.0,
               31.0,
@@ -48597,10 +48685,9 @@
               214.0,
               -156.0,
               160.0,
-              -17.0,
-              41.0
+              -17.0
             ],
-            "recent12mAverage": 73.75,
+            "recent12mAverage": 63.33,
             "baseline2018To2019": 177.96,
             "source": {
               "provider": "BLS Public Data API",
@@ -48609,9 +48696,9 @@
               "name": "All employees, thousands, seasonally adjusted: 非农总计",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES0000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48621,8 +48708,9 @@
             "depth": 1,
             "rowType": "subtotal",
             "values": [
-              159.0,
-              78.0,
+              6.0,
+              141.0,
+              21.0,
               142.0,
               28.0,
               26.0,
@@ -48631,10 +48719,9 @@
               202.0,
               -148.0,
               180.0,
-              -7.0,
-              72.0
+              -7.0
             ],
-            "recent12mAverage": 78.58,
+            "recent12mAverage": 66.83,
             "baseline2018To2019": 163.71,
             "source": {
               "provider": "BLS Public Data API",
@@ -48643,9 +48730,9 @@
               "name": "All employees, thousands, seasonally adjusted: 私营部门总计",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES0500000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48655,7 +48742,8 @@
             "depth": 2,
             "rowType": "subtotal",
             "values": [
-              15.0,
+              21.0,
+              17.0,
               27.0,
               40.0,
               35.0,
@@ -48665,10 +48753,9 @@
               33.0,
               -21.0,
               45.0,
-              -21.0,
-              25.0
+              -21.0
             ],
-            "recent12mAverage": 16.75,
+            "recent12mAverage": 16.58,
             "baseline2018To2019": 28.92,
             "source": {
               "provider": "BLS Public Data API",
@@ -48677,9 +48764,9 @@
               "name": "All employees, thousands, seasonally adjusted: 商品生产",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES0600000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48689,7 +48776,8 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              -1.0,
+              0.0,
+              1.0,
               -2.0,
               2.0,
               -3.0,
@@ -48699,10 +48787,9 @@
               3.0,
               -1.0,
               -2.0,
-              -1.0,
               -1.0
             ],
-            "recent12mAverage": -0.08,
+            "recent12mAverage": 0.17,
             "baseline2018To2019": -0.04,
             "source": {
               "provider": "BLS Public Data API",
@@ -48711,9 +48798,9 @@
               "name": "All employees, thousands, seasonally adjusted: 采矿与伐木",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES1000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48723,8 +48810,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              -3.0,
-              16.0,
+              8.0,
+              -4.0,
+              14.0,
               17.0,
               18.0,
               3.0,
@@ -48733,10 +48821,9 @@
               15.0,
               -21.0,
               45.0,
-              -7.0,
-              36.0
+              -7.0
             ],
-            "recent12mAverage": 10.33,
+            "recent12mAverage": 7.75,
             "baseline2018To2019": 18.17,
             "source": {
               "provider": "BLS Public Data API",
@@ -48745,9 +48832,9 @@
               "name": "All employees, thousands, seasonally adjusted: 建筑业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES2000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48757,8 +48844,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              19.0,
               13.0,
+              20.0,
+              15.0,
               21.0,
               20.0,
               13.0,
@@ -48767,10 +48855,9 @@
               15.0,
               1.0,
               2.0,
-              -13.0,
-              -10.0
+              -13.0
             ],
-            "recent12mAverage": 6.5,
+            "recent12mAverage": 8.67,
             "baseline2018To2019": 10.79,
             "source": {
               "provider": "BLS Public Data API",
@@ -48779,9 +48866,9 @@
               "name": "All employees, thousands, seasonally adjusted: 制造业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES3000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48791,8 +48878,9 @@
             "depth": 2,
             "rowType": "subtotal",
             "values": [
-              144.0,
-              51.0,
+              -15.0,
+              124.0,
+              -6.0,
               102.0,
               -7.0,
               12.0,
@@ -48801,10 +48889,9 @@
               169.0,
               -127.0,
               135.0,
-              14.0,
-              47.0
+              14.0
             ],
-            "recent12mAverage": 61.83,
+            "recent12mAverage": 50.25,
             "baseline2018To2019": 134.79,
             "source": {
               "provider": "BLS Public Data API",
@@ -48813,9 +48900,9 @@
               "name": "All employees, thousands, seasonally adjusted: 私人服务",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES0800000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48825,8 +48912,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              -9.1,
-              8.1,
+              -2.4,
+              -9.5,
+              6.1,
               4.5,
               6.3,
               4.6,
@@ -48835,10 +48923,9 @@
               -1.7,
               8.4,
               2.1,
-              -5.7,
-              -6.4
+              -5.7
             ],
-            "recent12mAverage": 1.18,
+            "recent12mAverage": 1.32,
             "baseline2018To2019": 3.02,
             "source": {
               "provider": "BLS Public Data API",
@@ -48847,9 +48934,9 @@
               "name": "All employees, thousands, seasonally adjusted: 批发业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES4142000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48859,8 +48946,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              6.0,
-              12.7,
+              -5.7,
+              -3.4,
+              1.6,
               3.4,
               5.6,
               9.6,
@@ -48869,10 +48957,9 @@
               9.6,
               -0.3,
               12.7,
-              -23.6,
-              -0.9
+              -23.6
             ],
-            "recent12mAverage": 5.27,
+            "recent12mAverage": 3.17,
             "baseline2018To2019": -7.94,
             "source": {
               "provider": "BLS Public Data API",
@@ -48881,9 +48968,9 @@
               "name": "All employees, thousands, seasonally adjusted: 零售业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES4200000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48893,8 +48980,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              24.8,
-              7.4,
+              -12.6,
+              24.9,
+              3.4,
               6.1,
               10.3,
               -10.3,
@@ -48903,10 +48991,9 @@
               25.1,
               -45.5,
               22.6,
-              -4.8,
-              -58.9
+              -4.8
             ],
-            "recent12mAverage": 1.42,
+            "recent12mAverage": 4.95,
             "baseline2018To2019": 19.93,
             "source": {
               "provider": "BLS Public Data API",
@@ -48915,9 +49002,9 @@
               "name": "All employees, thousands, seasonally adjusted: 运输仓储",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES4300000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48927,8 +49014,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              0.1,
-              0.4,
+              -0.4,
+              -0.2,
+              -0.4,
               2.1,
               1.1,
               0.2,
@@ -48937,10 +49025,9 @@
               -0.5,
               1.6,
               0.2,
-              0.7,
-              1.9
+              0.7
             ],
-            "recent12mAverage": 0.8,
+            "recent12mAverage": 0.52,
             "baseline2018To2019": -0.27,
             "source": {
               "provider": "BLS Public Data API",
@@ -48949,9 +49036,9 @@
               "name": "All employees, thousands, seasonally adjusted: 公用事业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES4422000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48961,8 +49048,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              -1.0,
-              -11.0,
+              1.0,
+              2.0,
+              -10.0,
               -21.0,
               4.0,
               -19.0,
@@ -48971,10 +49059,9 @@
               1.0,
               -23.0,
               -27.0,
-              -6.0,
-              -5.0
+              -6.0
             ],
-            "recent12mAverage": -9.92,
+            "recent12mAverage": -9.08,
             "baseline2018To2019": 3.04,
             "source": {
               "provider": "BLS Public Data API",
@@ -48983,9 +49070,9 @@
               "name": "All employees, thousands, seasonally adjusted: 信息业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES5000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48995,8 +49082,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              7.0,
-              -14.0,
+              -5.0,
+              8.0,
+              -13.0,
               -6.0,
               -10.0,
               2.0,
@@ -49005,10 +49093,9 @@
               -17.0,
               2.0,
               -39.0,
-              1.0,
               1.0
             ],
-            "recent12mAverage": -8.25,
+            "recent12mAverage": -8.58,
             "baseline2018To2019": 13.58,
             "source": {
               "provider": "BLS Public Data API",
@@ -49017,9 +49104,9 @@
               "name": "All employees, thousands, seasonally adjusted: 金融活动",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES5500000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49029,8 +49116,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              70.0,
-              8.0,
+              17.0,
+              57.0,
+              -12.0,
               30.0,
               -6.0,
               36.0,
@@ -49039,10 +49127,9 @@
               28.0,
               4.0,
               36.0,
-              -19.0,
-              56.0
+              -19.0
             ],
-            "recent12mAverage": 22.42,
+            "recent12mAverage": 16.42,
             "baseline2018To2019": 29.29,
             "source": {
               "provider": "BLS Public Data API",
@@ -49051,9 +49138,9 @@
               "name": "All employees, thousands, seasonally adjusted: 专业商业服务",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES6000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49063,8 +49150,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              53.0,
-              21.0,
+              24.0,
+              52.0,
+              11.0,
               37.0,
               14.0,
               50.0,
@@ -49073,10 +49161,9 @@
               95.0,
               -49.0,
               119.0,
-              38.0,
-              56.0
+              38.0
             ],
-            "recent12mAverage": 43.75,
+            "recent12mAverage": 40.17,
             "baseline2018To2019": 43.54,
             "source": {
               "provider": "BLS Public Data API",
@@ -49085,9 +49172,9 @@
               "name": "All employees, thousands, seasonally adjusted: 私人教育与医疗服务",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES6500000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49097,8 +49184,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              -13.0,
-              13.0,
+              -31.0,
+              -11.0,
+              0.0,
               42.0,
               -38.0,
               -54.0,
@@ -49107,10 +49195,9 @@
               44.0,
               -31.0,
               5.0,
-              25.0,
-              -12.0
+              25.0
             ],
-            "recent12mAverage": 1.33,
+            "recent12mAverage": -1.17,
             "baseline2018To2019": 25.92,
             "source": {
               "provider": "BLS Public Data API",
@@ -49119,9 +49206,9 @@
               "name": "All employees, thousands, seasonally adjusted: 休闲与酒店业",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES7000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49131,8 +49218,9 @@
             "depth": 3,
             "rowType": "detail",
             "values": [
-              6.0,
-              5.0,
+              0.0,
+              4.0,
+              7.0,
               4.0,
               6.0,
               -7.0,
@@ -49141,10 +49229,9 @@
               -14.0,
               6.0,
               3.0,
-              8.0,
-              16.0
+              8.0
             ],
-            "recent12mAverage": 3.83,
+            "recent12mAverage": 2.5,
             "baseline2018To2019": 4.67,
             "source": {
               "provider": "BLS Public Data API",
@@ -49153,9 +49240,9 @@
               "name": "All employees, thousands, seasonally adjusted: 其他服务",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES8000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49165,7 +49252,8 @@
             "depth": 1,
             "rowType": "subtotal",
             "values": [
-              6.0,
+              -12.0,
+              3.0,
               -18.0,
               44.0,
               -38.0,
@@ -49175,10 +49263,9 @@
               12.0,
               -8.0,
               -20.0,
-              -10.0,
-              -31.0
+              -10.0
             ],
-            "recent12mAverage": -4.83,
+            "recent12mAverage": -3.5,
             "baseline2018To2019": 14.25,
             "source": {
               "provider": "BLS Public Data API",
@@ -49187,9 +49274,9 @@
               "name": "All employees, thousands, seasonally adjusted: 政府总计",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES9000000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49199,8 +49286,9 @@
             "depth": 2,
             "rowType": "detail",
             "values": [
-              -1.0,
-              -3.0,
+              -7.0,
+              -2.0,
+              -2.0,
               -5.0,
               1.0,
               0.0,
@@ -49209,10 +49297,9 @@
               -7.0,
               4.0,
               -37.0,
-              -11.0,
-              -15.0
+              -11.0
             ],
-            "recent12mAverage": -5.92,
+            "recent12mAverage": -5.25,
             "baseline2018To2019": 1.79,
             "source": {
               "provider": "BLS Public Data API",
@@ -49221,9 +49308,9 @@
               "name": "All employees, thousands, seasonally adjusted: 联邦政府",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES9091000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49233,8 +49320,9 @@
             "depth": 2,
             "rowType": "detail",
             "values": [
-              8.0,
-              -4.0,
+              -2.0,
+              5.0,
+              6.0,
               -7.0,
               20.0,
               -5.0,
@@ -49243,10 +49331,9 @@
               -4.0,
               -6.0,
               3.0,
-              -5.0,
-              -12.0
+              -5.0
             ],
-            "recent12mAverage": -1.17,
+            "recent12mAverage": 0.25,
             "baseline2018To2019": 3.83,
             "source": {
               "provider": "BLS Public Data API",
@@ -49255,9 +49342,9 @@
               "name": "All employees, thousands, seasonally adjusted: 州政府",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES9092000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49267,8 +49354,9 @@
             "depth": 2,
             "rowType": "detail",
             "values": [
-              -1.0,
-              -11.0,
+              -3.0,
+              0.0,
+              -22.0,
               56.0,
               -59.0,
               10.0,
@@ -49277,10 +49365,9 @@
               23.0,
               -6.0,
               14.0,
-              6.0,
-              -4.0
+              6.0
             ],
-            "recent12mAverage": 2.25,
+            "recent12mAverage": 1.5,
             "baseline2018To2019": 8.62,
             "source": {
               "provider": "BLS Public Data API",
@@ -49289,9 +49376,9 @@
               "name": "All employees, thousands, seasonally adjusted: 地方政府",
               "rawUnit": "千人",
               "url": "https://data.bls.gov/timeseries/CES9093000001",
-              "latestObservation": "202610",
+              "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
             }
           }
         ],
@@ -49307,8 +49394,9 @@
               "id": "private-leaves",
               "label": "私营叶子行业－私营总计",
               "values": [
+                -0.1,
                 -0.2,
-                -0.4,
+                -0.3,
                 0.1,
                 0.3,
                 0.1,
@@ -49317,8 +49405,7 @@
                 0.5,
                 0.2,
                 -0.4,
-                -0.4,
-                0.7
+                -0.4
               ],
               "tolerance": 10.4
             },
@@ -49383,8 +49470,9 @@
               "id": "services-subtotal",
               "label": "私人服务叶子－私人服务小计",
               "values": [
+                -0.1,
                 -0.2,
-                -0.4,
+                -0.3,
                 0.1,
                 0.3,
                 0.1,
@@ -49393,8 +49481,7 @@
                 0.5,
                 0.2,
                 -0.4,
-                -0.4,
-                0.7
+                -0.4
               ],
               "tolerance": 7.4
             },
@@ -49687,8 +49774,8 @@
         "source": {
           "provider": "BLS Public Data API",
           "url": "https://www.bls.gov/ces/",
-          "rawSnapshot": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json",
-          "fetchedAt": "2026-11-12T11:13:24.686498+00:00",
+          "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json",
+          "fetchedAt": "2026-12-07T02:33:27.414444+00:00",
           "classificationUrl": "https://www.bls.gov/webapps/legacy/cesbtab1.htm",
           "aggregationUrl": "https://www.bls.gov/web/empsit/cesfaq.htm"
         }
@@ -52830,7 +52917,11 @@
                 "20261009",
                 "20261016",
                 "20261023",
-                "20261030"
+                "20261030",
+                "20261106",
+                "20261113",
+                "20261120",
+                "20261127"
               ],
               "values": [
                 20.9,
@@ -55951,12 +56042,16 @@
                 19.875,
                 19.8,
                 19.7,
-                19.475
+                19.525,
+                19.575,
+                19.75,
+                19.65,
+                19.4
               ],
               "color": "#1859b8",
               "frequency": "周",
-              "latestObservation": "20261030",
-              "latestValue": 19.475,
+              "latestObservation": "20261127",
+              "latestValue": 19.4,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "圣路易斯联储",
@@ -55964,7 +56059,7 @@
                 "name": "美国:当周初次申请失业金人数:季调",
                 "rawUnit": "人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261030"
+                "latestObservation": "20261127"
               },
               "transformLabel": "原值÷10000后计算4周均值"
             },
@@ -59090,7 +59185,11 @@
                 "20261002",
                 "20261009",
                 "20261016",
-                "20261023"
+                "20261023",
+                "20261030",
+                "20261106",
+                "20261113",
+                "20261120"
               ],
               "values": [
                 111.875,
@@ -62210,12 +62309,16 @@
                 170.7,
                 170.95,
                 170.85,
-                170.95
+                170.925,
+                170.675,
+                172.425,
+                172.2,
+                172.525
               ],
               "color": "#855c9c",
               "frequency": "周",
-              "latestObservation": "20261023",
-              "latestValue": 170.95,
+              "latestObservation": "20261120",
+              "latestValue": 172.525,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "圣路易斯联储",
@@ -62223,7 +62326,7 @@
                 "name": "美国:截止本周领取失业保险人群:季调",
                 "rawUnit": "人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261023"
+                "latestObservation": "20261120"
               },
               "transformLabel": "原值÷10000后计算4周均值"
             }
@@ -62558,7 +62661,8 @@
                 "20260601",
                 "20260701",
                 "20260801",
-                "20260901"
+                "20260901",
+                "20261001"
               ],
               "values": [
                 0.9031,
@@ -62869,12 +62973,13 @@
                 1.0124,
                 1.0606,
                 1.0226,
-                1.0582
+                1.0585,
+                1.0949
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20260901",
-              "latestValue": 1.0582,
+              "latestObservation": "20261001",
+              "latestValue": 1.0949,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -62882,7 +62987,7 @@
                 "name": "美国:职位空缺数:非农部门:季调:当月值",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260901"
+                "latestObservation": "20261001"
               },
               "transformLabel": "G003049448÷G002600531"
             },
@@ -63446,7 +63551,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261031"
               ],
               "values": [
                 3.7,
@@ -63758,12 +63864,13 @@
                 4.3,
                 4.4,
                 4.3,
-                4.5
+                4.5,
+                4.6
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20260930",
-              "latestValue": 4.5,
+              "latestObservation": "20261031",
+              "latestValue": 4.6,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -63771,7 +63878,7 @@
                 "name": "美国:职位空缺率:非农部门:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261031"
               }
             },
             {
@@ -64088,7 +64195,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261031"
               ],
               "values": [
                 4.1,
@@ -64400,11 +64508,12 @@
                 3.4,
                 3.2,
                 3.3,
+                3.4,
                 3.4
               ],
               "color": "#2f8a7a",
               "frequency": "月",
-              "latestObservation": "20260930",
+              "latestObservation": "20261031",
               "latestValue": 3.4,
               "source": {
                 "provider": "iFinD EDB",
@@ -64413,7 +64522,7 @@
                 "name": "美国:雇佣率:非农部门:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261031"
               }
             },
             {
@@ -64730,7 +64839,8 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261031"
               ],
               "values": [
                 2.2,
@@ -65042,11 +65152,12 @@
                 2.0,
                 1.9,
                 1.9,
+                2.2,
                 2.1
               ],
               "color": "#ba7a2e",
               "frequency": "月",
-              "latestObservation": "20260930",
+              "latestObservation": "20261031",
               "latestValue": 2.1,
               "source": {
                 "provider": "iFinD EDB",
@@ -65055,7 +65166,7 @@
                 "name": "美国:自愿性离职率:非农部门:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261031"
               }
             }
           ],
@@ -65321,7 +65432,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 3.4,
@@ -65559,12 +65671,13 @@
                 3.2,
                 3.1,
                 3.2,
-                3.1
+                3.2,
+                3.0
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 3.1,
+              "latestObservation": "20261130",
+              "latestValue": 3.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -65572,7 +65685,7 @@
                 "name": "美国:平均时薪:非农就业员工:私营企业:季调:当月同比",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -66549,6 +66662,7 @@
       "wageSectorMonitor": {
         "history": {
           "periods": [
+            "202611",
             "202610",
             "202609",
             "202608",
@@ -66672,8 +66786,9 @@
               "id": "wage_mining",
               "label": "采矿与伐木",
               "values": [
-                0.284,
-                0.74,
+                0.354,
+                0.308,
+                0.763,
                 -0.285,
                 0.167,
                 0.647,
@@ -66790,7 +66905,7 @@
                 -0.28,
                 -0.186
               ],
-              "recent12mAverage": 0.345,
+              "recent12mAverage": 0.366,
               "baseline2018To2019": 0.287,
               "source": {
                 "provider": "BLS Public Data API",
@@ -66799,15 +66914,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 采矿与伐木",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES1000000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_construction",
               "label": "建筑业",
               "values": [
-                0.912,
-                0.024,
+                0.357,
+                0.841,
+                -0.072,
                 0.386,
                 0.29,
                 0.364,
@@ -66924,7 +67040,7 @@
                 0.491,
                 -0.175
               ],
-              "recent12mAverage": 0.384,
+              "recent12mAverage": 0.373,
               "baseline2018To2019": 0.263,
               "source": {
                 "provider": "BLS Public Data API",
@@ -66933,15 +67049,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 建筑业",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES2000000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_manufacturing",
               "label": "制造业",
               "values": [
-                0.486,
-                0.352,
+                0.107,
+                0.593,
+                0.379,
                 0.244,
                 0.245,
                 0.109,
@@ -67058,7 +67175,7 @@
                 0.038,
                 0.114
               ],
-              "recent12mAverage": 0.313,
+              "recent12mAverage": 0.305,
               "baseline2018To2019": 0.211,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67067,15 +67184,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 制造业",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES3000000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_retail",
               "label": "零售业",
               "values": [
-                0.302,
-                0.227,
+                -0.075,
+                0.378,
+                0.151,
                 0.456,
                 -0.038,
                 0.382,
@@ -67192,7 +67310,7 @@
                 0.167,
                 0.056
               ],
-              "recent12mAverage": 0.265,
+              "recent12mAverage": 0.197,
               "baseline2018To2019": 0.386,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67201,15 +67319,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 零售业",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES4200000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_transport",
               "label": "运输仓储",
               "values": [
+                0.122,
                 0.184,
-                0.092,
+                0.061,
                 0.153,
                 0.184,
                 0.308,
@@ -67326,7 +67445,7 @@
                 0.212,
                 0.255
               ],
-              "recent12mAverage": 0.209,
+              "recent12mAverage": 0.175,
               "baseline2018To2019": 0.123,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67335,15 +67454,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 运输仓储",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES4300000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_information",
               "label": "信息业",
               "values": [
-                -0.465,
-                0.793,
+                -0.126,
+                -0.501,
+                0.738,
                 -0.377,
                 0.65,
                 0.49,
@@ -67460,7 +67580,7 @@
                 -0.08,
                 0.24
               ],
-              "recent12mAverage": 0.373,
+              "recent12mAverage": 0.326,
               "baseline2018To2019": 0.395,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67469,15 +67589,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 信息业",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES5000000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_financial",
               "label": "金融活动",
               "values": [
-                0.141,
-                -0.161,
+                0.301,
+                0.181,
+                -0.141,
                 0.647,
                 -0.182,
                 0.589,
@@ -67594,7 +67715,7 @@
                 -0.213,
                 0.613
               ],
-              "recent12mAverage": 0.266,
+              "recent12mAverage": 0.258,
               "baseline2018To2019": 0.297,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67603,15 +67724,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 金融活动",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES5500000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_professional",
               "label": "专业商业服务",
               "values": [
-                0.325,
-                0.589,
+                0.152,
+                0.152,
+                0.567,
                 0.328,
                 0.11,
                 0.154,
@@ -67728,7 +67850,7 @@
                 0.478,
                 0.384
               ],
-              "recent12mAverage": 0.247,
+              "recent12mAverage": 0.24,
               "baseline2018To2019": 0.29,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67737,15 +67859,16 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 专业商业服务",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES6000000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
               "id": "wage_education_health",
               "label": "教育与医疗服务",
               "values": [
-                0.328,
-                0.302,
+                0.326,
+                0.436,
+                0.604,
                 0.386,
                 0.138,
                 0.055,
@@ -67862,7 +67985,7 @@
                 0.077,
                 0.385
               ],
-              "recent12mAverage": 0.166,
+              "recent12mAverage": 0.188,
               "baseline2018To2019": 0.192,
               "source": {
                 "provider": "BLS Public Data API",
@@ -67871,11 +67994,11 @@
                 "name": "Average hourly earnings of all employees, seasonally adjusted: 教育与医疗服务",
                 "rawUnit": "美元/小时",
                 "url": "https://data.bls.gov/timeseries/CES6500000003",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             }
           ],
-          "note": "本次BLS原始包时薪水平始于201701；可计算环比历史201702—202610，仅为本次实得历史，非全部官方历史。环比仅使用连续相邻月份，缺月为null、不跨缺口计算。近12月和2018—19基准列是固定比较窗口，不随所选历史区间改变。"
+          "note": "本次BLS原始包时薪水平始于201701；可计算环比历史201702—202611，仅为本次实得历史，非全部官方历史。环比仅使用连续相邻月份，缺月为null、不跨缺口计算。近12月和2018—19基准列是固定比较窗口，不随所选历史区间改变。"
         },
         "title": "分行业平均时薪环比变化",
         "description": "BLS CES季调全体雇员平均时薪水平计算月度环比；与行业新增就业并读，用于区分就业广度与工资压力。",
@@ -67888,6 +68011,7 @@
         "decimals": 2,
         "note": "环比由BLS CES季调全体雇员平均时薪水平计算；通常随就业报告在每月首个周五08:30 ET发布。红色表示上升、蓝色表示下降，行业构成变化仍可能影响平均值。",
         "periods": [
+          "202611",
           "202610",
           "202609",
           "202608",
@@ -67898,16 +68022,16 @@
           "202603",
           "202602",
           "202601",
-          "202512",
-          "202511"
+          "202512"
         ],
         "rows": [
           {
             "id": "wage_mining",
             "label": "采矿与伐木",
             "values": [
-              0.284,
-              0.74,
+              0.354,
+              0.308,
+              0.763,
               -0.285,
               0.167,
               0.647,
@@ -67916,10 +68040,9 @@
               0.982,
               -0.025,
               0.123,
-              -0.049,
-              0.148
+              -0.049
             ],
-            "recent12mAverage": 0.345,
+            "recent12mAverage": 0.366,
             "baseline2018To2019": 0.287,
             "source": {
               "provider": "BLS Public Data API",
@@ -67928,15 +68051,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 采矿与伐木",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES1000000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_construction",
             "label": "建筑业",
             "values": [
-              0.912,
-              0.024,
+              0.357,
+              0.841,
+              -0.072,
               0.386,
               0.29,
               0.364,
@@ -67945,10 +68069,9 @@
               0.541,
               0.419,
               0.223,
-              0.422,
-              0.324
+              0.422
             ],
-            "recent12mAverage": 0.384,
+            "recent12mAverage": 0.373,
             "baseline2018To2019": 0.263,
             "source": {
               "provider": "BLS Public Data API",
@@ -67957,15 +68080,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 建筑业",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES2000000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_manufacturing",
             "label": "制造业",
             "values": [
-              0.486,
-              0.352,
+              0.107,
+              0.593,
+              0.379,
               0.244,
               0.245,
               0.109,
@@ -67974,10 +68098,9 @@
               0.385,
               0.525,
               0.333,
-              0.25,
-              0.335
+              0.25
             ],
-            "recent12mAverage": 0.313,
+            "recent12mAverage": 0.305,
             "baseline2018To2019": 0.211,
             "source": {
               "provider": "BLS Public Data API",
@@ -67986,15 +68109,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 制造业",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES3000000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_retail",
             "label": "零售业",
             "values": [
-              0.302,
-              0.227,
+              -0.075,
+              0.378,
+              0.151,
               0.456,
               -0.038,
               0.382,
@@ -68003,10 +68127,9 @@
               0.345,
               0.077,
               0.231,
-              0.425,
-              0.739
+              0.425
             ],
-            "recent12mAverage": 0.265,
+            "recent12mAverage": 0.197,
             "baseline2018To2019": 0.386,
             "source": {
               "provider": "BLS Public Data API",
@@ -68015,15 +68138,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 零售业",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES4200000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_transport",
             "label": "运输仓储",
             "values": [
+              0.122,
               0.184,
-              0.092,
+              0.061,
               0.153,
               0.184,
               0.308,
@@ -68032,10 +68156,9 @@
               0.062,
               0.248,
               0.405,
-              0.093,
-              0.501
+              0.093
             ],
-            "recent12mAverage": 0.209,
+            "recent12mAverage": 0.175,
             "baseline2018To2019": 0.123,
             "source": {
               "provider": "BLS Public Data API",
@@ -68044,15 +68167,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 运输仓储",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES4300000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_information",
             "label": "信息业",
             "values": [
-              -0.465,
-              0.793,
+              -0.126,
+              -0.501,
+              0.738,
               -0.377,
               0.65,
               0.49,
@@ -68061,10 +68185,9 @@
               0.46,
               0.816,
               0.093,
-              0.823,
-              0.357
+              0.823
             ],
-            "recent12mAverage": 0.373,
+            "recent12mAverage": 0.326,
             "baseline2018To2019": 0.395,
             "source": {
               "provider": "BLS Public Data API",
@@ -68073,15 +68196,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 信息业",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES5000000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_financial",
             "label": "金融活动",
             "values": [
-              0.141,
-              -0.161,
+              0.301,
+              0.181,
+              -0.141,
               0.647,
               -0.182,
               0.589,
@@ -68090,10 +68214,9 @@
               0.349,
               0.226,
               0.496,
-              -0.062,
-              0.457
+              -0.062
             ],
-            "recent12mAverage": 0.266,
+            "recent12mAverage": 0.258,
             "baseline2018To2019": 0.297,
             "source": {
               "provider": "BLS Public Data API",
@@ -68102,15 +68225,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 金融活动",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES5500000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_professional",
             "label": "专业商业服务",
             "values": [
-              0.325,
-              0.589,
+              0.152,
+              0.152,
+              0.567,
               0.328,
               0.11,
               0.154,
@@ -68119,10 +68243,9 @@
               0.133,
               0.422,
               0.156,
-              0.089,
-              0.045
+              0.089
             ],
-            "recent12mAverage": 0.247,
+            "recent12mAverage": 0.24,
             "baseline2018To2019": 0.29,
             "source": {
               "provider": "BLS Public Data API",
@@ -68131,15 +68254,16 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 专业商业服务",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES6000000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           },
           {
             "id": "wage_education_health",
             "label": "教育与医疗服务",
             "values": [
-              0.328,
-              0.302,
+              0.326,
+              0.436,
+              0.604,
               0.386,
               0.138,
               0.055,
@@ -68148,10 +68272,9 @@
               -0.083,
               0.221,
               0.501,
-              -0.471,
-              0.473
+              -0.471
             ],
-            "recent12mAverage": 0.166,
+            "recent12mAverage": 0.188,
             "baseline2018To2019": 0.192,
             "source": {
               "provider": "BLS Public Data API",
@@ -68160,7 +68283,7 @@
               "name": "Average hourly earnings of all employees, seasonally adjusted: 教育与医疗服务",
               "rawUnit": "美元/小时",
               "url": "https://data.bls.gov/timeseries/CES6500000003",
-              "latestObservation": "20261031"
+              "latestObservation": "20261130"
             }
           }
         ],
@@ -70063,7 +70186,7 @@
             },
             {
               "period": "2026Q3",
-              "x": 2.1,
+              "x": 2.3,
               "y": -0.1333,
               "group": "history"
             }
@@ -70072,7 +70195,7 @@
           "yLabel": "失业率季度变化（百分点）",
           "regression": {
             "slope": -0.1027,
-            "intercept": 0.3246,
+            "intercept": 0.3248,
             "excludeGroup": "extreme"
           },
           "xSource": {
@@ -70091,7 +70214,7 @@
             "name": "美国:失业率:U3:季调:当月值",
             "rawUnit": "%",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           },
           "explanation": {
             "what": "Okun定律把产出增长与失业率变化联系起来，是经验汇率而非会计恒等式。",
@@ -71058,7 +71181,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 3.4,
@@ -72005,12 +72129,13 @@
                 4.1,
                 4.1,
                 4.2,
-                4.1
+                4.1,
+                4.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 4.1,
+              "latestObservation": "20261130",
+              "latestValue": 4.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -72018,7 +72143,7 @@
                 "name": "美国:失业率:U3:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               }
             },
             {
@@ -73934,6 +74059,12 @@
               "x": 4.2,
               "y": 4.5,
               "group": "current"
+            },
+            {
+              "period": "202610",
+              "x": 4.1,
+              "y": 4.6,
+              "group": "current"
             }
           ],
           "xLabel": "失业率（%）",
@@ -73946,7 +74077,7 @@
             "name": "美国:失业率:U3:季调:当月值",
             "rawUnit": "%",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           },
           "ySource": {
             "provider": "iFinD EDB",
@@ -73955,7 +74086,7 @@
             "name": "美国:职位空缺率:非农部门:季调:当月值",
             "rawUnit": "%",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20260930"
+            "latestObservation": "20261031"
           },
           "explanation": {
             "what": "贝弗里奇曲线描述职位空缺率与失业率的负相关；曲线外移通常代表匹配效率下降。",
@@ -74920,7 +75051,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 0.0,
@@ -75865,11 +75997,12 @@
                 0.0,
                 0.0,
                 0.0,
+                0.0,
                 0.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
+              "latestObservation": "20261130",
               "latestValue": 0.0,
               "source": {
                 "provider": "iFinD EDB",
@@ -75878,7 +76011,7 @@
                 "name": "美国:失业率:U3:季调:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "U3三个月均值减过去12个月三个月均值低点"
             }
@@ -76961,7 +77094,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 52.3333,
@@ -78013,13 +78147,14 @@
                 79.0,
                 38.3333,
                 65.3333,
-                82.6667,
-                126.3333
+                63.6667,
+                101.3333,
+                56.0
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 126.3333,
+              "latestObservation": "20261130",
+              "latestValue": 56.0,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "美国劳工局",
@@ -78027,7 +78162,7 @@
                 "name": "美国:新增非农就业人数:私营:当月值:季调",
                 "rawUnit": "千人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "后向3个月均值"
             },
@@ -78234,7 +78369,8 @@
                 "20260731",
                 "20260831",
                 "20260930",
-                "20261031"
+                "20261031",
+                "20261130"
               ],
               "values": [
                 -1.6667,
@@ -78435,12 +78571,13 @@
                 87.0,
                 58.3333,
                 55.3333,
-                69.3333
+                63.0,
+                76.3333
               ],
               "color": "#c94c4c",
               "frequency": "月",
-              "latestObservation": "20261031",
-              "latestValue": 69.3333,
+              "latestObservation": "20261130",
+              "latestValue": 76.3333,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "ADP研究所",
@@ -78448,7 +78585,7 @@
                 "name": "美国:ADP新增私营就业人数:季调:当月值",
                 "rawUnit": "人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261031"
+                "latestObservation": "20261130"
               },
               "transformLabel": "原值÷1000后计算3个月均值"
             }
@@ -78736,13 +78873,19 @@
             {
               "period": "202609",
               "x": 86.0,
-              "y": 78.0,
+              "y": 21.0,
               "group": "history"
             },
             {
               "period": "202610",
-              "x": 86.0,
-              "y": 159.0,
+              "x": 67.0,
+              "y": 141.0,
+              "group": "history"
+            },
+            {
+              "period": "202611",
+              "x": 76.0,
+              "y": 6.0,
               "group": "history"
             }
           ],
@@ -78756,7 +78899,7 @@
             "name": "美国:ADP新增私营就业人数:季调:当月值",
             "rawUnit": "人",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           },
           "ySource": {
             "provider": "iFinD EDB",
@@ -78765,7 +78908,7 @@
             "name": "美国:新增非农就业人数:私营:当月值:季调",
             "rawUnit": "千人",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           },
           "explanation": {
             "what": "每个点是一月；45度线代表ADP与私人非农完全相同。",
@@ -78912,8 +79055,8 @@
     "主体页面数值由iFinD EDB重新提取；分行业时薪使用BLS CES官方序列。PPT只提供指标定义、阅读顺序和口径警示。"
   ],
   "rawSnapshots": {
-    "ifind": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_ifind_employment.json",
-    "blsSectorWages": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_wages.json",
-    "blsSectorEmployment": "data/raw/daily-refresh/20261112-manual/employment/20261112T111252+0000_bls_sector_employment.json"
+    "ifind": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_ifind_employment.json",
+    "blsSectorWages": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_wages.json",
+    "blsSectorEmployment": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
   }
 }
