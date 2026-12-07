@@ -13,12 +13,14 @@ import os
 import urllib.request
 import base64
 import calendar
+import copy
 import hashlib
 from html import unescape
 import re
 import io
 import math
 import posixpath
+import subprocess
 import xml.etree.ElementTree as ET
 import zipfile
 
@@ -97,13 +99,56 @@ DEFAULT_BACKUP_DIR = Path(os.environ.get('PCE_DISTRIBUTION_BACKUP_DIR',
                                         str(Path.home() / 'macro-data-archives' / 'pce-distribution')))
 
 
-def fetch_distribution(raw_dir: Path, backup_dir: Path = DEFAULT_BACKUP_DIR) -> dict:
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _ignored_project_raw(path: Path) -> bool:
+    root = PROJECT_ROOT.resolve()
+    resolved = Path(path).resolve()
+    if not resolved.is_relative_to(root / 'data' / 'raw'):
+        return False
+    check = subprocess.run(['git', '-C', str(root), 'check-ignore', '--quiet', '--',
+                            resolved.relative_to(root).as_posix()], capture_output=True)
+    if check.returncode not in (0, 1):
+        raise OSError('Cannot verify ignored raw scope: ' + check.stderr.decode(errors='replace'))
+    return check.returncode == 0
+
+
+def _load_previous_bundle(raw_dir: Path, old_bundle_path: Path | None = None) -> dict | None:
+    """Explicit full raw/PCE bundle, or the published raw in this ignored tree.
+
+    Never consult another research directory or credentials. Outside this
+    project's ignored data/raw, absence of an explicit path means no lookup.
+    A selected but missing/invalid history is fatal, never silently discarded.
+    """
+    explicit = old_bundle_path or os.environ.get('PCE_DISTRIBUTION_OLD_BUNDLE')
+    published = None
+    if explicit:
+        path = Path(explicit)
+    elif _ignored_project_raw(raw_dir):
+        published = json.loads((PROJECT_ROOT / 'src/data/usInflationData.json').read_text(encoding='utf-8'))
+        path = (PROJECT_ROOT / published['rawSnapshots']['ifind']).resolve()
+        if not _ignored_project_raw(path):
+            raise ValueError('Published raw snapshot is outside ignored project data/raw; use explicit old_bundle_path')
+    else:
+        return None
+    payload = json.loads(path.read_text(encoding='utf-8'))
+    bundle = payload.get('__pceDistribution', payload)
+    result = build_distribution(bundle)
+    if published is not None and result != published['actual']['pceDistribution']:
+        raise ValueError('Previous raw replay differs from published PCE distribution')
+    return bundle
+
+
+def fetch_distribution(raw_dir: Path, backup_dir: Path = DEFAULT_BACKUP_DIR,
+                       *, old_bundle_path: Path | None = None) -> dict:
     """Fetch a coherent batch; preserve originals in ignored raw + durable archive.
 
     Every resource has its own actual receipt time and SHA. The bundle includes
     both source bytes and their parsed tables, and replays without local files.
     A failed download or validation raises, never returning a partial dataset.
     """
+    previous = _load_previous_bundle(raw_dir, old_bundle_path)
     stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
     raw_dir, backup_dir = Path(raw_dir).resolve() / stamp, Path(backup_dir).resolve() / stamp
     if raw_dir == backup_dir:
@@ -135,6 +180,11 @@ def fetch_distribution(raw_dir: Path, backup_dir: Path = DEFAULT_BACKUP_DIR) -> 
     for path in (bundle['archivePath'], bundle['backupArchivePath']):
         Path(path).write_text(text, encoding='utf-8')
     build_distribution(bundle)
+    if previous is not None:
+        bundle = retain_history(bundle, previous)
+        text = json.dumps(bundle, ensure_ascii=False, indent=2, allow_nan=False)
+        for path in (bundle['archivePath'], bundle['backupArchivePath']):
+            Path(path).write_text(text, encoding='utf-8')
     return bundle
 
 
@@ -176,8 +226,124 @@ def parse_tables(bundle: dict) -> dict:
     }
 
 
+def _source_hashes(bundle: dict) -> tuple:
+    return tuple(bundle['resources'][name]['sha256'] for name in ('page', 'chart', 'detail'))
+
+
+def retain_history(current: dict, previous: dict) -> dict:
+    """Return a validated flat bundle retaining only snapshots supplying old months.
+
+    Both inputs are complete byte bundles, never arrays or file references.
+    Validate before pruning so corrupt/invalid redundant history cannot hide.
+    """
+    build_distribution(current)
+    build_distribution(previous)
+    merged = copy.deepcopy(current)
+    prior_single = {k: v for k, v in previous.items() if k != 'archivedHistoryBundles'}
+    archives = [*previous.get('archivedHistoryBundles', []), prior_single,
+                *current.get('archivedHistoryBundles', [])]
+    archives.sort(key=lambda a: datetime.fromisoformat(a['resources']['page']['fetchedAt']))
+    merged['archivedHistoryBundles'] = copy.deepcopy(archives)
+    replay = build_distribution(merged)
+    used = {tuple(p[name + 'Sha'] for name in ('page', 'chart', 'detail'))
+            for p in replay['periodProvenance'] if p['retainedFromArchive']}
+    kept, seen = [], set()
+    for archive in merged['archivedHistoryBundles']:
+        key = _source_hashes(archive)
+        if key in used and key not in seen:
+            kept.append(archive)
+            seen.add(key)
+    if kept:
+        merged['archivedHistoryBundles'] = kept
+    else:
+        merged.pop('archivedHistoryBundles')
+    build_distribution(merged)
+    return merged
+
+
+def _history_times(bundle: dict) -> list:
+    if set(bundle['resources']) != {'page', 'chart', 'detail'}:
+        raise ValueError('History snapshot resource identity differs')
+    times = [datetime.fromisoformat(bundle['resources'][name]['fetchedAt'])
+             for name in ('page', 'chart', 'detail')]
+    if times != sorted(times):
+        raise ValueError('Snapshot resource chronology reversed')
+    return times
+
+
 def build_distribution(bundle: dict) -> dict:
-    """Rebuild exclusively from archived original bytes, with no network access."""
+    """Pure replay; archive times are bounded by this download, not wall clock."""
+    current = _build_single_distribution(bundle)
+    history = bundle.get('archivedHistoryBundles', [])
+    if not isinstance(history, list):
+        raise ValueError('archivedHistoryBundles must be a flat list')
+    if not history:
+        return current  # Preserve the complete legacy no-history output.
+    current_times = _history_times(bundle)
+    sources, previous_times = [], None
+    seen_hashes, acquisitions = set(), {tuple(current_times): _source_hashes(bundle)}
+    for archive in history:
+        if not isinstance(archive, dict) or 'archivedHistoryBundles' in archive:
+            raise ValueError('archivedHistoryBundles must contain flat original bundles')
+        parsed = _build_single_distribution(archive)
+        times = _history_times(archive)
+        if times != current_times and times[-1] > current_times[0]:
+            raise ValueError('History snapshot is future relative to current download')
+        if previous_times is not None and times != previous_times and times[0] < previous_times[-1]:
+            raise ValueError('History snapshot chronology reversed or overlapping')
+        if parsed['periods'][-1] > current['periods'][-1]:
+            raise ValueError('History observation is future relative to current chart')
+        previous_times = times
+        key = _source_hashes(archive)
+        acquisition = tuple(times)
+        if acquisition in acquisitions and acquisitions[acquisition] != key:
+            raise ValueError('Snapshot acquisition identity conflicts with source bytes')
+        acquisitions[acquisition] = key
+        if key not in seen_hashes:
+            sources.append((archive, parsed))
+            seen_hashes.add(key)
+    selected = {}
+    for archive, parsed in sources:
+        for index, period in enumerate(parsed['periods']):
+            if period < current['periods'][0]:
+                selected[period] = (archive, parsed, index, True)
+    for index, period in enumerate(current['periods']):
+        selected[period] = (bundle, current, index, False)
+    periods = sorted(selected)
+    ordinals = [int(p[:4]) * 12 + int(p[4:]) for p in periods]
+    if ordinals != list(range(ordinals[0], ordinals[-1] + 1)):
+        raise ValueError('Combined history has missing months; no interpolation')
+    values = [[selected[p][1]['buckets'][i]['values'][selected[p][2]]
+               for p in periods] for i in range(len(BUCKETS))]
+    provenance = []
+    for period in periods:
+        archive, parsed, _, retained = selected[period]
+        resources = archive['resources']
+        provenance.append({'period': period, 'fetchedAt': parsed['source']['fetchedAt'],
+                           'retainedFromArchive': retained,
+                           **{name + 'Sha': resources[name]['sha256'] for name in ('page', 'chart', 'detail')},
+                           'resourceFetchedAt': {name: resources[name]['fetchedAt']
+                                                 for name in ('page', 'chart', 'detail')}})
+    downloaded = len(current['periods'])
+    current['periods'] = periods
+    for bucket, series in zip(current['buckets'], values):
+        bucket['values'] = series
+    sums = [math.fsum(row[i] for row in values) for i in range(len(periods))]
+    current['quality']['monthlySums'] = sums
+    current['quality']['maximumSumResidual'] = max(abs(v - 100) for v in sums)
+    current['periodProvenance'] = provenance
+    current['methodology']['coverage'] = (
+        f'本次下载{downloaded}月+归档保留{len(periods) - downloaded}月=展示{len(periods)}月：'
+        f'{periods[0]}—{periods[-1]}。当前窗口采用本次官方修订；保留段是旧vintage，不是首次发布值；'
+        '最新明细仍当前。使用全部分项（含被截尾项目），不是截尾后分布。缺失不插值；'
+        '不使用截尾均值历史反推分布，不构造同比。')
+    current['notes'][0] = ('本次下载窗口为当前版本，可能随BEA修订；归档保留段是原取得时刻的旧vintage，'
+                           '不是逐月首次发布版本，也不声称已按本次BEA修订。逐月原件SHA与取得时间见periodProvenance；最新明细仍当前。')
+    return current
+
+
+def _build_single_distribution(bundle: dict) -> dict:
+    """Strict original single-snapshot parser; no history, files or network."""
     if bundle.get('schemaVersion') != 1:
         raise ValueError('Unsupported PCE archive schema')
     resources = bundle['resources']

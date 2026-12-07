@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "code": "G012203163",
+      "name": "韩国:出口金额:当月同比",
+      "unit": "%",
+      "frequency": "月",
+      "date": "20261130",
+      "officialRoundedValue": "100.2",
+      "decimalPlaces": 1,
+      "sourceUrl": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view",
+      "releaseDate": "2026-12-01",
+      "provisional": true,
+      "evidenceChannel": "official-search-content-qualified-not-local-HTML-download",
+      "evidenceSHA256": "ec0c154608571f64f4b6a9b5e08e063b28c5f4025a0633e42f37adb304216845"
+    }
+  ]
+}

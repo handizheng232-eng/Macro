@@ -49,8 +49,8 @@ jobs:
         run: npm run build
       - name: Verify monthly policy reality and entire inherited publication chain
         run: |
-          python -B -m unittest discover -s scripts -p 'test_verify_policy_reality_publish.py' -v
-          python -B scripts/verify_policy_reality_publish.py --legacy-tests --dist dist
+          python -B -m unittest discover -s scripts -p 'test_*v3*.py' -v
+          python -B scripts/verify_macro_refresh_v3_publish.py --legacy-tests --dist dist
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact

@@ -11,7 +11,9 @@ import argparse
 import csv
 import io
 import json
+import math
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -186,6 +188,31 @@ def month_end_series(data: tuple[list[str], list[float]]) -> tuple[list[str], li
     return [date for date, _ in deduped], [value for _, value in deduped]
 
 
+def validate_ifind_range(code: str, dates: list[str], values: list[float], bounds: tuple[float, float]) -> list[dict[str, Any]]:
+    """Retain normal bounds; admit only separately evidenced dated outliers."""
+    if not dates or len(dates) != len(values):
+        raise ValueError('range input shape differs')
+    spec = next(item for item in SERIES_SPEC.values() if item[0] == code)
+    entries = json.loads((REPO_ROOT / 'scripts/fixtures/macro_range_exceptions.json').read_bytes())['entries']
+    admitted = []
+    for date, value in zip(dates, values):
+        if not math.isfinite(value):
+            raise ValueError(f'range check failed for {code}: non-finite value')
+        if bounds[0] <= value <= bounds[1]:
+            continue
+        matches = [entry for entry in entries if
+                   (entry['code'], entry['name'], entry['unit'], entry['frequency'], entry['date']) ==
+                   (code, spec[1], spec[3], spec[4], date)]
+        if len(matches) != 1:
+            raise ValueError(f'range check failed for {code} at {date}: no reviewed exception')
+        entry = matches[0]
+        step = Decimal(1).scaleb(-entry['decimalPlaces'])
+        if Decimal(str(value)).quantize(step, rounding=ROUND_HALF_UP) != Decimal(entry['officialRoundedValue']):
+            raise ValueError(f'range check failed for {code} at {date}: official precision mismatch')
+        admitted.append(dict(entry))
+    return admitted
+
+
 def fetch_all(token: str) -> dict[str, dict[str, Any]]:
     end = datetime.now(timezone.utc).date().isoformat()
     result: dict[str, dict[str, Any]] = {}
@@ -202,9 +229,10 @@ def fetch_all(token: str) -> dict[str, dict[str, Any]]:
         payload = fetch_indicator(token, code, start, end)
         dates, values = fetch_response_series(payload, code)
         assert_full_history(dates, metadata, code)
-        if not all(bounds[0] <= value <= bounds[1] for value in values):
-            raise ValueError(f"range check failed for {key}: {min(values)}..{max(values)}")
+        exceptions = validate_ifind_range(code, dates, values, bounds)
         result[key] = {"metadata": metadata, "payload": payload}
+        if exceptions:
+            result[key]['rangeVerification'] = exceptions
         print(f"verified {key}: {code} {dates[0]}..{dates[-1]} ({len(dates)})")
     return result
 

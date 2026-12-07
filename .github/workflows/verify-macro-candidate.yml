@@ -23,26 +23,38 @@ jobs:
           node-version: 22
           cache: npm
       - name: Install locked dependencies
-        run: npm ci
+        run: |
+          npm ci
+          npm ci --prefix comments-worker
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install public test dependencies
+        run: python -m pip install -r scripts/requirements-data-tests.txt
       - name: Lint
         run: npm run lint
       - name: Complete frontend at the unchanged production budget
         run: |
           set -o pipefail
-          npm test -- --testTimeout=12000 --maxWorkers=1 2>&1 | tee frontend-ci.log
+          npm test -- --testTimeout=12000 --maxWorkers=1 2>&1 | tee "$RUNNER_TEMP/frontend-ci.log"
+      - name: Test isolated comments backend (no secrets)
+        run: npm test --prefix comments-worker
       - name: Build exact candidate
+        env:
+          VITE_CUSTOM_COMMENTS_ENABLED: "true"
+          VITE_COMMENTS_API: https://macro-replay-comments.handizheng232.workers.dev
         run: npm run build
-      - name: Public successor contract unit tests
+      - name: Public successor and complete immutable predecessor chain
         run: |
-          python -B -m unittest discover -s scripts -p 'test_macro_refresh_v2_snapshot.py' -v
-          python -S -B -m unittest discover -s scripts -p 'test_cpi_correction_snapshot.py' -v
-          python -S -B -m unittest discover -s scripts -p 'test_verify_cpi_correction_publish.py' -v
+          python -B -m unittest discover -s scripts -p 'test_*v3*.py' -v
+          python -B scripts/verify_macro_refresh_v3_publish.py --candidate-quality --legacy-tests
       - name: Save validation evidence and candidate build
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: macro-candidate-validation
           path: |
-            frontend-ci.log
+            ${{ runner.temp }}/frontend-ci.log
             dist
           if-no-files-found: error
