@@ -14,7 +14,8 @@ it('首次可得日期晚于截面时卸载来源、依赖事件标题与原件�
       observationPeriod: '测试', expectation: '', expectationSourceIds: [], reality: '测试',
       realitySourceIds: ['late-proof'], interpretation: '', marketResponse: '', confidence: '测试' }],
   } as HistoryReplayData
-  render(<HistoryReplay data={data} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={data} onBack={() => {}} />)
+  expect(screen.getByRole('rowheader', { name: /依赖十月来源的九月事件测试/ })).toBeInTheDocument()
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2026-09-30' } })
   expect(screen.queryByText('后发确认来源测试')).not.toBeInTheDocument()
   expect(screen.queryByRole('rowheader', { name: /依赖十月来源的九月事件测试/ })).not.toBeInTheDocument()
@@ -29,7 +30,7 @@ it('历史截面不显示只有更晚追溯来源才能确认的事件标题', (
       availableFrom: '2026-05-22', observationPeriod: '测试', expectation: '', expectationSourceIds: [],
       reality: '', realitySourceIds: [], interpretation: '', marketResponse: '', confidence: '测试' }],
   } as HistoryReplayData
-  render(<HistoryReplay data={data} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={data} onBack={() => {}} />)
   expect(screen.getByRole('rowheader', { name: /只有五月来源的提名测试/ })).toBeInTheDocument()
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2026-04-01' } })
   expect(screen.queryByRole('rowheader', { name: /只有五月来源的提名测试/ })).not.toBeInTheDocument()

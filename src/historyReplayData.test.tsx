@@ -76,7 +76,7 @@ it('短摘录缺失时明确标注页码已核而非留空或补造原文', () =
 
 it('截止筛选事件、来源、研报并隐藏事后判断，恢复日期返回完整资料', async () => {
   const user = userEvent.setup()
-  render(<HistoryReplay data={fixture} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={fixture} onBack={() => {}} />)
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2026-09-16' } })
   expect(screen.getByRole('rowheader', { name: /测试会议/ })).toBeInTheDocument()
   expect(screen.queryByRole('rowheader', { name: /测试修订/ })).not.toBeInTheDocument()
@@ -96,7 +96,7 @@ it('截止筛选事件、来源、研报并隐藏事后判断，恢复日期返�
 
 it('显示精确来源URL，检索双资料库，本地授权路径不成为下载链接', async () => {
   const user = userEvent.setup()
-  render(<HistoryReplay data={fixture} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={fixture} onBack={() => {}} />)
   expect(screen.getByRole('link', { name: '测试事前来源 ↗' })).toHaveAttribute('href', 'https://example.org/prior')
   const details = screen.getByLabelText('来源库 / 研报库明细')
   expect(details.tagName).toBe('DETAILS')
@@ -230,7 +230,7 @@ const marketPaths = {
 }
 
 it('真实行情按百分比同轴和非DXY美元独立轴显示，null断线且缺口文案随真实序列改变', () => {
-  render(<HistoryReplay data={{ ...fixture, marketPaths }} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={{ ...fixture, marketPaths }} onBack={() => {}} />)
   const region = screen.getByRole('region', { name: '真实行情路径' })
   const rates = within(region).getByRole('img', { name: '利率路径（%）' })
   const dollar = within(region).getByRole('img', { name: '贸易加权广义美元指数（2006年1月=100）' })
@@ -253,7 +253,7 @@ it('沿用审计行情原生单位，percent_per_annum两条国债收益率合�
   const nativePaths = { ...marketPaths, series: marketPaths.series.map((series) => ({
     ...series, unit: series.unit === '%' ? 'percent_per_annum' : 'index_Jan2006_100',
   })) }
-  render(<HistoryReplay data={{ ...fixture, marketPaths: nativePaths }} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={{ ...fixture, marketPaths: nativePaths }} onBack={() => {}} />)
   const rates = screen.getByRole('img', { name: '利率路径（%）' })
   expect(rates.querySelectorAll('path[data-series-id]')).toHaveLength(2)
   expect(screen.getByRole('img', { name: '贸易加权广义美元指数（2006年1月=100）' })).toBeInTheDocument()
@@ -264,7 +264,7 @@ it('历史行情只含严格可得且已发布的观测，不泄漏国债未确�
     ...series, status: '当前获取的事后状态', limitations: ['事后区间变化为隐藏数字'],
     derivedIntervalChange: { change: '隐藏衍生数值' },
   })) }
-  render(<HistoryReplay data={{ ...fixture, marketPaths: paths }} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={{ ...fixture, marketPaths: paths }} onBack={() => {}} />)
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2026-09-12' } })
   const region = screen.getByRole('region', { name: '真实行情路径' })
   expect(region.textContent).not.toContain('4.12')
@@ -292,7 +292,7 @@ it('历史行情只含严格可得且已发布的观测，不泄漏国债未确�
 })
 
 it('顶部方法框架紧随标题、先于日期工具与市场配对，历史截面仍保留', () => {
-  const { container } = render(<HistoryReplay data={fixture} onBack={() => {}} />)
+  const { container } = render(<HistoryReplay legacyMarketSections data={fixture} onBack={() => {}} />)
   const framework = screen.getByRole('figure', { name: '复盘方法框架' })
   expect(container.querySelector('.replay-heading')?.nextElementSibling).toBe(framework)
   expect(within(framework).getAllByRole('listitem').map((node) => node.textContent)).toEqual([
@@ -316,7 +316,7 @@ it('前置综合分析呈现观点到验证链、解析引用，不重复摘要�
       sourceIds: ['prior', 'unsafe', 'missing-source'], reportIds: ['analysis-report', 'missing-report'],
     }], limitations: ['测试综合研究局限'] },
   }
-  render(<HistoryReplay data={data} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={data} onBack={() => {}} />)
   const analysis = screen.getByRole('region', { name: '综合市场分析' })
   expect(analysis.closest('details')).toBeNull()
   expect(screen.getByRole('figure', { name: '复盘方法框架' }).compareDocumentPosition(analysis) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
@@ -550,7 +550,7 @@ it.each(['2026-09-16', '2026-09-30'])('讲话日早于截止%s仍不得把首次
   }], events: fixture.events.map((event) => event.id === 'meeting' ? { ...event,
     reality: 'FINAL版本才有的问答现实', realitySourceIds: ['speech-final'],
   } : event) }
-  render(<HistoryReplay data={data} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={data} onBack={() => {}} />)
   fireEvent.click(screen.getByText(/来源库 \/ 研报库.*点击展开/))
   expect(screen.getByRole('heading', { name: '记者会FINAL逐字稿' })).toBeInTheDocument()
   expect(screen.getAllByText('FINAL版本才有的问答现实')).toHaveLength(1)
@@ -570,7 +570,7 @@ it.each(['2026-09-16', '2026-09-30'])('讲话日早于截止%s仍不得把首次
 })
 
 it('删独立时间轴后市场配对仍保留观察期、来源和有边界的研究解释', () => {
-  render(<HistoryReplay data={fixture} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={fixture} onBack={() => {}} />)
   const pairs = screen.getByRole('region', { name: '市场路径对照' })
   expect(pairs).toHaveTextContent('观察期：2026年8月')
   expect(pairs).toHaveTextContent('研究解释（非事实）：事后解释内容')
@@ -597,7 +597,7 @@ it('研究明细用可读事件名和材料说明代替内部ID，原文日期�
 })
 
 it('没有可用事前来源时不得把后来观点呈现为当时预期', () => {
-  render(<HistoryReplay data={fixture} onBack={() => {}} />)
+  render(<HistoryReplay legacyMarketSections data={fixture} onBack={() => {}} />)
   expect(screen.queryByText('后来写的预期')).not.toBeInTheDocument()
   expect(screen.getAllByText('缺少当时可得来源，暂不作结论').length).toBeGreaterThan(0)
 })

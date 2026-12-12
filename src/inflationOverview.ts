@@ -51,7 +51,7 @@ export const inflationSubperiods: OverviewSubperiod[] = [
     extraSources: [{ href: qtPlan, label: '缩表实施计划' }, { href: statement('20220615'), label: '2022-06-15 声明' }],
   },
   {
-    number: '09.3', period: '2022-12-01至2023-02-28', title: '加息降速与终点之争', status: '待复盘',
+    number: '09.3', period: '2022-12-01至2023-02-28', title: '加息降速与终点之争', status: '阶段性已发布 · 重点号覆盖不足',
     thesis: '阶段观察：加息步幅收窄，但继续收紧的方向并未在当时结束。',
     fed: '12月14日目标区间升至4.25%—4.50%，2月1日升至4.50%—4.75%；两次声明仍预计继续加息，QT继续。',
     treasury: '待检验问题：加息降速是否被定价为更低的终点，或只是更慢到达同一终点？',

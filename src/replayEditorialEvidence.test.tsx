@@ -56,7 +56,7 @@ it('四条同单位图线有不同视觉标识，不让第四条与第一条重�
     observations: [1, 2].map(day => ({ date: `1999-01-0${day}`, value: index + day, releaseDate: null, historicalAsOfEligible: false })),
   }))
   const data: HistoryReplayData = { title: 'TEST ONLY 图线', startDate: '1999-01-01', asOf: '1999-01-02', summary: [], events: [], sources: [], hypotheses: [], acquisition: [], reports: [], marketPaths: { series } }
-  const { container } = render(<HistoryReplay data={data} onBack={() => {}} />)
+  const { container } = render(<HistoryReplay legacyMarketSections data={data} onBack={() => {}} />)
   const paths = Array.from(container.querySelectorAll('path[data-series-id]'))
   expect(paths).toHaveLength(4)
   expect(new Set(paths.map(path => `${path.getAttribute('stroke')}|${path.getAttribute('stroke-dasharray')}`)).size).toBe(4)
