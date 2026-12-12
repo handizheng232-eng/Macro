@@ -53,7 +53,7 @@ export interface ReplayMarketSeries {
   sourceMetadata?: { provider?: string | null; institution?: string | null; code?: string | null; name?: string | null; rawUnit?: string | null; sourceUpdateDate?: string | null; updateDate?: string | null; inheritedTransformation?: string | null }
 }
 export interface ReplayMarketPaths {
-  chartSpecs?: { id: string; seriesIds: string[]; unit: string; note?: string }[]
+  chartSpecs?: { id: string; seriesIds: string[]; unit: string; title?: string; note?: string }[]
   approvedCharts?: { src: string; title: string; seriesIds: string[] }[]
   series: ReplayMarketSeries[]; sources?: unknown; eventWindows?: unknown
   derivedSeries?: { id: string; title: string; unit: string }[]
@@ -124,6 +124,11 @@ interface PriorityCoverage {
   articles: { sourceId: string; title: string; account: string; institution: string; date: string; original: boolean; used: boolean; kind: string; reason: string; bodyNodeIds: string[] }[]
 }
 export interface HistoryReplayData {
+  wechatReview35?: {
+    monthly: { month: string; admit: number; used: number; priority: number; adoptedPriority: number; gap: number; firms: number; usedFirms: number; one: string; two: string; selectedOne: string; selectedTwo: string }[]
+    accounts: { account: string; cells: string[] }[]
+  }
+  localPresentation?: { researchStatus: string; sourceScopeNote: string; institutionNote: string }
   reviewProjection?: { schema: string; statusOverlay: string; fullStageReady: boolean; publicationAuthorized: boolean; conclusion: ReplayAnalysisEntry[]; readingNotes: ReplayAnalysisEntry[]; monthlyProgress: { topicId: string; paragraphs: ReplayAnalysisEntry[] }[]; neededEvidence: { id: string; purpose: string }[] }
   priorityCoverage?: PriorityCoverage
   sourceMethodology?: { general: string[]; bySource: { sourceId: string; note: string }[] }
@@ -256,7 +261,7 @@ function MarketPaths({ paths, cutoff, historical, approvedChartPeriod }: { paths
     <header><h2>真实行情路径</h2><span>{historical ? '历史截面 · 仅已确认可得观测' : '当前取得的追溯路径 · 不等同于历史时点可得版本'}</span></header>
     {historical && <p className="replay-notice">historicalAsOfEligible 必须为 true，且 releaseDate 不晚于截止日。首次发布日期未确认的国债值不进入历史截面；当前取得时间不替代首次发布日期。</p>}
     <p className="replay-notice">{paths.chartSpecs ? '利率以百分比标示；基点利差和美元独立轴，贸易加权广义美元指数不是DXY。' : '利率 % 两线同轴；美元独立轴，贸易加权广义美元指数不是DXY。'}原始单位单独显示；null 不填补，不伪造首次发布日期，不将同期变化归因于单一事件。</p>
-    <div className="replay-path-grid">{paths.chartSpecs ? paths.chartSpecs.map(spec => <div key={spec.id} data-chart-spec={spec.id}><MarketPathChart series={spec.seriesIds.map(id => series.find(s => s.id === id)!)} title={chartTitles[spec.id] || spec.id} unit={spec.unit} />{spec.note && <p>{spec.note}</p>}</div>) : paths.approvedCharts && !historical ? paths.approvedCharts.map(chart => <figure className="replay-path-chart" key={chart.src}><figcaption><h3>{chart.title}</h3></figcaption><p className="replay-swipe-hint">小屏可横向滑动查看完整坐标与曲线</p><div className="replay-chart-scroll"><img data-approved-market-chart src={chart.src} alt={chart.title} style={{ minWidth: 900, width: '100%', height: 'auto', display: 'block' }} /></div><p>{chart.seriesIds.map(id => marketSeriesLabel(paths, id)).join('；')}。观察期：{approvedChartPeriod ? (chart.src === 'replay-rate-liftoff/06-event-window.svg' ? '2022年5月4日至2022年5月5日' : approvedChartPeriod) : '2021年12月1日至2022年3月15日'}；来源与逐点记录见下。当前回取，不是当时快照。</p></figure>) : <>{rates.length > 0 && <MarketPathChart series={rates} title="利率路径" unit="%" />}{others.map((item) => <MarketPathChart key={item.id} series={[item]} title={item.title} unit={chartUnit(item.unit)} />)}</>}</div>
+    <div className="replay-path-grid">{paths.chartSpecs ? paths.chartSpecs.map(spec => <div key={spec.id} data-chart-spec={spec.id}><MarketPathChart series={spec.seriesIds.map(id => series.find(s => s.id === id)!)} title={spec.title || chartTitles[spec.id] || spec.id} unit={spec.unit} />{spec.note && <p>{spec.note}</p>}</div>) : paths.approvedCharts && !historical ? paths.approvedCharts.map(chart => <figure className="replay-path-chart" key={chart.src}><figcaption><h3>{chart.title}</h3></figcaption><p className="replay-swipe-hint">小屏可横向滑动查看完整坐标与曲线</p><div className="replay-chart-scroll"><img data-approved-market-chart src={chart.src} alt={chart.title} style={{ minWidth: 900, width: '100%', height: 'auto', display: 'block' }} /></div><p>{chart.seriesIds.map(id => marketSeriesLabel(paths, id)).join('；')}。观察期：{approvedChartPeriod ? (chart.src === 'replay-rate-liftoff/06-event-window.svg' ? '2022年5月4日至2022年5月5日' : approvedChartPeriod) : '2021年12月1日至2022年3月15日'}；来源与逐点记录见下。当前回取，不是当时快照。</p></figure>) : <>{rates.length > 0 && <MarketPathChart series={rates} title="利率路径" unit="%" />}{others.map((item) => <MarketPathChart key={item.id} series={[item]} title={item.title} unit={chartUnit(item.unit)} />)}</>}</div>
     <div className="replay-path-metadata">{series.map((item) => {
       const valid = item.observations.filter(finiteObservation)
       const latest = valid.at(-1)
@@ -348,9 +353,9 @@ function MonthlyReplayResearch({ data }: { data: HistoryReplayData }) {
   </details>
 }
 
-function ResearchEvidence({ items, reports, channel = '星球', coverage, sources = [], events = [], readingId, verifiedReview = false }: { items: ReplayResearchEvidence[]; reports: ReplayReport[]; channel?: '星球' | 'Wind' | '微信' | '本地研报'; coverage?: ReplayWechatCoverage; sources?: ReplaySource[]; events?: ReplayEvent[]; readingId?: string; verifiedReview?: boolean }) {
+function ResearchEvidence({ items, reports, channel = '星球', coverage, sources = [], events = [], readingId, verifiedReview = false, starNote }: { items: ReplayResearchEvidence[]; reports: ReplayReport[]; channel?: '星球' | 'Wind' | '微信' | '本地研报'; coverage?: ReplayWechatCoverage; sources?: ReplaySource[]; events?: ReplayEvent[]; readingId?: string; verifiedReview?: boolean; starNote?: string }) {
   const pricingCount = channel === 'Wind' ? items.filter(item => item.claimType === 'market_pricing_snapshot').length : 0
-  const omittedLabel = verifiedReview && !items.length ? (channel === '星球' ? '历史可得待确认' : '未单列，见综合分析及来源库') : undefined
+  const omittedLabel = verifiedReview && !items.length ? (channel === '星球' ? (starNote ?? '历史可得待确认') : '未单列，见综合分析及来源库') : undefined
   const countLabel = omittedLabel || (pricingCount ? `${items.length - pricingCount}条观点 + ${pricingCount}条市场定价描述` : `${items.length}`)
   return <details className="replay-disclosure" id={readingId} aria-label={`${channel}观点明细`}>
     <summary>{readingId ? <h2><ReadingLabel id={readingId}>{channel}观点明细</ReadingLabel></h2> : `${channel}观点明细`} · {countLabel}（点击展开）</summary>
@@ -442,8 +447,9 @@ function reviewSourceTitle(source: ReplaySource) {
   return match && names[match[1]] ? `${formatReplayDate(match[2])} · ${names[match[1]]}` : names[source.title] || source.title
 }
 function ReviewedParagraph({ entry, data, mirror = false, analysis = false, opening = false }: { entry: ReplayAnalysisEntry; data: HistoryReplayData; mirror?: boolean; analysis?: boolean; opening?: boolean }) {
-  const heading = opening ? entry.text.match(/^([^｜]+)｜/)?.[1] : undefined
-  return <>{heading && <h3 data-reviewed-heading={entry.id}>{heading}</h3>}<p data-analysis-text={analysis || undefined} data-reviewed-text={mirror ? undefined : entry.id}>{reviewText(heading ? entry.text.slice(heading.length + 1) : entry.text)}</p><div className="replay-entry-references" aria-label="本段研究依据">{entry.citationAliases?.map((alias, index) => {
+  const headingPrefix = opening ? entry.text.match(/^([^｜]+)｜/)?.[1] : undefined
+  const heading = opening ? headingPrefix || entry.title : undefined
+  return <>{heading && <h3 data-reviewed-heading={entry.id}>{heading}</h3>}<p data-analysis-text={analysis || undefined} data-reviewed-text={mirror ? undefined : entry.id}>{reviewText(headingPrefix ? entry.text.slice(headingPrefix.length + 1) : entry.text)}</p><div className="replay-entry-references" aria-label="本段研究依据">{entry.citationAliases?.map((alias, index) => {
     const source = data.sources.find(s => s.citationAliases?.includes(alias))
     if (!source) return <span className="replay-missing" key={alias}>来源未映射</span>
     const title = reviewSourceTitle(source)
@@ -521,7 +527,13 @@ function setReadingBlocks(open: boolean) {
   })
 }
 
-export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string }) {
+// Only the already published editions retain the two standalone market blocks.
+const legacyMarketEditions = new Set([
+  '2021-12-01:加速Taper与转鹰准备', '2022-03-16:加息启动与缩表定调', '2022-06-01:激进加息与QT并行',
+  '2025-01-01:关税迷雾下的暂停', '2025-09-01:再降息与QT收官', '2026-01-01:鹰派换届与反转酝酿', '2026-09-01:重启加息：政策反转',
+])
+
+export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute, legacyMarketSections = legacyMarketEditions.has(`${data.startDate}:${data.title}`) }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string; legacyMarketSections?: boolean }) {
   // Isolated candidate opt-in: preserve all published sibling projections.
   const rateLiftoffCandidate = data.title === '加息启动与缩表定调' && data.startDate === '2022-03-16' && data.endDate === '2022-05-31'
   const [expandedTopics, setExpandedTopics] = useState<string[]>([])
@@ -529,7 +541,8 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
   const [query, setQuery] = useState('')
   const cutoff = selectedCutoff && selectedCutoff <= data.asOf ? selectedCutoff : data.asOf
   const historical = Boolean(cutoff && cutoff < data.asOf)
-  const hasMarketValues = !(historical && data.localReview) && Boolean(data.marketPaths?.series.some((series) => series.observations.some(finiteObservation)))
+  const hasMarketValues = legacyMarketSections && !(historical && data.localReview) && Boolean(data.marketPaths?.series.some((series) => series.observations.some(finiteObservation)))
+  const showMarketComparison = legacyMarketSections && !data.partialRelease
   const sources = data.sources.filter((source) => (knownBy(source.date, cutoff) || (!historical && source.retrospectiveOnly)) && (!historical || (source.historicalAsOfEligible !== false && availableBy(source, cutoff))))
   const matches = (values: string[]) => values.join(' ').toLowerCase().includes(query.trim().toLowerCase())
   const availableSources = sources.filter((source) => (safeUrl(source.url) || data.partialRelease || data.localReview) && matches([source.title, source.publisher, source.kind, historical ? '' : source.note, historical ? '' : source.status]))
@@ -575,7 +588,7 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
     { id: 'reading-hypotheses', title: '判断与反证' },
     ...(!historical && !data.partialRelease ? ['星球', 'Wind', '微信'].map(channel => ({ id: `reading-evidence-${channel}`, title: `${channel}观点明细` })) : []),
     ...(hasMarketValues ? [{ id: 'reading-paths', title: '真实行情路径' }] : []),
-    ...(!data.partialRelease ? [{ id: 'reading-comparison', title: '市场预期与现实路径对照' }] : []),
+    ...(showMarketComparison ? [{ id: 'reading-comparison', title: '市场预期与现实路径对照' }] : []),
     { id: 'reading-library', title: '来源库 / 研报库' },
     { id: 'reading-acquisition', title: '下载渠道状态' },
   ])
@@ -601,7 +614,7 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
     {readingControls && <div className="replay-reading-toolbar"><button type="button" onClick={() => setReadingBlocks(true)}>展开全篇大板块</button><button type="button" onClick={() => setReadingBlocks(false)}>收起全篇大板块</button><span>仅控制一级模块；主题正文与来源明细保持各自状态。</span></div>}
     {!historical && <ReadingBlock enabled={readingControls} id="reading-analysis" title={data.marketAnalysis?.title || '研究摘要'} intro="当前资料综合研究 · 非历史时点预期">
     {(data.marketAnalysis ? <section className="replay-panel replay-market-analysis" aria-label="综合市场分析">
-      <header><h2>{data.marketAnalysis.title}</h2><span>{data.localReview ? (data.reviewProjection ? '父方限定准入 · 阶段性研究已发布' : rateLiftoffCandidate ? '父方限定准入 · 阶段性研究发布' : '限定准入 · 阶段性研究发布') : data.experimentStatus ? '保留基线正文；新增公众号限定观点纳入对应主题' : data.partialRelease ? '已审核内容阶段性整理' : '当前完整资料综合研究'} · 非历史时点预期</span></header>
+      <header><h2>{data.marketAnalysis.title}</h2><span>{data.localPresentation?.researchStatus ?? (data.localReview ? (data.reviewProjection ? '父方限定准入 · 阶段性研究已发布' : rateLiftoffCandidate ? '父方限定准入 · 阶段性研究发布' : '限定准入 · 阶段性研究发布') : data.experimentStatus ? '保留基线正文；新增公众号限定观点纳入对应主题' : data.partialRelease ? '已审核内容阶段性整理' : '当前完整资料综合研究')} · 非历史时点预期</span></header>
       <div className="replay-analysis-conclusion" aria-label="阶段开篇总述">{data.reviewProjection ? data.reviewProjection.conclusion.map(entry => <ReviewedParagraph key={entry.id} entry={entry} data={data} opening />) : data.marketAnalysis.conclusion.split(/\r?\n\s*\r?\n/).filter(paragraph => paragraph.trim()).map((paragraph, index) => <Fragment key={index}>{data.marketAnalysis?.conclusionHeadings?.[index] && <h3>{data.marketAnalysis.conclusionHeadings[index]}</h3>}<p>{displayResearchText(paragraph, data)}</p></Fragment>)}</div>
       <nav className="replay-topic-directory" aria-label="综合分析主题目录">{data.marketAnalysis.sections.map((section, index) => <a key={section.id} href={`#replay-topic-${index}`} onClick={event => {
         // This dashboard uses hash routes. Local reading anchors must not navigate
@@ -643,19 +656,19 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
 
     <section className="replay-panel" aria-label="判断与反证"><header><h2>判断与反证</h2><span>工作假说，不是既定结论</span></header>{historical ? <p className="replay-empty">历史截面不展示当前判断与反证状态。</p> : data.hypotheses.length ? data.hypotheses.map((hypothesis) => <article className="replay-hypothesis" key={hypothesis.title}><small>{hypothesis.status}</small><h3>{hypothesis.title}</h3><dl><dt>验证条件</dt><dd>{hypothesis.test}</dd><dt>反证 / 失效条件</dt><dd>{hypothesis.invalidator}</dd></dl></article>) : <p className="replay-empty">判断准备中，等待证据支持。</p>}<div className="replay-framework"><h3>宏观框架联查</h3><p>这些链接进入实际宏观模块，当前模块数据不代表历史时点版本。</p>{US_MACRO_PAGES.map((page) => <a key={page.slug} href={`#framework/${page.slug}`}>{page.label} ↗</a>)}</div></section>
     </ReadingBlock>
-    {!historical && !data.partialRelease && <ResearchEvidence verifiedReview={Boolean(data.localReview?.verifiedCoverage)} readingId={readingControls ? 'reading-evidence-星球' : undefined} items={data.researchEvidence || []} reports={data.reports} sources={sources} events={events} />}
+    {!historical && !data.partialRelease && <ResearchEvidence verifiedReview={Boolean(data.localReview?.verifiedCoverage)} starNote={data.wechatReview35 && data.localReview?.verifiedCoverage?.star.obtained === 0 ? '按本篇网页年月范围结项，未取得当期材料' : undefined} readingId={readingControls ? 'reading-evidence-星球' : undefined} items={data.researchEvidence || []} reports={data.reports} sources={sources} events={events} />}
     {!historical && !data.partialRelease && <ResearchEvidence verifiedReview={Boolean(data.localReview?.verifiedCoverage)} readingId={readingControls ? 'reading-evidence-Wind' : undefined} items={data.windResearchEvidence || []} reports={data.reports} channel="Wind" sources={sources} events={events} />}
     {!historical && !data.partialRelease && <ResearchEvidence verifiedReview={Boolean(data.localReview?.verifiedCoverage)} readingId={readingControls ? 'reading-evidence-微信' : undefined} items={data.wechatResearchEvidence || []} reports={data.reports} channel="微信" coverage={data.wechatCoverage} sources={sources} events={events} />}
 
     {hasMarketValues && <ReadingBlock enabled={readingControls} id="reading-paths" title="真实行情路径" intro="观测与版本分别披露"><MarketPaths paths={data.marketPaths!} cutoff={cutoff} historical={historical} approvedChartPeriod={rateLiftoffCandidate ? '2022年3月16日至2022年5月31日' : undefined} /></ReadingBlock>}
-    {!data.partialRelease && <ReadingBlock enabled={readingControls} id="reading-comparison" title="市场预期与现实路径对照" intro="定性证据与量化数据分开">
+    {showMarketComparison && <ReadingBlock enabled={readingControls} id="reading-comparison" title="市场预期与现实路径对照" intro="定性证据与量化数据分开">
 
     {!historical && data.localReview && !data.reviewProjection && <section aria-label="五主题逐月路径对照">{data.marketAnalysis?.sections.map((section, index) => <details key={section.id}><summary>{section.title} · 逐月预期、现实与市场含义</summary><div className="replay-table-wrap"><table><thead><tr><th>月份</th><th>机构预期</th><th>官方现实</th><th>市场含义</th></tr></thead><tbody>{(rateLiftoffCandidate ? (data.localReview?.coverage.map(row => row.month) || []) : ['2021-12', '2022-01', '2022-02', '2022-03']).map(month => <tr key={month}><th>{formatReplayDate(month)}</th>{(['expectationTimeline', 'realityTimeline', 'implicationTimeline'] as const).map(role => <td key={role}>{section.deepDive?.[role]?.filter(n => rateLiftoffCandidate ? n.date?.startsWith(month) : n.id.includes(month)).map(n => <p key={n.id}>{displayResearchText(n.text, data)} <button type="button" id={`analysis-citation-${n.id}`} data-reading-origin onClick={event => { event.currentTarget.focus({ preventScroll: true }); document.querySelector<HTMLButtonElement>(`.replay-outline [data-reading-target="replay-topic-${index}-${role}"]`)?.click(); goToReadingTarget(`analysis-entry-${n.id}`) }}>查看原节点与出处</button></p>)}</td>)}</tr>)}</tbody></table></div></details>)}</section>}
     {!data.partialRelease && <section className="replay-panel" aria-label="市场路径对照"><header><h2>市场预期与现实路径对照</h2><span>定性证据与量化数据分开</span></header><p className="replay-notice">{hasMarketValues ? '真实序列已接入，逐点观测日、首次发布日期与缺口见上方；会前利率期货隐含路径仍缺失，不把政策目标或事后路径冒充会前市场共识。路径仅供对照，不计算单一事件归因。' : '完整事件窗口量化数据缺失：尚无经核验的会前利率期货隐含路径、全区间美元与美债序列。局部官方快照见事件现实字段；不绘制模拟曲线，不计算全月收益或单一事件归因。'}</p><div className="replay-table-wrap"><table><thead><tr><th>发布日期 / 事件</th><th>当时预期（不等同于市场共识）</th><th>落地现实</th><th>市场反应 / 验证状态</th></tr></thead><tbody>{events.map((event) => <tr key={event.id}><th scope="row">{formatReplayDate(event.date)}<br />{event.title}</th><td>{formatReplayText(evidenceText(event.expectation, event.expectationSourceIds, event.date))}{sourceLinks(event.expectationSourceIds)}</td><td><p>观察期：{formatReplayText(formatReplayDate(event.observationPeriod) || '未注明')} · 不等同于发布日期</p>{formatReplayText(evidenceText(event.reality, event.realitySourceIds))}{sourceLinks(event.realitySourceIds)}</td><td>{historical ? '历史截面隐藏事后市场解释' : event.marketResponse || '缺少量化行情，待验证'}{!historical && event.interpretation && <p>研究解释（非事实）：{displayResearchText(event.interpretation, data)}</p>}</td></tr>)}</tbody></table>{!events.length && <p className="replay-empty">{data.localReview?.verifiedCoverage && !data.events.length ? '本稿未提供逐日事件索引' : '暂无可对照事件。'}</p>}</div></section>}
     </ReadingBlock>}
     <details className="replay-disclosure" id={readingControls ? 'reading-library' : undefined} aria-label="来源库 / 研报库明细">
     <summary>{readingControls ? <h2><ReadingLabel id="reading-library">来源库 / 研报库</ReadingLabel></h2> : '来源库 / 研报库'} · {data.reviewProjection ? '引用书目记录' : '公开来源'} {availableSources.length}{!data.localReview?.verifiedCoverage && <> / 授权研报 {reports.length}</>}（点击展开）</summary>
-    {!historical && data.localReview && data.sourceMethodology && <details><summary>来源版本、限定使用与原稿状态说明</summary><p>{data.localReview.verifiedCoverage ? `${data.localReview.publicReleaseAllowed ? '本篇已获阶段性公网发布授权' : '本次修订仅供本地审阅、未发布，未获公网发布许可'}。下列为冻结原稿说明；父方已核限定研究，原稿待核文字仅记录当时状态，不提升严格历史资格。` : rateLiftoffCandidate ? '本版已获阶段性公网发布授权；父方限定追溯使用范围不变，下列内层原始状态保留，不代表当前发布状态，不提升配额或历史资格。' : '以下为原稿封口时的原始说明，历史false状态不回写；本版已获阶段性公网发布授权；以下保留原稿审阅时状态，不代表当前发布状态。研究配额与历史资格未升级。'}</p>{data.sourceMethodology.general.map(text => <p key={text}>{text}</p>)}{data.sourceMethodology.bySource.map(item => <p key={item.sourceId}>{sources.find(s => s.id === item.sourceId)?.title}：{item.note}</p>)}</details>}
+    {!historical && data.localReview && data.sourceMethodology && <details><summary>来源版本、限定使用与原稿状态说明</summary><p>{data.wechatReview35 ? data.localPresentation?.researchStatus : data.localReview.verifiedCoverage ? `${data.localReview.publicReleaseAllowed ? '本篇已获阶段性公网发布授权' : '本次修订仅供本地审阅、未发布，未获公网发布许可'}。下列为冻结原稿说明；父方已核限定研究，原稿待核文字仅记录当时状态，不提升严格历史资格。` : rateLiftoffCandidate ? '本版已获阶段性公网发布授权；父方限定追溯使用范围不变，下列内层原始状态保留，不代表当前发布状态，不提升配额或历史资格。' : '以下为原稿封口时的原始说明，历史false状态不回写；本版已获阶段性公网发布授权；以下保留原稿审阅时状态，不代表当前发布状态。研究配额与历史资格未升级。'}</p>{data.sourceMethodology.general.map(text => <p key={text}>{text}</p>)}{data.sourceMethodology.bySource.map(item => <p key={item.sourceId}>{sources.find(s => s.id === item.sourceId)?.title}：{item.note}</p>)}</details>}
     {!historical && data.experimentStatus && <details className="replay-disclosure" aria-label="本轮新增研究（已审核限定内容）">
       <summary>本轮新增研究（已审核限定内容） · {data.windIncrement?.length || 0} 份Wind研报（点击展开）</summary>
       <p className="replay-notice">本区保留17份Wind作者观点及审核限制；新增公众号完整条件观点另已纳入政策主题正文，不代表整阶段研究完成。印刷刊期不证明历史首次可得；严格历史模式卸载本区及新增来源标题。原始PDF仅留私有归档，编号不是下载链接。</p>
@@ -675,7 +688,7 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
       <summary>逐条预期 → 现实对照 · {data.realityComparisons?.length || 0}条（点击展开）</summary>
       <section className="replay-panel" aria-label="机构观点与现实逐条对照"><header><h2>机构观点与现实逐条对照</h2><span>保留条件、期限与未到期部分</span></header>
         <p className="replay-notice">原文日期不证明历史首次可得；这是当前追溯比较，不是实时预测胜率或市场共识。同SHA跨渠道不重复计为独立观点；没有核验的现实保持待验。</p>
-        {!data.realityComparisons?.length && <p className="replay-empty">暂无独立配对；已核验的观点与现实见三渠道明细及市场路径对照。</p>}
+        {!data.realityComparisons?.length && <p className="replay-empty">{showMarketComparison ? '暂无独立配对；已核验的观点与现实见三渠道明细及市场路径对照。' : '暂无独立配对。'}</p>}
         <div className="replay-table-wrap"><table><thead><tr><th>表述日 / 作者</th><th>预期 / 条件与期限</th><th>现实</th><th>验证状态 / 局限</th><th>原文定位</th></tr></thead><tbody>
           {(data.realityComparisons || []).map((pair) => <tr key={pair.id}><th scope="row">{formatReplayDate(pair.expressedAt) || '表述日未核'}<br />{pair.actor}</th>
             <td>{pair.expectation}<p>期限：{formatReplayText(pair.observationPeriod || '未确认')}</p></td>
@@ -691,7 +704,32 @@ export function HistoryReplay({ onBack, data = replayData, readingControls = fal
     <ReadingBlock enabled={readingControls} id="reading-acquisition" title="下载渠道状态" intro="当前获取状态 · 不随历史截止回放">
     <section className="replay-panel" aria-label="下载渠道状态"><header><h2>下载渠道状态</h2><span>当前获取状态 · 不随历史截止回放</span></header>
       {!historical && data.monthlyCoverage && <MonthlyCoverage coverage={data.monthlyCoverage} showRequired={Boolean(data.experimentStatus)} />}
-      {!historical && data.localReview?.verifiedCoverage && <section aria-label="本地真实数量与未知状态"><h3>已父准来源储备 · 非正文采用数</h3><p>Wind原门槛12篇/月；{data.localReview.verifiedCoverage.windQuotaExceptionAccepted ? '用户数量例外已接受' : '数量例外未接受'}。公众号门槛15篇/月。知识星球历史可得待确认；不填零、不宣称无资料。已停止补采。</p><div className="replay-table-wrap"><table aria-label="已父准逐月渠道数量"><thead><tr><th>月份</th><th>Wind已准</th><th>原门槛 / 缺额</th><th>公众号已准</th><th>门槛 / 缺额</th><th>知识星球</th></tr></thead><tbody>{data.localReview.verifiedCoverage.rows.map(row => <tr key={row.month}><th>{formatReplayDate(row.month)}</th><td data-wind-accepted>{row.Wind.accepted}</td><td>{row.Wind.required} / {row.Wind.gap}</td><td data-wechat-accepted>{row.WeChat.accepted}</td><td>{row.WeChat.required} / {row.WeChat.gap}</td><td data-star-state={data.localReview!.verifiedCoverage!.star.historicalAvailability}>{data.localReview!.verifiedCoverage!.star.obtained ?? '待确认'}</td></tr>)}</tbody></table></div><p>{data.localReview.publicReleaseAllowed ? '本篇已获阶段性公网发布授权' : '本次修订仅供本地审阅、未发布，未获公网发布许可'}；来源数量不等于正文采用数，不认证全部严格历史证据，也不构成整阶段完成。</p></section>}
+      {!historical && data.localReview?.verifiedCoverage && <section aria-label="本地真实数量与未知状态">
+        <h3>{data.wechatReview35 ? '各渠道逐月入选数量' : '已父准来源储备 · 非正文采用数'}</h3>
+        <p>{data.localPresentation?.sourceScopeNote ?? <>Wind原门槛12篇/月；{data.localReview.verifiedCoverage.windQuotaExceptionAccepted ? '用户数量例外已接受' : '数量例外未接受'}。公众号门槛15篇/月。知识星球历史可得待确认；不填零、不宣称无资料。已停止补采。</>}</p>
+        <div className="replay-table-wrap"><table aria-label={data.wechatReview35 ? '审阅稿逐月渠道数量' : '已父准逐月渠道数量'}><thead><tr><th>月份</th><th>Wind已准</th><th>原门槛 / 缺额</th><th>{data.wechatReview35 ? '公众号入选' : '公众号已准'}</th><th>门槛 / 缺额</th><th>知识星球</th></tr></thead><tbody>{data.localReview.verifiedCoverage.rows.map(row => <tr key={row.month}><th>{formatReplayDate(row.month)}</th><td data-wind-accepted>{row.Wind.accepted}</td><td>{row.Wind.required} / {row.Wind.gap}</td><td data-wechat-accepted>{row.WeChat.accepted}</td><td>{row.WeChat.required} / {row.WeChat.gap}</td><td data-star-state={data.localReview!.verifiedCoverage!.star.historicalAvailability}>{data.localReview!.verifiedCoverage!.star.obtained ?? '待确认'}</td></tr>)}</tbody></table></div>
+        <p>{data.localReview.publicReleaseAllowed ? '本篇已获阶段性公网发布授权' : '本次修订仅供本地审阅、未发布，未获公网发布许可'}；来源数量不等于正文采用数，不认证全部严格历史证据，也不构成整阶段完成。</p>{data.localPresentation && <p>{data.localPresentation.institutionNote}</p>}
+      </section>}
+      {!historical && data.wechatReview35 && <section aria-label="公众号选用核对">
+        <h3>公众号研究样本与正文采用</h3>
+        <p>按原发月份统计，同一作品多次引用只计一次。同一机构的不同账号合并计算。表内两项数字依次为入选、正文采用；占比分母为可核实同期机构的作品数。</p>
+        <div className="replay-table-wrap"><table aria-label="公众号正文采用与机构分布"><thead><tr><th>月份</th><th>篇数</th><th>机构数</th><th>单家最高</th><th>前两家合计</th><th>重点号</th><th>距每月8个还差</th></tr></thead>
+          <tbody>{data.wechatReview35.monthly.map(r => <tr key={r.month}><th>{formatReplayDate(r.month)}</th><td>{r.admit} / {r.used}</td><td>{r.firms} / {r.usedFirms}</td><td>{r.selectedOne} / {r.one}</td><td>{r.selectedTwo} / {r.two}</td><td>{r.priority} / {r.adoptedPriority}</td><td>{r.gap}</td></tr>)}</tbody>
+        </table></div>
+        <details><summary>14个重点号逐月检索与采用</summary><p>数字为入选篇数 / 正文采用篇数。未核得，指检索范围内未取得符合要求的原文，不代表当月没有发文。仅分发的文章不计入。* 表示有检索尝试未成功。</p>
+          <div className="replay-table-wrap"><table aria-label="重点公众号逐号核对"><thead><tr><th>账号</th>{data.wechatReview35.monthly.map(r => <th key={r.month}>{formatReplayDate(r.month)}</th>)}</tr></thead>
+            <tbody>{data.wechatReview35.accounts.map(r => <tr key={r.account}><th>{r.account}</th>{r.cells.map((value, i) => <td key={i}>{value}</td>)}</tr>)}</tbody>
+          </table></div>
+        </details>
+        {data.localReview && <details><summary>{data.localReview.wechat.length}篇公众号文章的来源及采用理由</summary>
+          <div className="replay-table-wrap"><table aria-label="公众号逐篇用途"><thead><tr><th>刊期</th><th>机构</th><th>文章</th><th>正文采用</th><th>用途或未采用原因</th></tr></thead>
+            <tbody>{data.localReview.wechat.map(item => {
+              const source = sources.find(s => s.id === item.id)
+              return <tr key={item.id}><td>{source?.date || item.month}</td><td>{source?.publisher}</td><td>{source && safeUrl(source.url) ? <a href={source.url} target="_blank" rel="noreferrer">{item.title}</a> : item.title}</td><td>{item.used ? '是' : '否'}</td><td>{item.reason}</td></tr>
+            })}</tbody>
+          </table></div>
+        </details>}
+      </section>}
       {!historical && data.priorityCoverage && <section aria-label="重点账号限定接入覆盖">
         <h3>重点公众号：取得、正文采用与历史覆盖</h3>
         <p>累计原发取得{data.priorityCoverage.originalAcquired}篇，原发限定采用{data.priorityCoverage.originalUsed}篇，转载辅助{data.priorityCoverage.repostUsed}篇。本轮{data.priorityCoverage.newPages}个页面对应{data.priorityCoverage.bodyNodes}个正文节点、{data.priorityCoverage.summaryContributions}项总结贡献；资料篇数与引用观点数不是同一统计，跨栏目引用不增加作品或机构票。</p>
