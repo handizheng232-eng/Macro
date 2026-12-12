@@ -1,9 +1,10 @@
-import { useMemo, useState } from 'react'
+import { useId, useMemo, useState } from 'react'
 import { ArrowLeft, CheckCircle2, ChevronRight, Info } from 'lucide-react'
 import employmentData from './data/usEmploymentData.json'
 import { macroReleaseTiming } from './macroReleaseTiming'
 import { MACRO_TIME_RANGE_OPTIONS, macroTimeRangeCutoff, type MacroTimeRange } from './macroTimeRange'
 import { completePeriodMean, heatmapPeriodIndices } from './heatmapTimeRange'
+import { payrollMeanPath } from './payrollScale'
 
 type RangeKey = MacroTimeRange
 
@@ -403,7 +404,10 @@ function EmploymentLineChart({ chart }: { chart: LineChartDefinition }) {
   )
 }
 
-function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
+export function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
+  const isPayroll = chart.id === 'payroll-momentum'
+  const clipId = useId()
+  const [scaleMode, setScaleMode] = useState<'regular' | 'full'>('regular')
   const width = 920
   const height = 350
   const left = 58
@@ -415,24 +419,34 @@ function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
   const latestTimestamp = Math.max(...chart.series.flatMap((series) => series.dates.map(dateToTimestamp)))
   const cutoff = cutoffFor(range, latestTimestamp)
   const maps = chart.series.map((series) => new Map(series.dates.map((date, index) => [date, series.values[index]])))
-  const totalMap = new Map((chart.totalSeries?.dates ?? []).map((date, index) => [date, chart.totalSeries?.values[index] ?? 0]))
+  const totalMap = new Map((chart.totalSeries?.dates ?? []).map((date, index) => [date, chart.totalSeries?.values[index] ?? (isPayroll ? null : 0)]))
   const dates = chart.series[0].dates.filter((date) => dateToTimestamp(date) >= cutoff)
   const rows = dates.map((date) => ({
     date,
     timestamp: dateToTimestamp(date),
-    values: maps.map((map) => map.get(date) ?? 0),
+    values: maps.map((map) => map.get(date) ?? (isPayroll ? null : 0)),
     total: totalMap.get(date),
   }))
   const extrema = rows.flatMap((row) => {
-    const positive = row.values.filter((value) => value > 0).reduce((sum, value) => sum + value, 0)
-    const negative = row.values.filter((value) => value < 0).reduce((sum, value) => sum + value, 0)
+    const positive = row.values.filter((value): value is number => value !== null && value > 0).reduce((sum, value) => sum + value, 0)
+    const negative = row.values.filter((value): value is number => value !== null && value < 0).reduce((sum, value) => sum + value, 0)
     return [positive, negative, row.total ?? 0]
   })
   const rawMin = Math.min(...extrema, 0)
   const rawMax = Math.max(...extrema, 0)
   const padding = Math.max((rawMax - rawMin) * 0.1, 20)
-  const minValue = rawMin - padding
-  const maxValue = rawMax + padding
+  const isClipped = isPayroll && scaleMode === 'regular' && extrema.some((value) => Math.abs(value) > 1000)
+  const minValue = isClipped ? -1000 : rawMin - padding
+  const maxValue = isClipped ? 1000 : rawMax + padding
+  const overflowPoints = isClipped ? rows.flatMap((row) => [
+    ...row.values.flatMap((value, index) => value === null ? [] : [{ row, value, series: chart.series[index], mean: false }]),
+    ...(chart.totalSeries && typeof row.total === 'number' ? [{ row, value: row.total, series: chart.totalSeries, mean: true }] : []),
+  ].filter((point) => Math.abs(point.value) > 1000)) : []
+  const overflowDates = new Set(overflowPoints.map((point) => point.row.date))
+  const overflowRows = rows.filter((row) => overflowDates.has(row.date))
+  const displayValue = (value: number | null | undefined, unit: string) => value == null ? '—' : isPayroll
+    ? `${new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 20 }).format(value)} ${unit}`
+    : chartValue(value, unit)
   const plotWidth = width - left - right
   const plotHeight = height - top - bottom
   const minTimestamp = rows[0]?.timestamp ?? 0
@@ -442,7 +456,7 @@ function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
   const barWidth = Math.max(2, Math.min(18, plotWidth / Math.max(rows.length, 1) * 0.72))
   const ticks = Array.from({ length: 5 }, (_, index) => maxValue - index / 4 * (maxValue - minValue))
   const xTicks = Array.from({ length: 6 }, (_, index) => minTimestamp + index / 5 * (maxTimestamp - minTimestamp))
-  const totalPath = rows.map((row, index) => `${index ? 'L' : 'M'} ${x(row.timestamp).toFixed(2)} ${y(row.total ?? 0).toFixed(2)}`).join(' ')
+  const totalPath = isPayroll ? payrollMeanPath(rows, x, y) : rows.map((row, index) => `${index ? 'L' : 'M'} ${x(row.timestamp).toFixed(2)} ${y(row.total ?? 0).toFixed(2)}`).join(' ')
   const selectedRow = hoverTimestamp === null ? rows.at(-1) : rows.reduce((nearest, row) => (
     Math.abs(row.timestamp - hoverTimestamp) < Math.abs(nearest.timestamp - hoverTimestamp) ? row : nearest
   ))
@@ -457,6 +471,27 @@ function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
         <div><span>{chart.eyebrow}</span><h3>{chart.title}</h3><p>{chart.description}</p></div>
         <RangeSwitch title={chart.title} value={range} onChange={setRange} />
       </header>
+      {isPayroll && <div className="payroll-scale-controls" role="group" aria-label="新增非农纵轴尺度">
+        <button type="button" aria-pressed={scaleMode === 'regular'} onClick={() => setScaleMode('regular')}>常规尺度</button>
+        <button type="button" aria-pressed={scaleMode === 'full'} onClick={() => setScaleMode('full')}>完整尺度</button>
+        <span>单位：千人</span>
+        <small>常规尺度遇极值时显示±1000千人（±100万）</small>
+      </div>}
+      {isClipped && <p className="payroll-scale-notice">{overflowPoints.length}个序列观测值：部分极值超出纵轴范围，悬停查看原值。实心箭头为月度增量，空心箭头为3个月均值；也可聚焦标记读取。</p>}
+      {isClipped && <details className="payroll-overflow-details">
+        <summary>查看超界月份（{overflowRows.length}个月）</summary>
+        <p>长历史中标记密集时，可在此逐月读取原值；均值未做截断处理。</p>
+        <div className="payroll-overflow-table-wrap">
+          <table aria-label="新增非农超界月份明细">
+            <thead><tr><th scope="col">月份</th>{chart.series.map((series) => <th scope="col" key={series.id}>{series.label}</th>)}{chart.totalSeries && <th scope="col">{chart.totalSeries.label}</th>}</tr></thead>
+            <tbody>{overflowRows.map((row) => <tr key={row.date}>
+              <th scope="row">{formatDate(row.date)}</th>
+              {chart.series.map((series, index) => <td key={series.id}>{displayValue(row.values[index], series.unit)}</td>)}
+              {chart.totalSeries && <td>{displayValue(row.total, chart.totalSeries.unit)}</td>}
+            </tr>)}</tbody>
+          </table>
+        </div>
+      </details>}
       <div className="employment-chart-freshness" aria-label={`${chart.title}更新时间`}>
         <span>数据截至：<strong>{formatDate(latestObservation)}</strong></span>
         <span>快照更新：<strong>{formatSnapshotTime(dataset.generatedAt)}</strong></span>
@@ -471,6 +506,9 @@ function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
           viewBox={`0 0 ${width} ${height}`}
           role="img"
           aria-label={`${chart.title}堆叠柱图`}
+          data-scale-mode={isPayroll ? scaleMode : undefined}
+          data-scale-min={isPayroll ? minValue : undefined}
+          data-scale-max={isPayroll ? maxValue : undefined}
           onPointerLeave={() => setHoverTimestamp(null)}
           onPointerMove={(event) => {
             const bounds = event.currentTarget.getBoundingClientRect()
@@ -479,32 +517,51 @@ function EmploymentBarChart({ chart }: { chart: LineChartDefinition }) {
             setHoverTimestamp(minTimestamp + ratio * (maxTimestamp - minTimestamp))
           }}
         >
+          {isClipped && <defs><clipPath id={clipId}><rect x={left - barWidth / 2} y={top} width={plotWidth + barWidth} height={plotHeight} /></clipPath></defs>}
           {ticks.map((tick, index) => {
             const tickY = top + index / 4 * plotHeight
             return <g key={tick}><line x1={left} x2={width - right} y1={tickY} y2={tickY} className="chart-grid-line" /><text x={left - 9} y={tickY + 4} textAnchor="end" className="chart-axis-text">{formatValue(tick, 0)}</text></g>
           })}
           {xTicks.map((tick) => <text key={tick} x={x(tick)} y={height - 11} textAnchor="middle" className="chart-axis-text">{timestampLabel(tick)}</text>)}
           <line x1={left} x2={width - right} y1={y(0)} y2={y(0)} className="chart-reference-line" />
+          <g clipPath={isClipped ? `url(#${clipId})` : undefined}>
           {rows.flatMap((row) => {
             let positive = 0
             let negative = 0
             return row.values.map((value, index) => {
+              if (value === null) return null
               const start = value >= 0 ? positive : negative
               const end = start + value
               if (value >= 0) positive = end
               else negative = end
-              return <rect key={`${row.date}-${chart.series[index].id}`} x={x(row.timestamp) - barWidth / 2} y={Math.min(y(start), y(end))} width={barWidth} height={Math.max(1, Math.abs(y(start) - y(end)))} fill={chart.series[index].color}><title>{`${formatDate(row.date)} · ${chart.series[index].label} ${chartValue(value, chart.series[index].unit)}`}</title></rect>
+              return <rect key={`${row.date}-${chart.series[index].id}`} x={x(row.timestamp) - barWidth / 2} y={Math.min(y(start), y(end))} width={barWidth} height={Math.max(1, Math.abs(y(start) - y(end)))} fill={chart.series[index].color}><title>{`${formatDate(row.date)} · ${chart.series[index].label} ${displayValue(value, chart.series[index].unit)}`}</title></rect>
             })
           })}
-          {chart.totalSeries && <path d={totalPath} fill="none" stroke={chart.totalSeries.color} strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" />}
+          {chart.totalSeries && <path data-series-id={isPayroll ? chart.totalSeries.id : undefined} d={totalPath} fill="none" stroke={chart.totalSeries.color} strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" />}
+          </g>
           {hoverTimestamp !== null && selectedRow && <line className="employment-hover-line" x1={x(selectedRow.timestamp)} x2={x(selectedRow.timestamp)} y1={top} y2={height - bottom} />}
+          {overflowPoints.map(({ row, value, series, mean }) => {
+            const direction = value > 0 ? 1 : -1
+            const markerY = (value > 0 ? top : height - bottom) - (mean ? direction * 12 : 0)
+            const label = `${formatDate(row.date)} · ${series.label} ${displayValue(value, series.unit)}（超出纵轴范围）`
+            return <g key={`${row.date}-${series.id}`} className="payroll-overflow-marker" tabIndex={0} role="img" aria-label={label}
+              data-overflow-series={series.id} data-overflow-date={row.date} data-overflow-value={value}
+              transform={`translate(${x(row.timestamp) + (mean ? 4 : -4)} ${markerY})`}
+              onPointerEnter={() => setHoverTimestamp(row.timestamp)}
+              onPointerMove={(event) => { event.stopPropagation(); setHoverTimestamp(row.timestamp) }}
+              onFocus={() => setHoverTimestamp(row.timestamp)} onBlur={() => setHoverTimestamp(null)}>
+              <title>{label}</title>
+              <path d={mean ? `M -4 ${direction * 6} L 0 0 L 4 ${direction * 6} M 0 0 L 0 ${direction * 10}` : `M 0 0 L -4 ${direction * 8} L 4 ${direction * 8} Z`}
+                fill={mean ? 'none' : series.color} stroke={series.color} strokeWidth="1.8" strokeLinejoin="round" />
+            </g>
+          })}
         </svg>
       </div>
       <div className="chart-readout" role="status" aria-label="新增非农图表读数" aria-live="polite">
         {selectedRow && <>
           <span className="chart-readout-period"><strong>{formatDate(selectedRow.date)}</strong><small>观测期</small></span>
-          {chart.series.map((series, index) => <span key={series.id}><i style={{ background: series.color }} />{series.label}<strong>{chartValue(selectedRow.values[index], series.unit)}</strong></span>)}
-          {chart.totalSeries && typeof selectedRow.total === 'number' && <span><i className="employment-total-line" />{chart.totalSeries.label}<strong>{chartValue(selectedRow.total, chart.totalSeries.unit)}</strong></span>}
+          {chart.series.map((series, index) => <span key={series.id}><i style={{ background: series.color }} />{series.label}<strong>{displayValue(selectedRow.values[index], series.unit)}</strong></span>)}
+          {chart.totalSeries && (isPayroll || typeof selectedRow.total === 'number') && <span><i className="employment-total-line" />{chart.totalSeries.label}<strong>{displayValue(selectedRow.total, chart.totalSeries.unit)}</strong></span>}
         </>}
       </div>
       <footer><SourceList series={[...chart.series, ...(chart.totalSeries ? [chart.totalSeries] : [])]} /></footer>

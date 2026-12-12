@@ -47,8 +47,8 @@ jobs:
         run: npm run build
       - name: Public successor and complete immutable predecessor chain
         run: |
-          python -B -m unittest discover -s scripts -p 'test_*v3*.py' -v
-          python -B scripts/verify_macro_refresh_v3_publish.py --candidate-quality --legacy-tests
+          python -B -m unittest discover -s scripts -p 'test_payroll_ui*.py' -v
+          python -B scripts/verify_payroll_ui_publish.py --candidate-quality --legacy-tests --dist dist
       - name: Save validation evidence and candidate build
         if: always()
         uses: actions/upload-artifact@v4
