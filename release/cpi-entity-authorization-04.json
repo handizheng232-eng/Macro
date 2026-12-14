@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "cpi-entity-authorization-04",
+  "baselineCommit": "3143b1a12555719d394e8fcce22db37a229a67c5",
+  "correctionAuthorized": true,
+  "sourceReviewComplete": true,
+  "historicalResearchAuthorizationExpanded": false,
+  "identities": {
+    "medical_services_mom": {
+      "code": "G005464084",
+      "name": "美国:CPI:医疗服务:医疗服务:季调:当月环比",
+      "unit": "%",
+      "frequency": "月",
+      "datasource": "美国劳工局"
+    },
+    "medical_services_yoy": {
+      "code": "G005419364",
+      "name": "美国:CPI:医疗服务:医疗服务:当月同比",
+      "unit": "%",
+      "frequency": "月",
+      "datasource": "美国劳工局"
+    },
+    "weight_medical_services": {
+      "code": "G019184786",
+      "name": "美国:CPI权重:医疗服务:医疗服务:当月值",
+      "unit": "%",
+      "frequency": "月",
+      "datasource": "美国劳工局"
+    },
+    "cpi_housing_yoy": {
+      "code": "G005419358",
+      "name": "美国:CPI:房屋:住所:当月同比",
+      "unit": "%",
+      "frequency": "月",
+      "datasource": "美国劳工局"
+    }
+  },
+  "replacedRoles": [
+    "medical_services_mom",
+    "medical_services_yoy",
+    "cpi_housing_yoy"
+  ],
+  "candidateInflationSHA256": "d027d245068f61a9121d21c8fc4e022d506f8f863e7053a204f33e0a7e9de5e7",
+  "completeSourceAuditSHA256": "d8cae4f6b60d4c5a2f0aff01b67ecffa364be3b6216ab6c891122ab73b836a05",
+  "sourcePins": {
+    "scripts/cpi_medical_v4.py": "b82f1e729b66ac50c69feabe59483b42e7f9f7521462e643f3ef01d29df96701",
+    "scripts/macro_refresh_v4_snapshot.py": "fbe3d89d7fc01c2cc12b4f14196a4dfa6a9fa59ae4e87ad420f86f1ca35cdbae",
+    "scripts/test_cpi_entity_current_archive.py": "6913a9b49e48314c8f55e8e55750dd85561aa3a1f15910021b8a9a94ae3418dc",
+    "scripts/test_cpi_entity_current_v4.py": "4e64d3c2a7063917f9113a5f5612adbbd48cca972e3ae7296086f72fca14635b",
+    "scripts/test_cpi_medical_v4.py": "65f32ae8d5e0c73fe0b02687c948f2ab5e4fdc6e9879b8aaa201c7c27ab54d7c",
+    "scripts/test_macro_refresh_v4_snapshot.py": "cc37a107cd94c9cfc11ddd731ebde93fbed64d656b237d09746c9f6a045009c3",
+    "scripts/test_verify_macro_refresh_v4_publish.py": "4b5a80f63252a3bea47064f699814edfde0c4ca305450932f0bb0ef22b01eb4c"
+  },
+  "evidence": {
+    "officialComparison": "9c735e9966528af971fd6f278d56e17bac411b3af7ec8ba599374aff2c560a9f",
+    "fullHistory": "50552dbc878f99df5d59c568dfe7cf67e9a9e4793d49f9c266c9601df34f4930",
+    "independentSourceReview": "88a7429e424409f6f121f0e7abf9e956be6d662f06284b31fcdda4670da6e44a"
+  }
+}

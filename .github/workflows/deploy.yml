@@ -49,8 +49,8 @@ jobs:
         run: npm run build
       - name: Verify slowing hikes and entire inherited publication chain
         run: |
-          python -B -m unittest discover -s scripts -p 'test_slowing_release*.py' -v
-          python -B scripts/verify_slowing_release.py --legacy-tests --dist dist
+          python -B -m unittest discover -s scripts -p 'test_*v4*.py' -v
+          python -B scripts/verify_macro_refresh_v4_publish.py --legacy-tests --dist dist
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
