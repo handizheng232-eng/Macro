@@ -1,0 +1,89 @@
+{
+  "commit": "3871f1a13e62ad231428a8c27d3d33c51bbb979d",
+  "approved": {
+    "src/App.tsx": "a2677180a97dccec6cf28100bec4a2b3cc309324dbb0a79fa5096bad5072a6a6",
+    "src/historyReplay.css": "7df19ee85e4c1e94dd99cef8651e4f146d40e53fd12b5f0e8bed4b1c0fe170ea",
+    "src/historyReplaySlowingHikes.test.tsx": "2ec978c0a7478824934d38a471e649c877e658ca9177610eb9faa105de69d019",
+    ".github/workflows/deploy.yml": "495ff3f1d72858daae53f5ae15be9971da4893faa5a4176512fe21c5204b0cad",
+    ".github/workflows/verify-macro-candidate.yml": "686730b5dac7df27bc4e28dc11ba84fd33b6da9c4d0c97bae96aeb902bd16470",
+    "src/data/historyReplaySlowingViews36.json": "db5bb2775d081f61532c82ff769cdd05e9059c8ba0668a50eb61f31512ae8e55",
+    "src/slowingViewsPublished.test.tsx": "7442a6f28a439297a14df3ea1d2199348e4d5ac6ff7b41903e9dea2291ed3ce1"
+  },
+  "inverse": {
+    "src/App.tsx": [
+      [
+        33,
+        [
+          "import slowingHikesReplayData from './data/historyReplaySlowingViews36.json'\n"
+        ],
+        [
+          "import slowingHikesReplayData from './data/historyReplaySlowingHikesReviewed.json'\n"
+        ]
+      ]
+    ],
+    "src/historyReplay.css": [
+      [
+        205,
+        [
+          ".replay-reading-controls[aria-label=\"加息降速与终点之争研究工作台\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 80px; }\n",
+          ".replay-reading-controls[aria-label=\"加息降速与终点之争研究工作台\"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }\n",
+          "@media (max-width: 1199px) {\n",
+          "  .replay-reading-controls[aria-label=\"加息降速与终点之争研究工作台\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 136px; }\n",
+          "}\n"
+        ],
+        []
+      ]
+    ],
+    "src/historyReplaySlowingHikes.test.tsx": [
+      [
+        38,
+        [
+          "  const checkArticle = () => {\n",
+          "    const entries = container.querySelectorAll('[id$=\"-expectationTimeline\"] [data-analysis-entry] [data-reviewed-text]')\n",
+          "    expect(entries).toHaveLength(67)\n",
+          "    expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155 - 15 + entries.length)\n",
+          "  }\n",
+          "  checkArticle()\n"
+        ],
+        [
+          "  expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155)\n"
+        ]
+      ],
+      [
+        49,
+        [
+          "  checkArticle()\n"
+        ],
+        [
+          "  expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155)\n"
+        ]
+      ]
+    ],
+    ".github/workflows/deploy.yml": [
+      [
+        51,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_slowing_views*.py' -v\n",
+          "          python -B scripts/verify_slowing_views.py --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_*v4*.py' -v\n",
+          "          python -B scripts/verify_macro_refresh_v4_publish.py --legacy-tests --dist dist\n"
+        ]
+      ]
+    ],
+    ".github/workflows/verify-macro-candidate.yml": [
+      [
+        49,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_slowing_views*.py' -v\n",
+          "          python -B scripts/verify_slowing_views.py --candidate-quality --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_*v4*.py' -v\n",
+          "          python -B scripts/verify_macro_refresh_v4_publish.py --candidate-quality --legacy-tests --dist dist\n"
+        ]
+      ]
+    ]
+  }
+}

@@ -36,13 +36,18 @@ it('本篇与新篇不挂载行情或路径对照板块，目录和历史恢复�
     expect(root.querySelector('[data-reading-target="reading-library"]')).not.toBeNull()
   }
   checkRemoved(container)
-  expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155)
+  const checkArticle = () => {
+    const entries = container.querySelectorAll('[id$="-expectationTimeline"] [data-analysis-entry] [data-reviewed-text]')
+    expect(entries).toHaveLength(67)
+    expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155 - 15 + entries.length)
+  }
+  checkArticle()
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2023-01-15' } })
   checkRemoved(container)
   expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(0)
   fireEvent.click(screen.getByText('恢复资料截止日'))
   checkRemoved(container)
-  expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155)
+  checkArticle()
   unmount()
   const next = render(<HistoryReplay data={{ ...slowingData, title: '后续复盘测试', startDate: '2022-12-02' }} readingControls onBack={() => {}} />)
   checkRemoved(next.container)

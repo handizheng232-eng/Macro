@@ -203,6 +203,11 @@
 .replay-reading-block > div > .replay-panel { margin: 0; border: 0; }
 .replay-reading-block > div > .replay-panel > header { display: none; }
 .replay-reading-controls #reading-library, .replay-reading-controls [id^="reading-evidence-"], .replay-reading-controls #replay-page-top { scroll-margin-top: 80px; }
+.replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 80px; }
+.replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }
+@media (max-width: 1199px) {
+  .replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 136px; }
+}
 @media (max-width: 1199px) {
   .replay-reading-controls { padding-right: 0; }
   .replay-reading-controls .replay-outline { float: none; width: auto; margin: 0 0 16px; top: 56px; }
