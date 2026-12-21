@@ -31,7 +31,7 @@ import tariffPauseReplayData from './data/historyReplayTariffPause.json'
 import taperReplayData from './data/historyReplayTaper.json'
 import rateLiftoffReplayData from './data/historyReplayRateLiftoffQtGuidance.json'
 import aggressiveReplayData from './data/historyReplayAggressiveHikesQt.json'
-import slowingHikesReplayData from './data/historyReplaySlowingHikesReviewed.json'
+import slowingHikesReplayData from './data/historyReplaySlowingViews36.json'
 
 type PageId = 'today' | 'framework' | 'themes' | 'history' | 'methods'
 type HistoryReplayStage = 'slowing-hikes-terminal-rate' | 'aggressive-hikes-qt' | 'rate-liftoff-qt-guidance' | 'policy-reversal' | 'hawkish-transition' | 'renewed-easing-qt-end' | 'tariff-pause' | 'accelerated-taper-hawkish-preparation'
