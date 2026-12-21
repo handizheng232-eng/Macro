@@ -32,11 +32,29 @@ import taperReplayData from './data/historyReplayTaper.json'
 import rateLiftoffReplayData from './data/historyReplayRateLiftoffQtGuidance.json'
 import aggressiveReplayData from './data/historyReplayAggressiveHikesQt.json'
 import slowingHikesReplayData from './data/historyReplaySlowingViews36.json'
+import bankStressReplayData from './data/historyReplayBankStress.json'
 
 type PageId = 'today' | 'framework' | 'themes' | 'history' | 'methods'
-type HistoryReplayStage = 'slowing-hikes-terminal-rate' | 'aggressive-hikes-qt' | 'rate-liftoff-qt-guidance' | 'policy-reversal' | 'hawkish-transition' | 'renewed-easing-qt-end' | 'tariff-pause' | 'accelerated-taper-hawkish-preparation'
+type HistoryReplayStage = 'bank-stress-tightening' | 'slowing-hikes-terminal-rate' | 'aggressive-hikes-qt' | 'rate-liftoff-qt-guidance' | 'policy-reversal' | 'hawkish-transition' | 'renewed-easing-qt-end' | 'tariff-pause' | 'accelerated-taper-hawkish-preparation'
+
+const inflationRoutes = new Map<string, HistoryReplayStage>([
+  ['09.1', 'rate-liftoff-qt-guidance'],
+  ['09.2', 'aggressive-hikes-qt'],
+  ['09.3', 'slowing-hikes-terminal-rate'],
+  ['09.4', 'bank-stress-tightening'],
+])
+
+function isInflationStage(stage: HistoryReplayStage) {
+  return Array.from(inflationRoutes.values()).includes(stage)
+}
+
+function replayRoute(stage: HistoryReplayStage) {
+  const parent = isInflationStage(stage) ? 'inflation-qt-repricing' : stage === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'
+  return `history/${parent}/${stage}`
+}
 
 function historyReplayStageFromHash(hash: string): HistoryReplayStage | null {
+  if (hash === '#history/inflation-qt-repricing/bank-stress-tightening') return 'bank-stress-tightening'
   if (hash === '#history/inflation-qt-repricing/slowing-hikes-terminal-rate') return 'slowing-hikes-terminal-rate'
   if (hash === '#history/inflation-qt-repricing/aggressive-hikes-qt') return 'aggressive-hikes-qt'
   if (hash === '#history/inflation-qt-repricing/rate-liftoff-qt-guidance') return 'rate-liftoff-qt-guidance'
@@ -444,8 +462,20 @@ function RecentHistoryReview({ onBack, onOpenReplay, inflation = false, pandemic
           <h1>{regime.title}</h1>
           <p>{regime.period} · {regime.thesis}</p>
         </div>
-        <div className="as-of"><span>阶段状态</span><strong>{pending ? '分期方案 · 待复盘' : '进行中 · 边界暂定'}</strong></div>
+        <div className="as-of"><span>阶段状态</span><strong>{inflation ? '部分已发布' : pandemic ? '分期方案 · 待复盘' : '进行中 · 边界暂定'}</strong></div>
       </div>
+
+      {inflation && <nav className="inflation-replay-links" aria-label="可阅读的通胀反击复盘">
+        <strong>复盘直达</strong>
+        {[...inflationSubperiods].reverse().map(({ number, title }) => {
+          const stage = inflationRoutes.get(number)
+          return stage && <a key={number} href={`#${replayRoute(stage)}`} onClick={event => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+            event.preventDefault()
+            onOpenReplay(stage)
+          }}>{title}<ChevronRight size={14} aria-hidden="true" /></a>
+        })}
+      </nav>}
 
       <section className="recent-stage-overview" aria-label={pandemic ? '疫情政策合流阶段总览' : inflation ? '通胀反击阶段总览' : '当前阶段总览'}>
         <div className="recent-stage-boundary">
@@ -485,8 +515,8 @@ function RecentHistoryReview({ onBack, onOpenReplay, inflation = false, pandemic
           <div>
             <span>SECOND-ORDER PERIODS</span>
             <h2>细分时段复盘</h2>
-            <p>{pandemic ? '按政策方向与传导机制拟分六段，倒序展示。本页是分期方案，非官方经济周期划分；六段均待复盘，仅核官方政策锚点，未启动研报与公众号采集。' : inflation ? '按政策方向与传导机制拟分八段，倒序展示。本页是分期方案，非官方经济周期划分；八段均待复盘，未开始详细研究。' : '先按政策方向与传导机制拆成五段。美债和美元部分是待检验的工作假说，不作为既定结论。'}</p>
-            {pending && <p>月界是研究组织边界，不表示所有转折发生在月首。美联储栏为已核政策锚点；美债、美元及复盘问题均待检验，尚未核验行情，不作为既定结论。</p>}
+            <p>{pandemic ? '按政策方向与传导机制拟分六段，倒序展示。本页是分期方案，非官方经济周期划分；六段均待复盘，仅核官方政策锚点，未启动研报与公众号采集。' : inflation ? '按政策方向与传导机制分为八段，由近及远排列，非官方经济周期划分。可从页首直达正文，也可从下方卡片进入。' : '先按政策方向与传导机制拆成五段。美债和美元部分是待检验的工作假说，不作为既定结论。'}</p>
+            {pending && <p>月界是研究组织边界，不表示所有转折发生在月首。{inflation ? '标为“待复盘”的时段只列出政策锚点与研究问题，尚无正文。' : '美联储栏为已核政策锚点；美债、美元及复盘问题均待检验，尚未核验行情，不作为既定结论。'}</p>}
           </div>
           <strong>{subperiods.length} 个二级时段</strong>
         </header>
@@ -519,6 +549,7 @@ function RecentHistoryReview({ onBack, onOpenReplay, inflation = false, pandemic
                 </div>
                 {subperiod.number === '09.2' && <button className="regime-detail-action" type="button" onClick={() => onOpenReplay('aggressive-hikes-qt')}>进入激进加息与QT并行阶段性研究版 <ChevronRight size={16} /></button>}
                 {subperiod.number === '09.3' && <button className="regime-detail-action" type="button" onClick={() => onOpenReplay('slowing-hikes-terminal-rate')}>进入{subperiod.title}阶段性研究版 <ChevronRight size={16} /></button>}
+                {subperiod.number === '09.4' && <button className="regime-detail-action" type="button" onClick={() => onOpenReplay('bank-stress-tightening')}>进入{subperiod.title}复盘 <ChevronRight size={16} /></button>}
                 {subperiod.number === '09.1' && <button className="regime-detail-action" type="button" onClick={() => onOpenReplay('rate-liftoff-qt-guidance')}>进入{subperiod.title}阶段性研究版 <ChevronRight size={16} /></button>}
                 {subperiod.number === '08.6' && <button className="regime-detail-action" type="button" onClick={() => onOpenReplay('accelerated-taper-hawkish-preparation')}>进入{subperiod.title}阶段性研究版 <ChevronRight size={16} /></button>}
                 {(subperiod.number === '10.2' || subperiod.number === '10.3' || subperiod.number === '10.4' || subperiod.number === '10.5') && (
@@ -810,7 +841,8 @@ function App() {
   }
 
   const openHistoryReplay = (stage: HistoryReplayStage) => {
-    window.history.pushState(null, '', `#history/${(stage === 'slowing-hikes-terminal-rate' || stage === 'rate-liftoff-qt-guidance' || stage === 'aggressive-hikes-qt') ? 'inflation-qt-repricing' : stage === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'}/${stage}`)
+    window.history.pushState(null, '', `#${replayRoute(stage)}`)
+    if (window.scrollY || window.scrollX) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     setActivePage('history')
     setHistoryDetail(false)
     setInflationDetail(false)
@@ -827,6 +859,7 @@ function App() {
 
   const openInflationHistory = () => {
     window.history.pushState(null, '', '#history/inflation-qt-repricing')
+    if (window.scrollY || window.scrollX) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     setActivePage('history')
     setHistoryDetail(false)
     setHistoryReplay(null)
@@ -1002,7 +1035,13 @@ function App() {
         ) : activePage === 'themes' ? (
           <ThemeTracker />
         ) : activePage === 'history' ? (
-          historyReplay ? <HistoryReplay key={historyReplay} commentRoute={`history/${historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' ? 'inflation-qt-repricing' : historyReplay === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'}/${historyReplay}`} readingControls={historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' || historyReplay === 'renewed-easing-qt-end' || historyReplay === 'accelerated-taper-hawkish-preparation'} onBack={historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' ? openInflationHistory : historyReplay === 'accelerated-taper-hawkish-preparation' ? openPandemicHistory : openRecentHistory} data={historyReplay === 'slowing-hikes-terminal-rate' ? slowingHikesReplayData : historyReplay === 'aggressive-hikes-qt' ? aggressiveReplayData : historyReplay === 'rate-liftoff-qt-guidance' ? rateLiftoffReplayData : historyReplay === 'accelerated-taper-hawkish-preparation' ? taperReplayData : historyReplay === 'tariff-pause' ? tariffPauseReplayData : historyReplay === 'renewed-easing-qt-end' ? renewedEasingReplayData : historyReplay === 'hawkish-transition' ? hawkishReplayData : undefined} /> : (historyDetail || inflationDetail || pandemicDetail) ? <RecentHistoryReview inflation={inflationDetail} pandemic={pandemicDetail} onBack={closeRecentHistory} onOpenReplay={openHistoryReplay} onOpenSibling={inflationDetail ? openRecentHistory : openInflationHistory} onOpenPandemic={openPandemicHistory} /> : <HistoryReview onOpenRecent={openRecentHistory} onOpenInflation={openInflationHistory} onOpenPandemic={openPandemicHistory} />
+          historyReplay ? <HistoryReplay
+            key={historyReplay}
+            commentRoute={replayRoute(historyReplay)}
+            readingControls={isInflationStage(historyReplay) || historyReplay === 'renewed-easing-qt-end' || historyReplay === 'accelerated-taper-hawkish-preparation'}
+            onBack={isInflationStage(historyReplay) ? openInflationHistory : historyReplay === 'accelerated-taper-hawkish-preparation' ? openPandemicHistory : openRecentHistory}
+            data={historyReplay === 'bank-stress-tightening' ? bankStressReplayData : historyReplay === 'slowing-hikes-terminal-rate' ? slowingHikesReplayData : historyReplay === 'aggressive-hikes-qt' ? aggressiveReplayData : historyReplay === 'rate-liftoff-qt-guidance' ? rateLiftoffReplayData : historyReplay === 'accelerated-taper-hawkish-preparation' ? taperReplayData : historyReplay === 'tariff-pause' ? tariffPauseReplayData : historyReplay === 'renewed-easing-qt-end' ? renewedEasingReplayData : historyReplay === 'hawkish-transition' ? hawkishReplayData : undefined}
+          /> : (historyDetail || inflationDetail || pandemicDetail) ? <RecentHistoryReview inflation={inflationDetail} pandemic={pandemicDetail} onBack={closeRecentHistory} onOpenReplay={openHistoryReplay} onOpenSibling={inflationDetail ? openRecentHistory : openInflationHistory} onOpenPandemic={openPandemicHistory} /> : <HistoryReview onOpenRecent={openRecentHistory} onOpenInflation={openInflationHistory} onOpenPandemic={openPandemicHistory} />
         ) : activePage === 'methods' ? (
           <DataMethods />
         ) : (
