@@ -1,0 +1,287 @@
+{
+  "commit": "041e2253d7b05010de6a30be12b74a50f5438ea9",
+  "approved": {
+    ".github/workflows/deploy.yml": "4011dc50c23696f3b9c855fe4b2cc59adc6868b4e0220b7bd8cca84172201a97",
+    ".github/workflows/verify-macro-candidate.yml": "3279b5776b50a9426cfb5eb7916d2ed0c284eddbbcd3245c81bd8c3dc1277f20",
+    "src/App.tsx": "cbe036ce972e4e0803768d0e38813e59d8f26eb1fdcd02dfb4802ed193b3cd23",
+    "src/data/historyReplayBankStress.json": "fd1f997543706bf2dc77469f263549ede8fec077d7a5f0163532cc462ce391fa",
+    "src/historyReplay.css": "cf20313f356b2ec18b3e353dcba87e5ab05b8b2dc3235b23a81f71d85a429a0b",
+    "src/historyReplayBankStress.test.tsx": "6ea1b58d8082bc07b2b5e6f73813eb8b6c6669989d86be0ed12020d2da32e6b4",
+    "src/inflationOverview.test.tsx": "59528423938570b8b420efaad037badf2e6b9133a3ba5e8744b9e7f505c1d087",
+    "src/inflationOverview.ts": "b1a08448d702e131fd9c67b8e2dfc659df8c134f0493c155e1a73e37c4102632",
+    "src/inflationReplayLinks.test.tsx": "3b840d87af634c78567207f2ed730058e0e08a0963bf2293dda437c128381bd7",
+    "src/replayComments.tsx": "a9ecad6dd717d16ef21939d0750b563a6d8332521c85fefb90b23d60d1cd922f",
+    "src/sharedReplayComments.test.tsx": "1bcbbccc1c10872c6566f4ad92cd4a30ec22f4dc091038a1002d27aa232db50c",
+    "src/styles.css": "b22df0c290c8fb92ed50a7e388f73547c6e3d0f8f3f8889b4d03de0222edc127"
+  },
+  "inverse": {
+    "src/App.tsx": [
+      [
+        34,
+        [
+          "import bankStressReplayData from './data/historyReplayBankStress.json'\n"
+        ],
+        []
+      ],
+      [
+        37,
+        [
+          "type HistoryReplayStage = 'bank-stress-tightening' | 'slowing-hikes-terminal-rate' | 'aggressive-hikes-qt' | 'rate-liftoff-qt-guidance' | 'policy-reversal' | 'hawkish-transition' | 'renewed-easing-qt-end' | 'tariff-pause' | 'accelerated-taper-hawkish-preparation'\n",
+          "\n",
+          "const inflationRoutes = new Map<string, HistoryReplayStage>([\n",
+          "  ['09.1', 'rate-liftoff-qt-guidance'],\n",
+          "  ['09.2', 'aggressive-hikes-qt'],\n",
+          "  ['09.3', 'slowing-hikes-terminal-rate'],\n",
+          "  ['09.4', 'bank-stress-tightening'],\n",
+          "])\n",
+          "\n",
+          "function isInflationStage(stage: HistoryReplayStage) {\n",
+          "  return Array.from(inflationRoutes.values()).includes(stage)\n",
+          "}\n",
+          "\n",
+          "function replayRoute(stage: HistoryReplayStage) {\n",
+          "  const parent = isInflationStage(stage) ? 'inflation-qt-repricing' : stage === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'\n",
+          "  return `history/${parent}/${stage}`\n",
+          "}\n"
+        ],
+        [
+          "type HistoryReplayStage = 'slowing-hikes-terminal-rate' | 'aggressive-hikes-qt' | 'rate-liftoff-qt-guidance' | 'policy-reversal' | 'hawkish-transition' | 'renewed-easing-qt-end' | 'tariff-pause' | 'accelerated-taper-hawkish-preparation'\n"
+        ]
+      ],
+      [
+        56,
+        [
+          "  if (hash === '#history/inflation-qt-repricing/bank-stress-tightening') return 'bank-stress-tightening'\n"
+        ],
+        []
+      ],
+      [
+        464,
+        [
+          "        <div className=\"as-of\"><span>阶段状态</span><strong>{inflation ? '部分已发布' : pandemic ? '分期方案 · 待复盘' : '进行中 · 边界暂定'}</strong></div>\n"
+        ],
+        [
+          "        <div className=\"as-of\"><span>阶段状态</span><strong>{pending ? '分期方案 · 待复盘' : '进行中 · 边界暂定'}</strong></div>\n"
+        ]
+      ],
+      [
+        466,
+        [
+          "\n",
+          "      {inflation && <nav className=\"inflation-replay-links\" aria-label=\"可阅读的通胀反击复盘\">\n",
+          "        <strong>复盘直达</strong>\n",
+          "        {[...inflationSubperiods].reverse().map(({ number, title }) => {\n",
+          "          const stage = inflationRoutes.get(number)\n",
+          "          return stage && <a key={number} href={`#${replayRoute(stage)}`} onClick={event => {\n",
+          "            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return\n",
+          "            event.preventDefault()\n",
+          "            onOpenReplay(stage)\n",
+          "          }}>{title}<ChevronRight size={14} aria-hidden=\"true\" /></a>\n",
+          "        })}\n",
+          "      </nav>}\n"
+        ],
+        []
+      ],
+      [
+        517,
+        [
+          "            <p>{pandemic ? '按政策方向与传导机制拟分六段，倒序展示。本页是分期方案，非官方经济周期划分；六段均待复盘，仅核官方政策锚点，未启动研报与公众号采集。' : inflation ? '按政策方向与传导机制分为八段，由近及远排列，非官方经济周期划分。可从页首直达正文，也可从下方卡片进入。' : '先按政策方向与传导机制拆成五段。美债和美元部分是待检验的工作假说，不作为既定结论。'}</p>\n",
+          "            {pending && <p>月界是研究组织边界，不表示所有转折发生在月首。{inflation ? '标为“待复盘”的时段只列出政策锚点与研究问题，尚无正文。' : '美联储栏为已核政策锚点；美债、美元及复盘问题均待检验，尚未核验行情，不作为既定结论。'}</p>}\n"
+        ],
+        [
+          "            <p>{pandemic ? '按政策方向与传导机制拟分六段，倒序展示。本页是分期方案，非官方经济周期划分；六段均待复盘，仅核官方政策锚点，未启动研报与公众号采集。' : inflation ? '按政策方向与传导机制拟分八段，倒序展示。本页是分期方案，非官方经济周期划分；八段均待复盘，未开始详细研究。' : '先按政策方向与传导机制拆成五段。美债和美元部分是待检验的工作假说，不作为既定结论。'}</p>\n",
+          "            {pending && <p>月界是研究组织边界，不表示所有转折发生在月首。美联储栏为已核政策锚点；美债、美元及复盘问题均待检验，尚未核验行情，不作为既定结论。</p>}\n"
+        ]
+      ],
+      [
+        551,
+        [
+          "                {subperiod.number === '09.4' && <button className=\"regime-detail-action\" type=\"button\" onClick={() => onOpenReplay('bank-stress-tightening')}>进入{subperiod.title}复盘 <ChevronRight size={16} /></button>}\n"
+        ],
+        []
+      ],
+      [
+        843,
+        [
+          "    window.history.pushState(null, '', `#${replayRoute(stage)}`)\n",
+          "    if (window.scrollY || window.scrollX) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })\n"
+        ],
+        [
+          "    window.history.pushState(null, '', `#history/${(stage === 'slowing-hikes-terminal-rate' || stage === 'rate-liftoff-qt-guidance' || stage === 'aggressive-hikes-qt') ? 'inflation-qt-repricing' : stage === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'}/${stage}`)\n"
+        ]
+      ],
+      [
+        861,
+        [
+          "    if (window.scrollY || window.scrollX) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })\n"
+        ],
+        []
+      ],
+      [
+        1037,
+        [
+          "          historyReplay ? <HistoryReplay\n",
+          "            key={historyReplay}\n",
+          "            commentRoute={replayRoute(historyReplay)}\n",
+          "            readingControls={isInflationStage(historyReplay) || historyReplay === 'renewed-easing-qt-end' || historyReplay === 'accelerated-taper-hawkish-preparation'}\n",
+          "            onBack={isInflationStage(historyReplay) ? openInflationHistory : historyReplay === 'accelerated-taper-hawkish-preparation' ? openPandemicHistory : openRecentHistory}\n",
+          "            data={historyReplay === 'bank-stress-tightening' ? bankStressReplayData : historyReplay === 'slowing-hikes-terminal-rate' ? slowingHikesReplayData : historyReplay === 'aggressive-hikes-qt' ? aggressiveReplayData : historyReplay === 'rate-liftoff-qt-guidance' ? rateLiftoffReplayData : historyReplay === 'accelerated-taper-hawkish-preparation' ? taperReplayData : historyReplay === 'tariff-pause' ? tariffPauseReplayData : historyReplay === 'renewed-easing-qt-end' ? renewedEasingReplayData : historyReplay === 'hawkish-transition' ? hawkishReplayData : undefined}\n",
+          "          /> : (historyDetail || inflationDetail || pandemicDetail) ? <RecentHistoryReview inflation={inflationDetail} pandemic={pandemicDetail} onBack={closeRecentHistory} onOpenReplay={openHistoryReplay} onOpenSibling={inflationDetail ? openRecentHistory : openInflationHistory} onOpenPandemic={openPandemicHistory} /> : <HistoryReview onOpenRecent={openRecentHistory} onOpenInflation={openInflationHistory} onOpenPandemic={openPandemicHistory} />\n"
+        ],
+        [
+          "          historyReplay ? <HistoryReplay key={historyReplay} commentRoute={`history/${historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' ? 'inflation-qt-repricing' : historyReplay === 'accelerated-taper-hawkish-preparation' ? 'pandemic-policy-confluence' : 'easing-to-tightening'}/${historyReplay}`} readingControls={historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' || historyReplay === 'renewed-easing-qt-end' || historyReplay === 'accelerated-taper-hawkish-preparation'} onBack={historyReplay === 'slowing-hikes-terminal-rate' || historyReplay === 'aggressive-hikes-qt' || historyReplay === 'rate-liftoff-qt-guidance' ? openInflationHistory : historyReplay === 'accelerated-taper-hawkish-preparation' ? openPandemicHistory : openRecentHistory} data={historyReplay === 'slowing-hikes-terminal-rate' ? slowingHikesReplayData : historyReplay === 'aggressive-hikes-qt' ? aggressiveReplayData : historyReplay === 'rate-liftoff-qt-guidance' ? rateLiftoffReplayData : historyReplay === 'accelerated-taper-hawkish-preparation' ? taperReplayData : historyReplay === 'tariff-pause' ? tariffPauseReplayData : historyReplay === 'renewed-easing-qt-end' ? renewedEasingReplayData : historyReplay === 'hawkish-transition' ? hawkishReplayData : undefined} /> : (historyDetail || inflationDetail || pandemicDetail) ? <RecentHistoryReview inflation={inflationDetail} pandemic={pandemicDetail} onBack={closeRecentHistory} onOpenReplay={openHistoryReplay} onOpenSibling={inflationDetail ? openRecentHistory : openInflationHistory} onOpenPandemic={openPandemicHistory} /> : <HistoryReview onOpenRecent={openRecentHistory} onOpenInflation={openInflationHistory} onOpenPandemic={openPandemicHistory} />\n"
+        ]
+      ]
+    ],
+    "src/historyReplay.css": [
+      [
+        205,
+        [
+          ".replay-reading-controls[aria-label=\"银行压力与紧缩权衡研究工作台\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 80px; }\n"
+        ],
+        []
+      ],
+      [
+        207,
+        [
+          ".replay-reading-controls[aria-label=\"银行压力与紧缩权衡研究工作台\"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }\n"
+        ],
+        []
+      ],
+      [
+        210,
+        [
+          "  .replay-reading-controls[aria-label=\"银行压力与紧缩权衡研究工作台\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 136px; }\n"
+        ],
+        []
+      ]
+    ],
+    "src/inflationOverview.test.tsx": [
+      [
+        16,
+        [
+          "it('八段日期连续，前四篇已发布，后四篇待复盘', () => {\n"
+        ],
+        [
+          "it('直达八段分期方案，日期连续，前三篇阶段性发布，其余仍待复盘', () => {\n"
+        ]
+      ],
+      [
+        36,
+        [
+          "        } else if (name === '银行压力与紧缩权衡') {\n",
+          "          expect(within(card).getByText('阶段性已发布 · 6月 Wind 11份')).toBeInTheDocument()\n",
+          "          expect(within(card).getByRole('button', { name: '进入银行压力与紧缩权衡复盘' })).toBeInTheDocument()\n"
+        ],
+        []
+      ]
+    ],
+    "src/inflationOverview.ts": [
+      [
+        21,
+        [
+          "  thesis: '从加息与QT并行，转向高利率维持，再到QT减速与降息准备。',\n"
+        ],
+        [
+          "  thesis: '分期方案 / 待复盘：从加息与QT并行，转向高利率维持，再到QT减速与降息准备。',\n"
+        ]
+      ],
+      [
+        63,
+        [
+          "    number: '09.4', period: '2023-03-01至2023-06-30', title: '银行压力与紧缩权衡', status: '阶段性已发布 · 6月 Wind 11份',\n",
+          "    thesis: '银行提高了贷款门槛，企业也减少了借款需求。美联储放慢了加息节奏，但就业和核心通胀还不足以让它确认利率已经见顶。',\n",
+          "    fed: '3月和5月各加息25个基点。6月维持5.00%—5.25%，同时上调了年末政策利率预测中位数，缩表继续。',\n",
+          "    treasury: '3月银行风波中，两年期收益率比十年期降得多，倒挂收窄。到6月底，两年期收益率已高于2月底，倒挂反而更深。',\n",
+          "    dollar: '3月美元随短端利率走低，5月同步反弹；6月两年期收益率继续上升，美元指数却回落。',\n"
+        ],
+        [
+          "    number: '09.4', period: '2023-03-01至2023-06-30', title: '银行压力与紧缩权衡', status: '待复盘',\n",
+          "    thesis: '阶段观察：信贷条件收紧的影响，与仍然偏高的通胀并列进入政策权衡。',\n",
+          "    fed: '3月22日声明提示银行业发展可能收紧信贷、影响活动与就业，影响程度不确定；6月14日维持5.00%—5.25%以评估新增信息，QT继续。',\n",
+          "    treasury: '待检验问题：短端降息预期与长端避险需求，是否反映不同风险？',\n",
+          "    dollar: '待检验问题：美国银行压力下，避险需求与政策路径重估如何拉扯美元？',\n"
+        ]
+      ],
+      [
+        70,
+        [
+          "    extraSources: [{ href: statement('20230503'), label: '2023-05-03 声明' }, { href: statement('20230614'), label: '2023-06-14 声明' }],\n"
+        ],
+        [
+          "    extraSources: [{ href: statement('20230614'), label: '2023-06-14 声明' }],\n"
+        ]
+      ]
+    ],
+    "src/replayComments.tsx": [
+      [
+        14,
+        [
+          "  'history/inflation-qt-repricing/bank-stress-tightening',\n"
+        ],
+        []
+      ]
+    ],
+    "src/styles.css": [
+      [
+        336,
+        [
+          ".inflation-replay-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 20px; padding: 12px 16px; background: #f1f6fb; border-left: 3px solid var(--blue); font-size: 14px; }\n",
+          ".inflation-replay-links a { display: inline-flex; align-items: center; min-height: 36px; gap: 2px; color: var(--blue); font-weight: 600; text-decoration: none; }\n",
+          ".inflation-replay-links a:hover, .inflation-replay-links a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }\n",
+          "@media (max-width: 600px) {\n",
+          "  .inflation-replay-links { display: grid; gap: 2px; }\n",
+          "  .inflation-replay-links a { justify-content: space-between; min-height: 44px; }\n",
+          "}\n"
+        ],
+        []
+      ]
+    ],
+    "src/sharedReplayComments.test.tsx": [
+      [
+        4,
+        [
+          "const routes = ['history/inflation-qt-repricing/bank-stress-tightening', 'history/inflation-qt-repricing/slowing-hikes-terminal-rate', 'history/inflation-qt-repricing/aggressive-hikes-qt', COMMENT_ROUTE, 'history/easing-to-tightening/policy-reversal', 'history/inflation-qt-repricing', 'history/easing-to-tightening', 'history/pandemic-policy-confluence', 'history/pandemic-policy-confluence/accelerated-taper-hawkish-preparation', ...['tariff-pause','hawkish-transition','renewed-easing-qt-end'].map(stage=>`history/easing-to-tightening/${stage}`)]\n"
+        ],
+        [
+          "const routes = ['history/inflation-qt-repricing/aggressive-hikes-qt', COMMENT_ROUTE, 'history/easing-to-tightening/policy-reversal', 'history/inflation-qt-repricing', 'history/easing-to-tightening', 'history/pandemic-policy-confluence', 'history/pandemic-policy-confluence/accelerated-taper-hawkish-preparation', ...['tariff-pause','hawkish-transition','renewed-easing-qt-end'].map(stage=>`history/easing-to-tightening/${stage}`)]\n"
+        ]
+      ]
+    ],
+    ".github/workflows/deploy.yml": [
+      [
+        49,
+        [
+          "      - name: Verify both replays and the entire inherited publication chain\n"
+        ],
+        [
+          "      - name: Verify slowing hikes and entire inherited publication chain\n"
+        ]
+      ],
+      [
+        51,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_bank_stress_release*.py' -v\n",
+          "          python -B scripts/verify_bank_stress_release.py --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_slowing_views*.py' -v\n",
+          "          python -B scripts/verify_slowing_views.py --legacy-tests --dist dist\n"
+        ]
+      ]
+    ],
+    ".github/workflows/verify-macro-candidate.yml": [
+      [
+        49,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_bank_stress_release*.py' -v\n",
+          "          python -B scripts/verify_bank_stress_release.py --candidate-quality --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_slowing_views*.py' -v\n",
+          "          python -B scripts/verify_slowing_views.py --candidate-quality --legacy-tests --dist dist\n"
+        ]
+      ]
+    ]
+  }
+}
