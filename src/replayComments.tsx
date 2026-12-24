@@ -12,6 +12,7 @@ export const COMMENT_ROUTE = 'history/inflation-qt-repricing/rate-liftoff-qt-gui
 // One deliberately shared channel; article routes never select backend scope.
 const sharedDraft: CommentsDraft = {}
 const REPLAY_ROUTES = new Set([COMMENT_ROUTE,
+  'history/inflation-qt-repricing/higher-for-longer',
   'history/inflation-qt-repricing/bank-stress-tightening',
   'history/inflation-qt-repricing/slowing-hikes-terminal-rate',
   'history/inflation-qt-repricing/aggressive-hikes-qt',
