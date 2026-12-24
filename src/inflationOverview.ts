@@ -51,7 +51,7 @@ export const inflationSubperiods: OverviewSubperiod[] = [
     extraSources: [{ href: qtPlan, label: '缩表实施计划' }, { href: statement('20220615'), label: '2022-06-15 声明' }],
   },
   {
-    number: '09.3', period: '2022-12-01至2023-02-28', title: '加息降速与终点之争', status: '阶段性已发布 · 重点号覆盖不足',
+    number: '09.3', period: '2022-12-01至2023-02-28', title: '加息降速与终点之争', status: '阶段总结与现实深化 · 阶段性已发布 · 重点号覆盖不足',
     thesis: '阶段观察：加息步幅收窄，但继续收紧的方向并未在当时结束。',
     fed: '12月14日目标区间升至4.25%—4.50%，2月1日升至4.50%—4.75%；两次声明仍预计继续加息，QT继续。',
     treasury: '待检验问题：加息降速是否被定价为更低的终点，或只是更慢到达同一终点？',
@@ -61,7 +61,7 @@ export const inflationSubperiods: OverviewSubperiod[] = [
     extraSources: [{ href: statement('20230201'), label: '2023-02-01 声明' }],
   },
   {
-    number: '09.4', period: '2023-03-01至2023-06-30', title: '银行压力与紧缩权衡', status: '阶段性已发布 · 6月 Wind 11份',
+    number: '09.4', period: '2023-03-01至2023-06-30', title: '银行压力与紧缩权衡', status: '阶段总结与现实深化 · 阶段性已发布 · 6月 Wind 11份',
     thesis: '银行提高了贷款门槛，企业也减少了借款需求。美联储放慢了加息节奏，但就业和核心通胀还不足以让它确认利率已经见顶。',
     fed: '3月和5月各加息25个基点。6月维持5.00%—5.25%，同时上调了年末政策利率预测中位数，缩表继续。',
     treasury: '3月银行风波中，两年期收益率比十年期降得多，倒挂收窄。到6月底，两年期收益率已高于2月底，倒挂反而更深。',
