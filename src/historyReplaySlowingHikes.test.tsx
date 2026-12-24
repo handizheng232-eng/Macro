@@ -39,7 +39,10 @@ it('本篇与新篇不挂载行情或路径对照板块，目录和历史恢复�
   const checkArticle = () => {
     const entries = container.querySelectorAll('[id$="-expectationTimeline"] [data-analysis-entry] [data-reviewed-text]')
     expect(entries).toHaveLength(67)
-    expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(155 - 15 + entries.length)
+    expect(container.querySelectorAll('[data-reviewed-text] + * a[data-source-id]')).toHaveLength(1014)
+    expect(container.textContent).toContain('1月升至33.03美元，月增0.3%')
+    expect(container.textContent).toContain('库存由拖累1.19个百分点变成贡献1.46个百分点')
+    expect(container.querySelectorAll('[data-reviewed-text]')).toHaveLength(237 + entries.length)
   }
   checkArticle()
   fireEvent.change(screen.getByLabelText('按日期截止查看'), { target: { value: '2023-01-15' } })

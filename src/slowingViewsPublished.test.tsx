@@ -4,12 +4,12 @@ import published from './data/historyReplaySlowingHikesReviewed.json'
 
 const route = '#history/inflation-qt-repricing/slowing-hikes-terminal-rate'
 
-it('增订发布：五主题每月逐问题给出处，原预期引用不丢，历史切换后恢复', () => {
+it('深化发布：五主题每月逐问题给出处，原预期引用不丢，历史切换后恢复', () => {
   window.history.replaceState(null, '', route)
   const { container } = render(<App />)
   const seen = new Set<string>()
   const revised = () => {
-    expect(container.textContent).toContain('事前预期增订 · 阶段性已发布')
+    expect(container.textContent).toContain('阶段总结与现实深化 · 阶段性已发布')
     expect(container.textContent).not.toContain('本次修订仅供本地审阅')
     for (const [i, topic] of published.marketAnalysis.sections.entries()) {
       const column = container.querySelector(`#replay-topic-${i}-expectationTimeline`)!
