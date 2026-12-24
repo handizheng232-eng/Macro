@@ -13,11 +13,14 @@ it('分期页首列出已可阅读的直链，不再称八段均待复盘', () =
   for (const [title, stage] of [
     ['加息降速与终点之争', 'slowing-hikes-terminal-rate'],
     ['银行压力与紧缩权衡', 'bank-stress-tightening'],
+    ['高利率维持与长端重估', 'higher-for-longer'],
   ]) {
     const link = links.getByRole('link', { name: title }) as HTMLAnchorElement
     expect(link.href).toBe(`${window.location.origin}${window.location.pathname}${oldSearch}${parent}/${stage}`)
   }
-  expect(links.queryByText('高利率维持与长端重估')).toBeNull()
+  for (const title of ['通胀降温与降息路径浮现', '通胀反复与降息等待', 'QT减速与降息准备']) {
+    expect(links.queryByText(title)).toBeNull()
+  }
 })
 
 it('在分期卡片进入正文后回到文首，不沿用总览的滚动位置', () => {

@@ -14,7 +14,7 @@ const stages = [
   ['QT减速与降息准备', '2024-06-01', '2024-09-17'],
 ]
 
-it('八段日期连续，前四篇已发布，后四篇待复盘', () => {
+it('八段日期连续，前五篇已发布，后三篇待复盘', () => {
   window.history.replaceState(null, '', route)
   render(<App />)
   expect(screen.getByRole('heading', { level: 1, name: title })).toBeInTheDocument()
@@ -37,6 +37,9 @@ it('八段日期连续，前四篇已发布，后四篇待复盘', () => {
         } else if (name === '银行压力与紧缩权衡') {
           expect(within(card).getByText('阶段性已发布 · 6月 Wind 11份')).toBeInTheDocument()
           expect(within(card).getByRole('button', { name: '进入银行压力与紧缩权衡复盘' })).toBeInTheDocument()
+        } else if (name === '高利率维持与长端重估') {
+          expect(within(card).getByText('阶段性已发布 · Wind数量例外')).toBeInTheDocument()
+          expect(within(card).getByRole('button', { name: '进入高利率维持与长端重估复盘' })).toBeInTheDocument()
         } else {
           expect(within(card).getByText('待复盘')).toBeInTheDocument()
           expect(within(card).queryAllByRole('button')).toHaveLength(0)
