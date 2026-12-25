@@ -6,11 +6,13 @@ Object.defineProperty(HTMLElement.prototype, 'scrollIntoView', { configurable: t
 it('loads the new detail route and returns to the verified 09.2 parent', () => {
  window.history.replaceState(null, '', '#history/inflation-qt-repricing/aggressive-hikes-qt')
  const { container }=render(<App />)
- expect(container.querySelector('[data-reviewed-text="RR02-P001"]')).not.toBeNull()
+ expect(container.querySelector('[data-reviewed-text="AQ-OPEN-01"]')).not.toBeNull()
  fireEvent.click(screen.getByRole('button', {name:'返回父阶段复盘'}))
  expect(window.location.hash).toBe('#history/inflation-qt-repricing')
  fireEvent.click(screen.getByRole('button', {name:/进入激进加息与QT并行阶段性研究版/}))
  expect(window.location.hash).toBe('#history/inflation-qt-repricing/aggressive-hikes-qt')
+ expect(container.querySelectorAll('[data-reviewed-text="AQ-OPEN-01"]')).toHaveLength(1)
+ expect(container.textContent).not.toMatch(/真实行情路径|市场预期与现实路径对照/)
 })
 import { HistoryReplay } from './historyReplay'
 import data from './data/policyRealityLegacy.fixture.json'

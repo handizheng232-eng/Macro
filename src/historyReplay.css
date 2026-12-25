@@ -206,13 +206,16 @@
 .replay-reading-controls[aria-label="银行压力与紧缩权衡研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 80px; }
 .replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 80px; }
 .replay-reading-controls[aria-label="高利率维持与长端重估研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 80px; }
+.replay-reading-controls[aria-label="激进加息与QT并行 · 五主题复盘"] .replay-source[id^="bibliography-"] { scroll-margin-top: 80px; }
 .replay-reading-controls[aria-label="银行压力与紧缩权衡研究工作台"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }
 .replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }
 .replay-reading-controls[aria-label="高利率维持与长端重估研究工作台"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }
+.replay-reading-controls[aria-label="激进加息与QT并行 · 五主题复盘"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }
 @media (max-width: 1199px) {
   .replay-reading-controls[aria-label="银行压力与紧缩权衡研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 136px; }
   .replay-reading-controls[aria-label="加息降速与终点之争研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 136px; }
   .replay-reading-controls[aria-label="高利率维持与长端重估研究工作台"] .replay-source[id^="bibliography-"] { scroll-margin-top: 136px; }
+  .replay-reading-controls[aria-label="激进加息与QT并行 · 五主题复盘"] .replay-source[id^="bibliography-"] { scroll-margin-top: 136px; }
 }
 @media (max-width: 1199px) {
   .replay-reading-controls { padding-right: 0; }

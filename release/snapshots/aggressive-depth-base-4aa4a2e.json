@@ -1,0 +1,214 @@
+{
+  "commit": "4aa4a2efd6cabb827cd838637b321b9316d19653",
+  "approved": {
+    "src/aggressiveReview.test.tsx": "ff1fe1f8aeefb382345fe52926203599803b5561b99e9ad314d4fa4288d24952",
+    "src/data/historyReplayAggressiveHikesQt.json": "2ac74729b53edea73ee4017e5316b96d8817506c9ced8ea99b26c3eaa96dbe57",
+    "src/historyReplay.tsx": "3bf142de99253e4afc6ca03db24b27729ab9c3da08811edaad1b32da8295678d",
+    "src/inflationOverview.test.tsx": "c8709b896abffe627fcb552ed68a4d1ecd0621b96b78ab23175a1cad0585ea63",
+    "src/inflationOverview.ts": "2ea8dfa3645c12bf8e8655aeb33a384e76127f142fa5c8b99c7045be327e4c4f",
+    "src/policyRealityCandidateContract.test.tsx": "369224c1af5680a3e8699896f958cef5142b9d3ff6f76c406ba9658968555e7c",
+    "src/policyRealityMissingDetailsContract.test.tsx": "4b7607e154de2b7ba67a7c51eda48a8d8903dbad0216d46439e26dc2783d1a5c",
+    "src/policyRealityTemplateContract.test.tsx": "713b9faacd00372c3dd6e16aaad7e0a5736a6b5d6efb947ba9825c52950abf24",
+    "src/aggressiveDepth.test.tsx": "0d32dbabfc5c928ce689064101dc3b7def0be6cebf4d110306f2ee462e7302fd",
+    "src/policyRealityPublished.fixture.ts": "a33300d125c72a824280b7d1f36d9b66a5ed9bf47361a0ecf8a03eed0f46177a",
+    "src/historyReplay.css": "12878fcbe6508408f8357b5797ef600fc1bbe012cb2fc05bc4047a6eaa30d464",
+    ".github/workflows/deploy.yml": "c447d47b8dd1dfa8fcca95af33fd17c3280f8cb82a14720ebb711209e4a19519",
+    ".github/workflows/verify-macro-candidate.yml": "1cb3175956819790f36dc80de6f82032ce053d3cbb0bdf1e16738e1d5eee8a40"
+  },
+  "inverse": {
+    "src/aggressiveReview.test.tsx": [
+      [
+        8,
+        [
+          " expect(container.querySelector('[data-reviewed-text=\"AQ-OPEN-01\"]')).not.toBeNull()\n"
+        ],
+        [
+          " expect(container.querySelector('[data-reviewed-text=\"RR02-P001\"]')).not.toBeNull()\n"
+        ]
+      ],
+      [
+        13,
+        [
+          " expect(container.querySelectorAll('[data-reviewed-text=\"AQ-OPEN-01\"]')).toHaveLength(1)\n",
+          " expect(container.textContent).not.toMatch(/真实行情路径|市场预期与现实路径对照/)\n"
+        ],
+        []
+      ]
+    ],
+    "src/historyReplay.tsx": [
+      [
+        535,
+        [
+          "export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute, legacyMarketSections = data.reviewProjection?.schema !== 'aggressive-qt-monthly-depth-v1' && legacyMarketEditions.has(`${data.startDate}:${data.title}`) }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string; legacyMarketSections?: boolean }) {\n"
+        ],
+        [
+          "export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute, legacyMarketSections = legacyMarketEditions.has(`${data.startDate}:${data.title}`) }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string; legacyMarketSections?: boolean }) {\n"
+        ]
+      ]
+    ],
+    "src/inflationOverview.test.tsx": [
+      [
+        31,
+        [
+          "          expect(within(card).getByText('五主题深化 · 阶段性已发布 · Wind 数量例外')).toBeInTheDocument()\n"
+        ],
+        [
+          "          expect(within(card).getByText('阶段性已发布 · 数量例外 / 整阶段未完成')).toBeInTheDocument()\n"
+        ]
+      ]
+    ],
+    "src/inflationOverview.ts": [
+      [
+        43,
+        [
+          "    number: '09.2', period: '2022-06-01至2022-11-30', title: '激进加息与QT并行', status: '五主题深化 · 阶段性已发布 · Wind 数量例外',\n",
+          "    thesis: '四次加息幅度相同，争论却从能否快点压低通胀，转向利率还要升多高、维持多久。缩表期间，银行准备金为何有时反而增加？',\n"
+        ],
+        [
+          "    number: '09.2', period: '2022-06-01至2022-11-30', title: '激进加息与QT并行', status: '阶段性已发布 · 数量例外 / 整阶段未完成',\n",
+          "    thesis: '阶段观察：加息与资产负债表收缩并行，累计紧缩及传导时滞进入政策表述。',\n"
+        ]
+      ],
+      [
+        46,
+        [
+          "    treasury: '7月和9月都加息75个基点，10年期实际收益率为何一降一升？',\n",
+          "    dollar: '广义美元先于美债长端收益率见顶。相对利率、避险和借入美元的成本，分别解释了什么？',\n"
+        ],
+        [
+          "    treasury: '待检验问题：曲线变化更多来自终点利率上修，还是增长风险与通胀补偿的变化？',\n",
+          "    dollar: '待检验问题：利差和避险需求能否分别解释美元的阶段表现？',\n"
+        ]
+      ]
+    ],
+    "src/policyRealityCandidateContract.test.tsx": [
+      [
+        5,
+        [
+          "import data from './policyRealityPublished.fixture'\n"
+        ],
+        [
+          "import data from './data/historyReplayAggressiveHikesQt.json'\n"
+        ]
+      ],
+      [
+        9,
+        [
+          "it('binds the prior release and unchanged prior paragraphs to both accepted contracts',()=>{\n",
+          " // JS parses the old 3.0-style JSON values as numbers; pin its canonical parsed representation.\n",
+          " expect(createHash('sha256').update(JSON.stringify(data)).digest('hex')).toBe('d110cf1fa9d2313742c8561183dfb42268f7fb9dba6277aaabc4dd35401aac96')\n"
+        ],
+        [
+          "it('binds the actual published candidate and unchanged prior paragraphs to both accepted contracts',()=>{\n"
+        ]
+      ]
+    ],
+    "src/policyRealityMissingDetailsContract.test.tsx": [
+      [
+        4,
+        [
+          "import candidate from './policyRealityPublished.fixture'\r\n"
+        ],
+        [
+          "import candidate from './data/historyReplayAggressiveHikesQt.json'\r\n"
+        ]
+      ]
+    ],
+    "src/policyRealityTemplateContract.test.tsx": [
+      [
+        4,
+        [
+          "import candidate from './policyRealityPublished.fixture'\r\n"
+        ],
+        [
+          "import candidate from './data/historyReplayAggressiveHikesQt.json'\r\n"
+        ]
+      ]
+    ],
+    "src/historyReplay.css": [
+      [
+        208,
+        [
+          ".replay-reading-controls[aria-label=\"激进加息与QT并行 · 五主题复盘\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 80px; }\n"
+        ],
+        []
+      ],
+      [
+        212,
+        [
+          ".replay-reading-controls[aria-label=\"激进加息与QT并行 · 五主题复盘\"] .replay-source-ref a[data-reading-origin] { display: inline-block; white-space: nowrap; }\n"
+        ],
+        []
+      ],
+      [
+        217,
+        [
+          "  .replay-reading-controls[aria-label=\"激进加息与QT并行 · 五主题复盘\"] .replay-source[id^=\"bibliography-\"] { scroll-margin-top: 136px; }\n"
+        ],
+        []
+      ]
+    ],
+    ".github/workflows/deploy.yml": [
+      [
+        49,
+        [
+          "      - name: Verify aggressive hikes and QT replay and complete publication history\n"
+        ],
+        [
+          "      - name: Verify bank and slowing replays and complete publication history\n"
+        ]
+      ],
+      [
+        51,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_aggressive_depth_release*.py' -v\n",
+          "          python -B scripts/verify_aggressive_depth_release.py --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_dual_depth_release*.py' -v\n",
+          "          python -B scripts/verify_dual_depth_release.py --legacy-tests --dist dist\n"
+        ]
+      ]
+    ],
+    ".github/workflows/verify-macro-candidate.yml": [
+      [
+        49,
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_aggressive_depth_release*.py' -v\n",
+          "          python -B scripts/verify_aggressive_depth_release.py --candidate-quality --legacy-tests --dist dist\n"
+        ],
+        [
+          "          python -B -m unittest discover -s scripts -p 'test_dual_depth_release*.py' -v\n",
+          "          python -B scripts/verify_dual_depth_release.py --candidate-quality --legacy-tests --dist dist\n"
+        ]
+      ]
+    ]
+  },
+  "previousPolicyIntro": {
+    "text": "6月至11月，联储面对的矛盾从供给迟迟不恢复、通胀预期出现警讯，逐渐转为需求已经降温、核心价格却仍缺少持续下降证据。政策因此先加快退出低利率，随后继续提高所需的限制性水平，到11月才把累计紧缩和传导时滞明确写入决定未来步幅的声明。速度可以放慢，终点仍可能提高，高利率还可能保持更久；这三件事需要分开判断。声明记录委员会已经决定什么，记者会说明主席当时如何解释，纪要则在公开日补充前次会议内部的判断，不能把后两者混成当日已知的全员承诺。9月实际动作没有落入中信7月底的50个基点情景，但作者本就保留通胀未明显下降时75个基点的可能，不能据此把整项条件预测判为相反方向。",
+    "sourceIds": [
+      "6928012e1260f9c6",
+      "a140cf97c2675d70",
+      "58df42f38c93efcc",
+      "aa3f7b32efaea03d",
+      "wx-tn2WnbPIN33o",
+      "policy-FOMCpresconf20220615",
+      "ec26db92465df671",
+      "policy-FOMCpresconf20221102",
+      "d67897515629ccc6"
+    ],
+    "reportIds": [],
+    "evidenceRefs": [
+      "OF016",
+      "OF044",
+      "OF091",
+      "OF126",
+      "WXR05-C00",
+      "PR01-2022-06-P02",
+      "PR01-2022-08-P04",
+      "PR01-2022-11-P01",
+      "PR01-2022-11-P02",
+      "PR01-2022-11-P05"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 import { render, cleanup, fireEvent } from '@testing-library/react'
 import { afterEach, expect, it } from 'vitest'
 import { HistoryReplay } from './historyReplay'
-import candidate from './data/historyReplayAggressiveHikesQt.json'
+import candidate from './policyRealityPublished.fixture'
 import reference from './data/historyReplayRateLiftoffQtGuidance.json'
 afterEach(cleanup)
 it('does not turn omitted review detail or unknown holdings into zero; retains cutoff isolation', () => {

@@ -29,7 +29,7 @@ it('八段日期连续，前五篇已发布，后三篇待复盘', () => {
           expect(within(card).getByText('阶段性已发布 · 配额未验收')).toBeInTheDocument()
           expect(within(card).getByRole('button', { name: '进入加息启动与缩表定调阶段性研究版' })).toBeInTheDocument()
         } else if (name === '激进加息与QT并行') {
-          expect(within(card).getByText('阶段性已发布 · 数量例外 / 整阶段未完成')).toBeInTheDocument()
+          expect(within(card).getByText('五主题深化 · 阶段性已发布 · Wind 数量例外')).toBeInTheDocument()
           expect(within(card).getByRole('button', { name: '进入激进加息与QT并行阶段性研究版' })).toBeInTheDocument()
         } else if (name === '加息降速与终点之争') {
           expect(within(card).getByText('阶段总结与现实深化 · 阶段性已发布 · 重点号覆盖不足')).toBeInTheDocument()

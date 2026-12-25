@@ -3,11 +3,13 @@ import { createHash } from 'node:crypto'
 import { cleanup, render } from '@testing-library/react'
 import { afterEach, expect, it } from 'vitest'
 import { HistoryReplay } from './historyReplay'
-import data from './data/historyReplayAggressiveHikesQt.json'
+import data from './policyRealityPublished.fixture'
 import expected from './data/policyRealityExpected.fixture.json'
 import frozenExpected from './data/aggressiveReviewExpected.fixture.json'
 afterEach(cleanup)
-it('binds the actual published candidate and unchanged prior paragraphs to both accepted contracts',()=>{
+it('binds the prior release and unchanged prior paragraphs to both accepted contracts',()=>{
+ // JS parses the old 3.0-style JSON values as numbers; pin its canonical parsed representation.
+ expect(createHash('sha256').update(JSON.stringify(data)).digest('hex')).toBe('d110cf1fa9d2313742c8561183dfb42268f7fb9dba6277aaabc4dd35401aac96')
  const {container}=render(<HistoryReplay data={data} readingControls onBack={()=>{}} />)
  expect(data.marketAnalysis.sections[0].deepDive.realityTimeline).toEqual(expected.months)
  expect(data.localReview.publicReleaseAllowed).toBe(true)

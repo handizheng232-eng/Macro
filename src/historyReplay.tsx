@@ -533,7 +533,7 @@ const legacyMarketEditions = new Set([
   '2025-01-01:关税迷雾下的暂停', '2025-09-01:再降息与QT收官', '2026-01-01:鹰派换届与反转酝酿', '2026-09-01:重启加息：政策反转',
 ])
 
-export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute, legacyMarketSections = legacyMarketEditions.has(`${data.startDate}:${data.title}`) }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string; legacyMarketSections?: boolean }) {
+export function HistoryReplay({ onBack, data = replayData, readingControls = false, commentRoute, legacyMarketSections = data.reviewProjection?.schema !== 'aggressive-qt-monthly-depth-v1' && legacyMarketEditions.has(`${data.startDate}:${data.title}`) }: { onBack: () => void; data?: HistoryReplayData; readingControls?: boolean; commentRoute?: string; legacyMarketSections?: boolean }) {
   // Isolated candidate opt-in: preserve all published sibling projections.
   const rateLiftoffCandidate = data.title === '加息启动与缩表定调' && data.startDate === '2022-03-16' && data.endDate === '2022-05-31'
   const [expandedTopics, setExpandedTopics] = useState<string[]>([])
