@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T02:33:03+00:00",
+  "generatedAt": "2026-12-25T02:34:38+00:00",
   "source": "iFinD EDB",
   "sourceProviders": [
     "iFinD EDB",
@@ -193,9 +193,9 @@
       "id": "claims",
       "label": "周频哨兵",
       "title": "初请4周均值",
-      "value": 19.4,
+      "value": 18.45,
       "unit": "万人",
-      "observation": "20261127",
+      "observation": "20261218",
       "source": "iFinD EDB"
     },
     {
@@ -44964,7 +44964,7 @@
                 "url": "https://data.bls.gov/timeseries/CES0000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45104,7 +45104,7 @@
                 "url": "https://data.bls.gov/timeseries/CES0500000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45244,7 +45244,7 @@
                 "url": "https://data.bls.gov/timeseries/CES0600000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45384,7 +45384,7 @@
                 "url": "https://data.bls.gov/timeseries/CES1000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45524,7 +45524,7 @@
                 "url": "https://data.bls.gov/timeseries/CES2000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45664,7 +45664,7 @@
                 "url": "https://data.bls.gov/timeseries/CES3000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45804,7 +45804,7 @@
                 "url": "https://data.bls.gov/timeseries/CES0800000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -45944,7 +45944,7 @@
                 "url": "https://data.bls.gov/timeseries/CES4142000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46084,7 +46084,7 @@
                 "url": "https://data.bls.gov/timeseries/CES4200000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46224,7 +46224,7 @@
                 "url": "https://data.bls.gov/timeseries/CES4300000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46364,7 +46364,7 @@
                 "url": "https://data.bls.gov/timeseries/CES4422000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46504,7 +46504,7 @@
                 "url": "https://data.bls.gov/timeseries/CES5000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46644,7 +46644,7 @@
                 "url": "https://data.bls.gov/timeseries/CES5500000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46784,7 +46784,7 @@
                 "url": "https://data.bls.gov/timeseries/CES6000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -46924,7 +46924,7 @@
                 "url": "https://data.bls.gov/timeseries/CES6500000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47064,7 +47064,7 @@
                 "url": "https://data.bls.gov/timeseries/CES7000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47204,7 +47204,7 @@
                 "url": "https://data.bls.gov/timeseries/CES8000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47344,7 +47344,7 @@
                 "url": "https://data.bls.gov/timeseries/CES9000000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47484,7 +47484,7 @@
                 "url": "https://data.bls.gov/timeseries/CES9091000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47624,7 +47624,7 @@
                 "url": "https://data.bls.gov/timeseries/CES9092000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             },
             {
@@ -47764,7 +47764,7 @@
                 "url": "https://data.bls.gov/timeseries/CES9093000001",
                 "latestObservation": "202611",
                 "transform": "当月季调全体雇员水平减前一连续月份水平",
-                "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+                "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
               }
             }
           ],
@@ -48698,7 +48698,7 @@
               "url": "https://data.bls.gov/timeseries/CES0000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48732,7 +48732,7 @@
               "url": "https://data.bls.gov/timeseries/CES0500000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48766,7 +48766,7 @@
               "url": "https://data.bls.gov/timeseries/CES0600000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48800,7 +48800,7 @@
               "url": "https://data.bls.gov/timeseries/CES1000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48834,7 +48834,7 @@
               "url": "https://data.bls.gov/timeseries/CES2000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48868,7 +48868,7 @@
               "url": "https://data.bls.gov/timeseries/CES3000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48902,7 +48902,7 @@
               "url": "https://data.bls.gov/timeseries/CES0800000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48936,7 +48936,7 @@
               "url": "https://data.bls.gov/timeseries/CES4142000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -48970,7 +48970,7 @@
               "url": "https://data.bls.gov/timeseries/CES4200000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49004,7 +49004,7 @@
               "url": "https://data.bls.gov/timeseries/CES4300000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49038,7 +49038,7 @@
               "url": "https://data.bls.gov/timeseries/CES4422000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49072,7 +49072,7 @@
               "url": "https://data.bls.gov/timeseries/CES5000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49106,7 +49106,7 @@
               "url": "https://data.bls.gov/timeseries/CES5500000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49140,7 +49140,7 @@
               "url": "https://data.bls.gov/timeseries/CES6000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49174,7 +49174,7 @@
               "url": "https://data.bls.gov/timeseries/CES6500000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49208,7 +49208,7 @@
               "url": "https://data.bls.gov/timeseries/CES7000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49242,7 +49242,7 @@
               "url": "https://data.bls.gov/timeseries/CES8000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49276,7 +49276,7 @@
               "url": "https://data.bls.gov/timeseries/CES9000000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49310,7 +49310,7 @@
               "url": "https://data.bls.gov/timeseries/CES9091000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49344,7 +49344,7 @@
               "url": "https://data.bls.gov/timeseries/CES9092000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           },
           {
@@ -49378,7 +49378,7 @@
               "url": "https://data.bls.gov/timeseries/CES9093000001",
               "latestObservation": "202611",
               "transform": "当月季调全体雇员水平减前一连续月份水平",
-              "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+              "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
             }
           }
         ],
@@ -49774,8 +49774,8 @@
         "source": {
           "provider": "BLS Public Data API",
           "url": "https://www.bls.gov/ces/",
-          "rawSnapshot": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json",
-          "fetchedAt": "2026-12-07T02:33:27.414444+00:00",
+          "rawSnapshot": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json",
+          "fetchedAt": "2026-12-25T02:35:05.078895+00:00",
           "classificationUrl": "https://www.bls.gov/webapps/legacy/cesbtab1.htm",
           "aggregationUrl": "https://www.bls.gov/web/empsit/cesfaq.htm"
         }
@@ -52921,7 +52921,10 @@
                 "20261106",
                 "20261113",
                 "20261120",
-                "20261127"
+                "20261127",
+                "20261204",
+                "20261211",
+                "20261218"
               ],
               "values": [
                 20.9,
@@ -56046,12 +56049,15 @@
                 19.575,
                 19.75,
                 19.65,
-                19.4
+                19.4,
+                19.225,
+                18.7,
+                18.45
               ],
               "color": "#1859b8",
               "frequency": "周",
-              "latestObservation": "20261127",
-              "latestValue": 19.4,
+              "latestObservation": "20261218",
+              "latestValue": 18.45,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "圣路易斯联储",
@@ -56059,7 +56065,7 @@
                 "name": "美国:当周初次申请失业金人数:季调",
                 "rawUnit": "人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261127"
+                "latestObservation": "20261218"
               },
               "transformLabel": "原值÷10000后计算4周均值"
             },
@@ -59189,7 +59195,10 @@
                 "20261030",
                 "20261106",
                 "20261113",
-                "20261120"
+                "20261120",
+                "20261127",
+                "20261204",
+                "20261211"
               ],
               "values": [
                 111.875,
@@ -62313,12 +62322,15 @@
                 170.675,
                 172.425,
                 172.2,
-                172.525
+                172.075,
+                171.075,
+                168.05,
+                167.2
               ],
               "color": "#855c9c",
               "frequency": "周",
-              "latestObservation": "20261120",
-              "latestValue": 172.525,
+              "latestObservation": "20261211",
+              "latestValue": 167.2,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "圣路易斯联储",
@@ -62326,7 +62338,7 @@
                 "name": "美国:截止本周领取失业保险人群:季调",
                 "rawUnit": "人",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20261120"
+                "latestObservation": "20261211"
               },
               "transformLabel": "原值÷10000后计算4周均值"
             }
@@ -66276,39 +66288,40 @@
                 "20260630",
                 "20260731",
                 "20260831",
-                "20260930"
+                "20260930",
+                "20261130"
               ],
               "values": [
-                4.3,
-                4.3,
-                4.4,
-                4.4,
-                4.4,
                 4.4,
                 4.5,
                 4.5,
+                4.6,
                 4.5,
                 4.6,
                 4.7,
                 4.9,
+                4.8,
+                4.7,
+                4.8,
+                4.9,
                 4.9,
                 4.8,
-                4.6,
+                4.7,
                 4.9,
                 5.2,
                 5.4,
                 5.4,
                 5.2,
-                5.1,
+                5.0,
                 4.9,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.2,
+                5.2,
+                5.2,
                 4.9,
-                5.0,
-                5.0,
-                5.0,
-                5.2,
-                5.2,
-                5.2,
-                5.0,
                 5.0,
                 4.8,
                 5.0,
@@ -66330,7 +66343,7 @@
                 5.3,
                 5.3,
                 5.3,
-                5.3,
+                5.2,
                 5.0,
                 5.1,
                 5.1,
@@ -66350,24 +66363,24 @@
                 3.9,
                 3.8,
                 3.5,
-                4.0,
+                3.6,
                 3.7,
                 3.9,
                 3.7,
                 3.5,
                 3.5,
-                3.6,
                 3.7,
-                3.5,
+                3.7,
+                3.6,
                 3.5,
                 3.4,
                 3.3,
-                3.6,
+                3.3,
                 3.4,
-                3.5,
                 3.4,
-                3.5,
-                3.5,
+                3.4,
+                3.4,
+                3.4,
                 3.3,
                 3.4,
                 3.5,
@@ -66383,33 +66396,33 @@
                 3.8,
                 4.0,
                 4.0,
-                3.8,
-                4.1,
-                3.9,
-                4.0,
-                4.0,
-                3.8,
-                4.0,
-                3.9,
-                3.9,
-                4.0,
-                3.8,
-                3.8,
-                3.8,
-                3.9,
-                3.9,
-                4.0,
-                4.2,
-                4.0,
-                4.3,
-                4.2,
                 4.1,
                 4.1,
                 4.2,
+                4.0,
+                4.0,
+                3.8,
+                3.8,
+                3.9,
+                3.9,
+                3.8,
+                3.8,
+                3.8,
+                3.9,
+                3.8,
+                3.9,
+                4.0,
+                4.2,
+                4.1,
+                4.3,
+                4.2,
+                4.1,
+                4.0,
+                4.2,
                 4.3,
                 4.3,
-                4.3,
-                4.3,
+                4.2,
+                4.2,
                 4.0,
                 3.9,
                 4.0,
@@ -66423,13 +66436,13 @@
                 4.0,
                 4.0,
                 3.8,
-                4.0,
-                3.9,
+                3.7,
+                3.4,
                 3.3,
                 3.2,
                 3.3,
                 3.1,
-                3.5,
+                3.0,
                 2.5,
                 2.3,
                 2.1,
@@ -66444,7 +66457,7 @@
                 1.8,
                 2.0,
                 1.9,
-                1.8,
+                1.7,
                 1.7,
                 1.7,
                 1.9,
@@ -66460,7 +66473,7 @@
                 2.0,
                 2.0,
                 1.9,
-                1.9,
+                2.0,
                 2.0,
                 2.2,
                 2.1,
@@ -66470,7 +66483,7 @@
                 2.2,
                 2.1,
                 2.2,
-                2.3,
+                2.2,
                 2.3,
                 2.3,
                 2.2,
@@ -66494,7 +66507,7 @@
                 2.7,
                 2.8,
                 2.9,
-                2.5,
+                2.8,
                 2.9,
                 3.0,
                 3.3,
@@ -66506,11 +66519,11 @@
                 3.0,
                 2.9,
                 3.1,
-                3.2,
+                3.1,
                 3.1,
                 3.2,
                 3.2,
-                3.2,
+                3.5,
                 3.6,
                 3.6,
                 3.4,
@@ -66521,15 +66534,15 @@
                 3.5,
                 3.3,
                 3.2,
-                3.4,
+                3.5,
                 3.6,
                 3.4,
                 3.2,
                 3.3,
                 3.4,
-                3.5,
+                3.6,
                 3.4,
-                3.2,
+                3.3,
                 2.9,
                 3.0,
                 2.9,
@@ -66551,7 +66564,7 @@
                 3.8,
                 3.8,
                 3.8,
-                3.6,
+                3.7,
                 3.5,
                 3.7,
                 3.6,
@@ -66560,16 +66573,16 @@
                 3.6,
                 3.5,
                 3.6,
-                3.7,
-                3.7,
-                3.5,
-                3.7,
-                3.7,
                 3.8,
+                3.9,
+                3.5,
                 3.6,
                 3.6,
-                3.6,
-                3.6,
+                3.8,
+                3.5,
+                3.4,
+                3.4,
+                3.3,
                 3.2,
                 3.0,
                 3.3,
@@ -66578,68 +66591,69 @@
                 4.3,
                 4.2,
                 4.5,
-                3.9,
-                4.1,
-                5.9,
-                4.6,
                 4.8,
-                5.1,
-                5.4,
-                5.6,
-                5.8,
-                6.3,
+                5.3,
+                5.9,
+                6.0,
                 6.1,
+                6.2,
+                6.7,
+                6.7,
+                6.6,
                 6.3,
+                6.3,
+                6.4,
                 6.2,
                 6.1,
                 6.1,
                 6.4,
                 6.0,
                 5.9,
-                6.1,
-                6.0,
-                6.0,
-                5.8,
-                5.7,
-                5.0,
                 5.6,
+                5.7,
+                5.3,
+                5.2,
                 5.1,
+                5.0,
+                5.2,
+                5.1,
+                5.0,
+                4.7,
                 5.3,
                 5.2,
                 5.3,
-                5.1,
-                5.1,
-                5.0,
+                4.7,
                 4.7,
                 4.8,
                 4.7,
-                4.4,
                 4.3,
                 4.2,
-                4.6,
-                4.6,
-                4.5,
-                4.4,
+                4.2,
+                4.3,
+                4.3,
+                4.3,
+                4.3,
                 4.1,
-                4.3,
+                4.1,
                 4.0,
                 4.2,
-                4.2,
                 4.0,
-                4.0,
-                4.0,
+                3.7,
+                3.6,
+                3.7,
                 3.9,
+                3.6,
+                3.5,
+                3.6,
                 3.8,
-                3.8,
-                3.8,
-                3.8,
-                3.8,
-                3.7
+                4.1,
+                3.9,
+                3.9
               ],
               "color": "#1859b8",
               "frequency": "月",
-              "latestObservation": "20260930",
-              "latestValue": 3.7,
+              "latestObservation": "20261130",
+              "latestValue": 3.9,
               "source": {
                 "provider": "iFinD EDB",
                 "institution": "亚特兰大联储",
@@ -66647,7 +66661,7 @@
                 "name": "美国:亚特兰大联储薪资增长指数:3个月移动平均:当月值",
                 "rawUnit": "%",
                 "url": "https://ft.51ifind.com",
-                "latestObservation": "20260930"
+                "latestObservation": "20261130"
               }
             }
           ],
@@ -79039,7 +79053,8 @@
       "sector_education_health": [],
       "wage_yoy": [],
       "atlanta_wage": [
-        "202510"
+        "202510",
+        "202610"
       ],
       "weekly_hours": [],
       "manufacturing_hours": [],
@@ -79055,8 +79070,8 @@
     "主体页面数值由iFinD EDB重新提取；分行业时薪使用BLS CES官方序列。PPT只提供指标定义、阅读顺序和口径警示。"
   ],
   "rawSnapshots": {
-    "ifind": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_ifind_employment.json",
-    "blsSectorWages": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_wages.json",
-    "blsSectorEmployment": "data/raw/daily-refresh/20261207-attempt-02/employment/20261207T023303+0000_bls_sector_employment.json"
+    "ifind": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_ifind_employment.json",
+    "blsSectorWages": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_wages.json",
+    "blsSectorEmployment": "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "generatedAt": "2026-12-13T01:10:08.056564+00:00",
+  "generatedAt": "2026-12-25T02:35:10.520994+00:00",
   "source": "iFinD EDB；PCE分项涨幅分布来自Dallas Fed官方",
   "sourceProviders": [
     "iFinD EDB",
@@ -330,9 +330,9 @@
       "id": "actual",
       "label": "实际通胀",
       "title": "核心PCE同比",
-      "value": 3.261117446,
+      "value": 3.413079152,
       "unit": "%",
-      "observation": "20261031",
+      "observation": "20261130",
       "source": "iFinD EDB"
     },
     {
@@ -373,7 +373,8 @@
         "202607",
         "202608",
         "202609",
-        "202610"
+        "202610",
+        "202611"
       ],
       "buckets": [
         {
@@ -394,10 +395,11 @@
             24.65891554300451,
             22.023933371911397,
             32.83391276099832,
-            28.195951663319647,
-            22.869705144150842,
-            22.563977087876665,
-            17.361661786781895
+            23.001366101777677,
+            22.896286069063123,
+            22.64145077271857,
+            15.287304025978884,
+            20.736707871680295
           ]
         },
         {
@@ -418,10 +420,11 @@
             12.3097194780517,
             11.7429730321598,
             17.9786869633969,
-            15.31344540239,
-            12.3333666322328,
-            6.20023345918653,
-            20.1294419991295
+            25.3203100531918,
+            12.3736657656946,
+            6.59338982935173,
+            24.2810714123016,
+            16.624433601261
           ]
         },
         {
@@ -442,10 +445,11 @@
             15.0365915652365,
             11.0149966013045,
             17.6852086694905,
-            6.56643323109876,
-            33.8563907129892,
-            17.0009292615632,
-            9.73785474202501
+            1.45603673571706,
+            33.8596573433974,
+            15.4258547634843,
+            7.23142785905861,
+            14.6622736295497
           ]
         },
         {
@@ -466,10 +470,11 @@
             5.28032621740548,
             25.9852324065723,
             4.35137119016122,
-            30.5045770092176,
-            6.73761291029586,
-            23.5386203629618,
-            20.1864462401899
+            28.1505206977691,
+            5.44206558038367,
+            24.7076058281095,
+            20.6714226150793,
+            28.263436224124
           ]
         },
         {
@@ -490,10 +495,11 @@
             28.2231345924446,
             13.1080011163564,
             17.8317935786165,
-            14.4877955854464,
-            10.9793155519602,
-            16.7603040721847,
-            15.2479697824613
+            15.8559670852729,
+            7.92095485616,
+            13.610154099393,
+            15.2166198518905,
+            9.494077369734
           ]
         },
         {
@@ -514,10 +520,11 @@
             14.4913126038572,
             16.1248634716956,
             9.31902683733656,
-            4.93179710852759,
-            13.2236090483711,
-            13.9359357562271,
-            17.3366254494124
+            6.21579932627147,
+            17.5073703853012,
+            17.0215447069429,
+            17.3121542356911,
+            10.219071303651
           ]
         }
       ],
@@ -527,27 +534,27 @@
         "sourceUrl": "https://www.dallasfed.org/research/pce",
         "chartDataUrl": "https://www.dallasfed.org/-/media/documents/research/pce/pcedata.xlsx",
         "detailDataUrl": "https://www.dallasfed.org/~/media/documents/research/pce/detail",
-        "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
-        "latestObservation": "202610",
-        "sourceObservation": "202610",
-        "pageTitle": "Trimmed Mean PCE Inflation rate, October 2026",
+        "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
+        "latestObservation": "202611",
+        "sourceObservation": "202611",
+        "pageTitle": "Trimmed Mean PCE Inflation rate, November 2026",
         "detailObservation": null,
         "detailMatchEvidence": "明细无显式观察日期；官网当月标题与图表最新月相同，且同批明细按六桶加总与最新图表闭合。该证据为匹配核验，不是明细原载日期。",
         "resources": {
           "page": {
             "url": "https://www.dallasfed.org/research/pce",
-            "fetchedAt": "2026-12-13T01:12:04.984092+00:00",
-            "sha256": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a"
+            "fetchedAt": "2026-12-25T02:36:02.881064+00:00",
+            "sha256": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3"
           },
           "chart": {
             "url": "https://www.dallasfed.org/-/media/documents/research/pce/pcedata.xlsx",
-            "fetchedAt": "2026-12-13T01:12:05.624988+00:00",
-            "sha256": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e"
+            "fetchedAt": "2026-12-25T02:36:04.300985+00:00",
+            "sha256": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7"
           },
           "detail": {
             "url": "https://www.dallasfed.org/~/media/documents/research/pce/detail",
-            "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
-            "sha256": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996"
+            "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
+            "sha256": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0"
           }
         }
       },
@@ -557,7 +564,7 @@
         "weightFormula": "w_i,t = 0.5*(P_i,t-1*Q_i,t-1/sum_j(P_j,t-1*Q_j,t-1) + P_i,t-1*Q_i,t/sum_j(P_j,t-1*Q_j,t)); Weight=100*w_i,t",
         "boundaries": "r≤0；0<r≤2；2<r≤3；3<r≤5；5<r≤10；r>10。r为月度环比折年率（%），不先四舍五入再分桶。",
         "residual": "未上涨（≤0%）=100减官方五个上涨桶之和，包含价格不变及下降，不能称为纯下降。最新月再与明细独立加总核对。",
-        "coverage": "本次下载13月+归档保留1月=展示14月：202509—202610。当前窗口采用本次官方修订；保留段是旧vintage，不是首次发布值；最新明细仍当前。使用全部分项（含被截尾项目），不是截尾后分布。缺失不插值；不使用截尾均值历史反推分布，不构造同比。",
+        "coverage": "本次下载13月+归档保留2月=展示15月：202509—202611。当前窗口采用本次官方修订；保留段是旧vintage，不是首次发布值；最新明细仍当前。使用全部分项（含被截尾项目），不是截尾后分布。缺失不插值；不使用截尾均值历史反推分布，不构造同比。",
         "references": [
           {
             "url": "https://www.dallasfed.org/research/pce",
@@ -596,901 +603,902 @@
           100.0,
           100.0,
           100.0,
+          100.0,
           100.0
         ],
         "maximumSumResidual": 0.0,
         "latestComponentCount": 177,
-        "latestWeightSum": 99.99999999999982,
-        "latestBucketMaxDifference": 2.0605739337042905e-13,
+        "latestWeightSum": 99.99999999999976,
+        "latestBucketMaxDifference": 1.9539925233402755e-13,
         "tolerancePercentagePoints": 1e-08,
-        "latestZeroRateWeight": 0.11689848732236921,
+        "latestZeroRateWeight": 0.1161281790055739,
         "missingPeriods": []
       },
       "latestComponents": [
         {
-          "label": "Repair of furniture, furnishings, and floor coverings",
-          "annualizedRate": -51.3686888490418,
-          "weight": 0.0091324164369446
+          "label": "Fuel oil",
+          "annualizedRate": -78.5294101895806,
+          "weight": 0.114735563354498
         },
         {
-          "label": "Repair of household appliances",
-          "annualizedRate": -51.3686442372004,
-          "weight": 0.0544432518356312
+          "label": "Gasoline and other motor fuel",
+          "annualizedRate": -63.6931299038155,
+          "weight": 2.08107338201899
         },
         {
           "label": "Motor vehicle rental",
-          "annualizedRate": -50.5818681359951,
-          "weight": 0.138635772599985
+          "annualizedRate": -31.6715245960835,
+          "weight": 0.137363350143623
         },
         {
-          "label": "Air transportation ",
-          "annualizedRate": -34.8231110292382,
-          "weight": 1.02412892019757
-        },
-        {
-          "label": "Coffee, tea, and other beverage materials",
-          "annualizedRate": -24.9101621658238,
-          "weight": 0.125781918695794
-        },
-        {
-          "label": "Computer software and accessories",
-          "annualizedRate": -20.0678552295378,
-          "weight": 1.14615827829318
-        },
-        {
-          "label": "Other household services",
-          "annualizedRate": -16.6228501154144,
-          "weight": 0.197863094584668
-        },
-        {
-          "label": "Stationery and miscellaneous printed materials",
-          "annualizedRate": -14.3603932928745,
-          "weight": 0.156255912005833
-        },
-        {
-          "label": "Recreational books",
-          "annualizedRate": -13.9864013761814,
-          "weight": 0.165312743691352
-        },
-        {
-          "label": "Used light trucks",
-          "annualizedRate": -13.7406449038788,
-          "weight": 0.830569710282314
-        },
-        {
-          "label": "Photographic equipment",
-          "annualizedRate": -13.2397112155478,
-          "weight": 0.0266992019006096
-        },
-        {
-          "label": "Used autos",
-          "annualizedRate": -11.9323201648808,
-          "weight": 0.205012522837154
-        },
-        {
-          "label": "Spirits",
-          "annualizedRate": -10.5934830040211,
-          "weight": 0.255076305251953
-        },
-        {
-          "label": "Window coverings",
-          "annualizedRate": -9.73477993500638,
-          "weight": 0.160030703415261
-        },
-        {
-          "label": "Cereals",
-          "annualizedRate": -9.11448129549502,
-          "weight": 0.373450918308045
-        },
-        {
-          "label": "Natural gas",
-          "annualizedRate": -8.74961225143836,
-          "weight": 0.338095039288286
-        },
-        {
-          "label": "Bicycles and accessories",
-          "annualizedRate": -8.64232962210446,
-          "weight": 0.034831231921628
-        },
-        {
-          "label": "Pleasure boats",
-          "annualizedRate": -8.63331303881275,
-          "weight": 0.180385232357974
-        },
-        {
-          "label": "Pleasure aircraft",
-          "annualizedRate": -8.63318083666179,
-          "weight": 0.0126671151065507
-        },
-        {
-          "label": "Other recreational vehicles",
-          "annualizedRate": -8.63166080267854,
-          "weight": 0.156971744063451
-        },
-        {
-          "label": "Women's and girls' clothing",
-          "annualizedRate": -7.40366800043115,
-          "weight": 1.23679773373795
-        },
-        {
-          "label": "Watches",
-          "annualizedRate": -7.02679530671034,
-          "weight": 0.0866112328099711
-        },
-        {
-          "label": "Hair, dental, shaving, and miscellaneous personal care products except electrical products",
-          "annualizedRate": -6.62618350850345,
-          "weight": 0.593575945268459
-        },
-        {
-          "label": "Electric appliances for personal care",
-          "annualizedRate": -6.61715363178812,
-          "weight": 0.0610724791518359
+          "label": "Personal computers/tablets and peripheral equipment",
+          "annualizedRate": -26.5292013770172,
+          "weight": 0.527575142591202
         },
         {
           "label": "Audio equipment",
-          "annualizedRate": -5.6469496951827,
-          "weight": 0.147670373476261
+          "annualizedRate": -26.0172193419711,
+          "weight": 0.14852645076068
         },
         {
-          "label": "Clocks, lamps, lighting fixtures, and other household decorative items",
-          "annualizedRate": -5.60082190997339,
-          "weight": 0.318291834414795
+          "label": "Dishes and flatware",
+          "annualizedRate": -25.7916112145496,
+          "weight": 0.150650854890824
         },
         {
-          "label": "Maintenance and repair of recreational vehicles and sports equipment",
-          "annualizedRate": -5.17069782597703,
-          "weight": 0.0401799646254471
+          "label": "Carpets and other floor coverings",
+          "annualizedRate": -25.2141756689529,
+          "weight": 0.137682676025398
         },
         {
-          "label": "Outdoor equipment and supplies",
-          "annualizedRate": -5.16117372656582,
-          "weight": 0.0489967035711438
+          "label": "Pleasure boats",
+          "annualizedRate": -24.8353691795412,
+          "weight": 0.165260013982038
         },
         {
-          "label": "Nursing homes",
-          "annualizedRate": -4.38446261197872,
-          "weight": 1.26588452455123
+          "label": "Pleasure aircraft",
+          "annualizedRate": -24.8350198559924,
+          "weight": 0.0125069303695279
         },
         {
-          "label": "Fruit (fresh)",
-          "annualizedRate": -4.18284777519134,
-          "weight": 0.28759108685048
+          "label": "Other recreational vehicles",
+          "annualizedRate": -24.8310033358713,
+          "weight": 0.154952884131406
         },
         {
-          "label": "Accessories and parts",
-          "annualizedRate": -4.14316979461755,
-          "weight": 0.3569023039077
-        },
-        {
-          "label": "Household linens",
-          "annualizedRate": -3.91715042046563,
-          "weight": 0.341198460258582
-        },
-        {
-          "label": "Domestic services",
-          "annualizedRate": -3.55187593360526,
-          "weight": 0.173791574336558
-        },
-        {
-          "label": "Other depository institutions and regulated investment companies",
-          "annualizedRate": -3.2321525414611,
-          "weight": 1.17484046837825
-        },
-        {
-          "label": "Fresh milk",
-          "annualizedRate": -3.1723730765098,
-          "weight": 0.144904860806456
-        },
-        {
-          "label": "Processed fruits and vegetables",
-          "annualizedRate": -2.95983653279078,
-          "weight": 0.222414800312422
+          "label": "Bicycles and accessories",
+          "annualizedRate": -24.8286379896659,
+          "weight": 0.0352766397727748
         },
         {
           "label": "Children's and infants' clothing",
-          "annualizedRate": -2.80053970025391,
-          "weight": 0.135016596855256
+          "annualizedRate": -19.9489691167501,
+          "weight": 0.135837682041808
         },
         {
-          "label": "Pension funds",
-          "annualizedRate": -2.76208398622633,
-          "weight": 0.385966863911744
+          "label": "Natural gas",
+          "annualizedRate": -18.250239440172,
+          "weight": 0.331575577406611
         },
         {
-          "label": "Video discs, tapes, and permanent digital downloads",
-          "annualizedRate": -1.49890313996464,
-          "weight": 0.0669503051156337
+          "label": "Maintenance and repair of recreational vehicles and sports equipment",
+          "annualizedRate": -18.1122326349985,
+          "weight": 0.0394988375429132
         },
         {
-          "label": "Sewing items",
-          "annualizedRate": -1.12232067193294,
-          "weight": 0.00516644006802805
+          "label": "Shoes and other footwear",
+          "annualizedRate": -17.3464639455474,
+          "weight": 0.590344853768482
         },
         {
-          "label": "Clothing materials",
-          "annualizedRate": -1.11161432168626,
-          "weight": 0.0127515921816733
+          "label": "Used light trucks",
+          "annualizedRate": -17.2598074946959,
+          "weight": 0.834762205777235
         },
         {
-          "label": "Men's and boys' clothing",
-          "annualizedRate": -0.869192344824487,
-          "weight": 0.75363777181666
+          "label": "Tires",
+          "annualizedRate": -16.8838971937429,
+          "weight": 0.267116100104938
         },
         {
-          "label": "Other personal business services",
-          "annualizedRate": -0.800185478652648,
-          "weight": 0.121815942326878
+          "label": "Used autos",
+          "annualizedRate": -16.6719198718501,
+          "weight": 0.206843339919873
         },
         {
-          "label": "Foundations and grantmaking and giving services to households",
-          "annualizedRate": -0.500198237031646,
-          "weight": 0.05126424611391
+          "label": "Eggs",
+          "annualizedRate": -14.8726153713146,
+          "weight": 0.0797826845451905
         },
         {
-          "label": "Commercial and vocational schools ",
-          "annualizedRate": -0.441449398784099,
-          "weight": 0.405690037871962
+          "label": "Processed dairy products",
+          "annualizedRate": -14.7748828563776,
+          "weight": 0.339345840529807
+        },
+        {
+          "label": "Accessories and parts",
+          "annualizedRate": -13.3917417742155,
+          "weight": 0.358203807881308
+        },
+        {
+          "label": "Pork",
+          "annualizedRate": -12.8849634372654,
+          "weight": 0.225847664967187
+        },
+        {
+          "label": "Newspapers and periodicals",
+          "annualizedRate": -10.7162026279158,
+          "weight": 0.481787359209994
         },
         {
           "label": "Sporting equipment, supplies, guns, and ammunition",
-          "annualizedRate": -0.395846858240944,
-          "weight": 0.629100778438462
+          "annualizedRate": -9.25098183361305,
+          "weight": 0.634274337921026
         },
         {
-          "label": "Communication",
-          "annualizedRate": -0.381375672291584,
-          "weight": 1.46727342548181
+          "label": "Photographic equipment",
+          "annualizedRate": -8.63695368059311,
+          "weight": 0.026849984559263
         },
         {
-          "label": "Elementary and secondary school lunches",
-          "annualizedRate": -0.270285850238638,
-          "weight": 0.0328393514134726
+          "label": "Repair and hire of footwear",
+          "annualizedRate": -8.43193738144466,
+          "weight": 0.00207118314984735
+        },
+        {
+          "label": "Miscellaneous personal care services",
+          "annualizedRate": -8.43174776218919,
+          "weight": 0.627861209795374
+        },
+        {
+          "label": "Clothing repair, rental, and alterations",
+          "annualizedRate": -8.42517121605396,
+          "weight": 0.0324027068367981
+        },
+        {
+          "label": "Cosmetic / perfumes / bath / nail preparations and implements",
+          "annualizedRate": -8.0218614780456,
+          "weight": 0.369256031456083
+        },
+        {
+          "label": "Intracity mass transit",
+          "annualizedRate": -7.46860915425653,
+          "weight": 0.0939394653038902
+        },
+        {
+          "label": "Taxicabs and ride sharing services",
+          "annualizedRate": -7.46663803941175,
+          "weight": 0.211846112067684
+        },
+        {
+          "label": "Furniture",
+          "annualizedRate": -7.4112363724563,
+          "weight": 0.783497096507244
+        },
+        {
+          "label": "Small electric household appliances",
+          "annualizedRate": -6.87257519682429,
+          "weight": 0.0591196389453216
+        },
+        {
+          "label": "Spirits",
+          "annualizedRate": -6.01296745924876,
+          "weight": 0.25679122992754
+        },
+        {
+          "label": "Computer software and accessories",
+          "annualizedRate": -5.75569975054967,
+          "weight": 1.15338290956349
+        },
+        {
+          "label": "Dental services",
+          "annualizedRate": -4.95569955805969,
+          "weight": 0.93086599094649
+        },
+        {
+          "label": "Games, toys, and hobbies",
+          "annualizedRate": -4.93284275087033,
+          "weight": 0.713094609739199
+        },
+        {
+          "label": "Educational books",
+          "annualizedRate": -4.87809112780267,
+          "weight": 0.0454152365191367
+        },
+        {
+          "label": "Flowers, seeds, and potted plants",
+          "annualizedRate": -4.0885364551461,
+          "weight": 0.386512934317016
+        },
+        {
+          "label": "Stationery and miscellaneous printed materials",
+          "annualizedRate": -3.48160600581117,
+          "weight": 0.156030608982397
+        },
+        {
+          "label": "Sugar and sweets",
+          "annualizedRate": -3.07174139991065,
+          "weight": 0.362040153544302
+        },
+        {
+          "label": "Other household services",
+          "annualizedRate": -2.30955190605294,
+          "weight": 0.197361135263826
+        },
+        {
+          "label": "Men's and boys' clothing",
+          "annualizedRate": -2.21249796326867,
+          "weight": 0.759356946861379
+        },
+        {
+          "label": "Audio discs, tapes, vinyl, and permanent digital downloads",
+          "annualizedRate": -2.14109735753181,
+          "weight": 0.0128927824766729
+        },
+        {
+          "label": "Wine",
+          "annualizedRate": -1.98929279402907,
+          "weight": 0.339514373634078
+        },
+        {
+          "label": "Poultry",
+          "annualizedRate": -1.83281199069629,
+          "weight": 0.36200023780908
+        },
+        {
+          "label": "Beer",
+          "annualizedRate": -1.75389997735549,
+          "weight": 0.493713293877959
+        },
+        {
+          "label": "Net motor vehicle and other transportation insurance ",
+          "annualizedRate": -1.70165593715322,
+          "weight": 0.503953897503222
+        },
+        {
+          "label": "Pari-mutuel net receipts",
+          "annualizedRate": -0.989174573244744,
+          "weight": 0.0302162115629764
+        },
+        {
+          "label": "Lotteries",
+          "annualizedRate": -0.989124508466043,
+          "weight": 0.233560272028396
+        },
+        {
+          "label": "Casino gambling",
+          "annualizedRate": -0.989110205174637,
+          "weight": 0.769766083590911
+        },
+        {
+          "label": "Membership clubs and participant sports centers",
+          "annualizedRate": -0.935400486946746,
+          "weight": 0.400470136399606
         },
         {
           "label": "Corrective eyeglasses and contact lenses",
-          "annualizedRate": -0.112245363483276,
-          "weight": 0.229541997755666
+          "annualizedRate": -0.621055421080341,
+          "weight": 0.230508935824767
         },
         {
-          "label": "Legal services",
-          "annualizedRate": -0.0162630273267794,
-          "weight": 0.785490075299752
+          "label": "Pets and related products",
+          "annualizedRate": -0.488128788336617,
+          "weight": 0.549244951735001
         },
         {
-          "label": "Professional association dues",
-          "annualizedRate": -0.00813578626845945,
-          "weight": 0.0700314952766866
+          "label": "Laundry and drycleaning services",
+          "annualizedRate": -0.423639788618956,
+          "weight": 0.0705577146272409
         },
         {
-          "label": "Food produced and consumed on farms",
-          "annualizedRate": 0.0,
-          "weight": 0.0044506080104097
+          "label": "Pension funds",
+          "annualizedRate": -0.418634596269507,
+          "weight": 0.386388752029659
+        },
+        {
+          "label": "Outdoor equipment and supplies",
+          "annualizedRate": -0.390624505779435,
+          "weight": 0.0491407051398472
+        },
+        {
+          "label": "Alcohol in purchased meals",
+          "annualizedRate": -0.143309225043708,
+          "weight": 0.830131980491494
         },
         {
           "label": "Film and photographic supplies",
           "annualizedRate": 0.0,
-          "weight": 0.00694490480745251
+          "weight": 0.00698525366383207
         },
         {
           "label": "Motorcycles",
           "annualizedRate": 0.0,
-          "weight": 0.105502974504507
+          "weight": 0.104667927915198
         },
         {
-          "label": "Wine",
-          "annualizedRate": 0.100999229308196,
-          "weight": 0.337450345820245
-        },
-        {
-          "label": "Motor vehicle leasing",
-          "annualizedRate": 0.116759899265272,
-          "weight": 0.261910056013191
-        },
-        {
-          "label": "Net motor vehicle and other transportation insurance ",
-          "annualizedRate": 0.189807834871058,
-          "weight": 0.505435232782582
-        },
-        {
-          "label": "Paramedical services",
-          "annualizedRate": 0.492595406764784,
-          "weight": 3.18168231115405
-        },
-        {
-          "label": "Physician services",
-          "annualizedRate": 0.563111941589622,
-          "weight": 3.93276353990779
-        },
-        {
-          "label": "Fish and seafood",
-          "annualizedRate": 1.09212288299533,
-          "weight": 0.105992052307849
-        },
-        {
-          "label": "Laundry and drycleaning services",
-          "annualizedRate": 1.14929378335393,
-          "weight": 0.0698358641553499
-        },
-        {
-          "label": "Proprietary and public higher education",
-          "annualizedRate": 1.16546588809276,
-          "weight": 0.547811601361219
-        },
-        {
-          "label": "Nonprofit private higher education services to households",
-          "annualizedRate": 1.17550985180201,
-          "weight": 0.402101985260173
-        },
-        {
-          "label": "Life insurance ",
-          "annualizedRate": 1.28045984576876,
-          "weight": 0.580135198000258
-        },
-        {
-          "label": "Pork",
-          "annualizedRate": 1.29330437516965,
-          "weight": 0.224829066196191
-        },
-        {
-          "label": "Labor organization dues",
-          "annualizedRate": 1.38863228489345,
-          "weight": 0.0871180952607071
-        },
-        {
-          "label": "Beer",
-          "annualizedRate": 1.39503059167602,
-          "weight": 0.490807360300816
-        },
-        {
-          "label": "Net household insurance ",
-          "annualizedRate": 1.41588622310542,
-          "weight": 0.0802354367191345
-        },
-        {
-          "label": "Nonprofit hospitals' services to households",
-          "annualizedRate": 1.55303021921431,
-          "weight": 5.23247446380288
-        },
-        {
-          "label": "Government hospitals",
-          "annualizedRate": 1.55307836153395,
-          "weight": 1.61929659140781
-        },
-        {
-          "label": "Proprietary hospitals",
-          "annualizedRate": 1.5623233775093,
-          "weight": 0.89556370418458
-        },
-        {
-          "label": "Audio-video, photographic, and information processing equipment services",
-          "annualizedRate": 1.64349775857364,
-          "weight": 0.792643949714087
-        },
-        {
-          "label": "Religious organizations' services to households",
-          "annualizedRate": 1.69946764445336,
-          "weight": 0.0414382284285899
-        },
-        {
-          "label": "Bakery products",
-          "annualizedRate": 1.84560238863289,
-          "weight": 0.594398485210442
-        },
-        {
-          "label": "Funeral and burial services",
-          "annualizedRate": 1.96980034494791,
-          "weight": 0.145518431141557
-        },
-        {
-          "label": "Tax preparation and other related services",
-          "annualizedRate": 2.20017132605805,
-          "weight": 0.244152085590038
-        },
-        {
-          "label": "New light trucks",
-          "annualizedRate": 2.23010692392051,
-          "weight": 1.62802440711654
-        },
-        {
-          "label": "Financial service charges, fees, and commissions ",
-          "annualizedRate": 2.36366125056306,
-          "weight": 2.69348929402019
-        },
-        {
-          "label": "Tenant-occupied stationary homes and landlord durables",
-          "annualizedRate": 2.44028902207367,
-          "weight": 3.53019470765352
-        },
-        {
-          "label": "Tenant-occupied mobile homes",
-          "annualizedRate": 2.44871554297392,
-          "weight": 0.0694268172652823
-        },
-        {
-          "label": "Group housing",
-          "annualizedRate": 2.44908822731926,
-          "weight": 0.015966167198183
-        },
-        {
-          "label": "Standard clothing issued to military personnel",
-          "annualizedRate": 2.49489968906417,
-          "weight": 0.00229866567570611
-        },
-        {
-          "label": "Luggage and similar personal items",
-          "annualizedRate": 2.69274309174762,
-          "weight": 0.252199638535934
-        },
-        {
-          "label": "Alcohol in purchased meals",
-          "annualizedRate": 2.7099344235796,
-          "weight": 0.822028633371228
-        },
-        {
-          "label": "Hairdressing salons and personal grooming establishments",
-          "annualizedRate": 2.72371044628212,
-          "weight": 0.48007432559839
-        },
-        {
-          "label": "Lubricants and fluids",
-          "annualizedRate": 3.30732977776571,
-          "weight": 0.0612903410824154
-        },
-        {
-          "label": "Water supply and sewage maintenance",
-          "annualizedRate": 3.31721495492449,
-          "weight": 0.464752851868248
-        },
-        {
-          "label": "Tobacco",
-          "annualizedRate": 3.4416290227571,
-          "weight": 0.486049967122856
-        },
-        {
-          "label": "Tires",
-          "annualizedRate": 3.44754885996769,
-          "weight": 0.266520725850149
-        },
-        {
-          "label": "New domestic autos",
-          "annualizedRate": 3.47544384089226,
-          "weight": 0.13679506159468
-        },
-        {
-          "label": "New foreign autos",
-          "annualizedRate": 3.48446357194684,
-          "weight": 0.0673637981675499
-        },
-        {
-          "label": "Other meats",
-          "annualizedRate": 3.66383426121266,
-          "weight": 0.224637881236703
-        },
-        {
-          "label": "Net health insurance ",
-          "annualizedRate": 3.67569931535804,
-          "weight": 1.3625396369771
-        },
-        {
-          "label": "Social advocacy and civic and social organizations",
-          "annualizedRate": 3.71842582804371,
-          "weight": 0.130161388116627
-        },
-        {
-          "label": "Miscellaneous household products",
-          "annualizedRate": 3.80039094513782,
-          "weight": 0.105445174400476
-        },
-        {
-          "label": "Housing at schools",
-          "annualizedRate": 3.81185991874921,
-          "weight": 0.22028953494881
-        },
-        {
-          "label": "Owner-occupied mobile homes",
-          "annualizedRate": 3.81518244953804,
-          "weight": 0.442228595943437
-        },
-        {
-          "label": "Rental value of farm dwellings",
-          "annualizedRate": 3.82003287704355,
-          "weight": 0.136977354230471
-        },
-        {
-          "label": "Owner-occupied stationary homes",
-          "annualizedRate": 3.82372037964435,
-          "weight": 11.4431134266129
-        },
-        {
-          "label": "Audio discs, tapes, vinyl, and permanent digital downloads",
-          "annualizedRate": 3.89741549162412,
-          "weight": 0.013058377349224
-        },
-        {
-          "label": "Prescription drugs",
-          "annualizedRate": 3.89937558692212,
-          "weight": 2.82341058939699
-        },
-        {
-          "label": "Musical instruments",
-          "annualizedRate": 3.93121917018317,
-          "weight": 0.0445105262659456
-        },
-        {
-          "label": "Parking fees and tolls",
-          "annualizedRate": 4.06471160698853,
-          "weight": 0.137502001328602
-        },
-        {
-          "label": "Lotteries",
-          "annualizedRate": 4.28011012066282,
-          "weight": 0.242729313798498
-        },
-        {
-          "label": "Pari-mutuel net receipts",
-          "annualizedRate": 4.2803327307809,
-          "weight": 0.0307852246394373
-        },
-        {
-          "label": "Casino gambling",
-          "annualizedRate": 4.28916779088905,
-          "weight": 0.757523717272302
-        },
-        {
-          "label": "Carpets and other floor coverings",
-          "annualizedRate": 4.31673741933467,
-          "weight": 0.134563088346703
-        },
-        {
-          "label": "Live entertainment, excluding sports",
-          "annualizedRate": 4.61915332526092,
-          "weight": 0.302450159748372
-        },
-        {
-          "label": "Museums and libraries",
-          "annualizedRate": 4.62468201604673,
-          "weight": 0.0809912842333898
-        },
-        {
-          "label": "Motion picture theaters",
-          "annualizedRate": 4.62503631864041,
-          "weight": 0.0633044523998136
-        },
-        {
-          "label": "Employment agency services",
-          "annualizedRate": 4.68939250889666,
-          "weight": 0.00745176725818848
-        },
-        {
-          "label": "Child care",
-          "annualizedRate": 5.24641665765388,
-          "weight": 0.315508537097596
-        },
-        {
-          "label": "Day care and nursery schools",
-          "annualizedRate": 5.25530313626865,
-          "weight": 0.100296518979842
-        },
-        {
-          "label": "Social assistance",
-          "annualizedRate": 5.40355935392047,
-          "weight": 1.14261024113803
-        },
-        {
-          "label": "Telephone and related communication equipment",
-          "annualizedRate": 6.29132186345,
-          "weight": 0.174916453284244
-        },
-        {
-          "label": "Calculators, typewriters, and other information processing equipment",
-          "annualizedRate": 6.3114868894808,
-          "weight": 0.00187183413824424
-        },
-        {
-          "label": "Veterinary and other services for pets",
-          "annualizedRate": 6.56734078113843,
-          "weight": 0.3666349521942
-        },
-        {
-          "label": "Household cleaning products",
-          "annualizedRate": 6.60317938592307,
-          "weight": 0.194003826100117
-        },
-        {
-          "label": "Other purchased meals",
-          "annualizedRate": 6.75186421248483,
-          "weight": 5.05186247719063
-        },
-        {
-          "label": "Personal computers/tablets and peripheral equipment",
-          "annualizedRate": 6.79766646477373,
-          "weight": 0.524242497401996
-        },
-        {
-          "label": "Fats and oils",
-          "annualizedRate": 7.06390806397372,
-          "weight": 0.147821542979112
-        },
-        {
-          "label": "Nonelectric cookware and tableware",
-          "annualizedRate": 7.11395770783342,
-          "weight": 0.145998616621202
-        },
-        {
-          "label": "Eggs",
-          "annualizedRate": 7.22693072857849,
-          "weight": 0.0794262352626963
-        },
-        {
-          "label": "Sugar and sweets",
-          "annualizedRate": 7.37397294261099,
-          "weight": 0.361246204033744
-        },
-        {
-          "label": "Motor vehicle maintenance and repair ",
-          "annualizedRate": 7.67426212524562,
-          "weight": 1.36366451592479
-        },
-        {
-          "label": "Pets and related products",
-          "annualizedRate": 8.12805981792017,
-          "weight": 0.555276707104953
-        },
-        {
-          "label": "Higher education school lunches",
-          "annualizedRate": 8.14402470828026,
-          "weight": 0.10790390190273
-        },
-        {
-          "label": "Food supplied to military",
-          "annualizedRate": 8.15282528264691,
-          "weight": 0.012400345395637
-        },
-        {
-          "label": "Food supplied to civilians",
-          "annualizedRate": 8.1529982935617,
-          "weight": 0.161186705495887
-        },
-        {
-          "label": "Commercial banks",
-          "annualizedRate": 8.74017992206532,
-          "weight": 1.25571615240357
-        },
-        {
-          "label": "Hotels and motels",
-          "annualizedRate": 8.81313924462634,
-          "weight": 0.734425906469027
-        },
-        {
-          "label": "Elementary and secondary schools",
-          "annualizedRate": 9.04757558259439,
-          "weight": 0.217777453504373
-        },
-        {
-          "label": "Gasoline and other motor fuel",
-          "annualizedRate": 9.17592851239923,
-          "weight": 2.23317815783865
-        },
-        {
-          "label": "Mineral waters, soft drinks, and vegetable juices",
-          "annualizedRate": 10.3147178224105,
-          "weight": 0.546224321581282
-        },
-        {
-          "label": "Dental services",
-          "annualizedRate": 10.3344611205414,
-          "weight": 0.924526002466108
-        },
-        {
-          "label": "Poultry",
-          "annualizedRate": 10.3825547929669,
-          "weight": 0.360361417825881
-        },
-        {
-          "label": "Beef and veal",
-          "annualizedRate": 11.556213944679,
-          "weight": 0.302481282881312
-        },
-        {
-          "label": "Nonprescription drugs",
-          "annualizedRate": 11.8307795659846,
-          "weight": 0.607963725010402
-        },
-        {
-          "label": "Electricity",
-          "annualizedRate": 11.92788903856,
-          "weight": 1.32487175379609
-        },
-        {
-          "label": "Shoes and other footwear",
-          "annualizedRate": 13.2399708302032,
-          "weight": 0.584674729247639
-        },
-        {
-          "label": "Food products, not elsewhere classified",
-          "annualizedRate": 13.3154598312259,
-          "weight": 1.17230615612457
+          "label": "Food produced and consumed on farms",
+          "annualizedRate": 0.0,
+          "weight": 0.00447499742654384
         },
         {
           "label": "Final consumption expenditures of nonprofit institutions serving households ",
-          "annualizedRate": 13.8997388673546,
-          "weight": 3.17608903954856
+          "annualizedRate": 0.0537608588882632,
+          "weight": 3.16007553653733
         },
         {
-          "label": "Package tours",
-          "annualizedRate": 14.5919282929139,
-          "weight": 0.127560383435219
+          "label": "Musical instruments",
+          "annualizedRate": 0.156680190773328,
+          "weight": 0.045570464378333
         },
         {
-          "label": "Amusement parks, campgrounds, and related recreational services",
-          "annualizedRate": 14.5995406567767,
-          "weight": 0.419233046862679
+          "label": "Paramedical services",
+          "annualizedRate": 0.220765230833497,
+          "weight": 3.22905879716415
         },
         {
-          "label": "Cosmetic / perfumes / bath / nail preparations and implements",
-          "annualizedRate": 15.1285836311227,
-          "weight": 0.368591263407567
+          "label": "Motor vehicle leasing",
+          "annualizedRate": 0.224627305611657,
+          "weight": 0.261239616863936
         },
         {
-          "label": "Furniture",
-          "annualizedRate": 15.2408454566193,
-          "weight": 0.787966587449401
+          "label": "Physician services",
+          "annualizedRate": 0.413425152189428,
+          "weight": 3.92410705950136
         },
         {
-          "label": "Processed dairy products",
-          "annualizedRate": 15.3370458011018,
-          "weight": 0.337623746132339
+          "label": "New foreign autos",
+          "annualizedRate": 0.605821890345859,
+          "weight": 0.06649517979799
         },
         {
-          "label": "Small electric household appliances",
-          "annualizedRate": 15.7150980009319,
-          "weight": 0.058862736713101
+          "label": "New domestic autos",
+          "annualizedRate": 0.615811276679734,
+          "weight": 0.120851541006831
         },
         {
-          "label": "Membership clubs and participant sports centers",
-          "annualizedRate": 15.905822427385,
-          "weight": 0.399718842509344
+          "label": "Other depository institutions and regulated investment companies",
+          "annualizedRate": 0.632891257648315,
+          "weight": 1.16423998954385
         },
         {
-          "label": "Dishes and flatware",
-          "annualizedRate": 16.442318311828,
-          "weight": 0.150249147348426
+          "label": "Repair of household appliances",
+          "annualizedRate": 0.970130746641584,
+          "weight": 0.0568400069559821
         },
         {
-          "label": "Garbage and trash collection",
-          "annualizedRate": 17.3306994040479,
-          "weight": 0.201513393462336
+          "label": "Repair of furniture, furnishings, and floor coverings",
+          "annualizedRate": 0.970551640308481,
+          "weight": 0.0100055442956223
         },
         {
-          "label": "Major household appliances",
-          "annualizedRate": 17.7998657315995,
-          "weight": 0.372241562285236
+          "label": "Employment agency services",
+          "annualizedRate": 1.00582937461151,
+          "weight": 0.00766382116260433
         },
         {
-          "label": "Intercity buses",
-          "annualizedRate": 18.2419448766536,
-          "weight": 0.00555770231070143
+          "label": "Religious organizations' services to households",
+          "annualizedRate": 1.30504822069446,
+          "weight": 0.0413349613631205
         },
         {
-          "label": "Water transportation ",
-          "annualizedRate": 18.2440315680325,
-          "weight": 0.0337241376213363
+          "label": "Net household insurance ",
+          "annualizedRate": 1.31379230854367,
+          "weight": 0.0801729717340269
         },
         {
-          "label": "Railway transportation",
-          "annualizedRate": 18.2450750923719,
-          "weight": 0.00683819692308704
+          "label": "Other meats",
+          "annualizedRate": 1.39207871119519,
+          "weight": 0.225860970212261
         },
         {
-          "label": "Other road transportation service",
-          "annualizedRate": 18.2452838115339,
-          "weight": 0.195408813244262
+          "label": "Bakery products",
+          "annualizedRate": 1.4421844382662,
+          "weight": 0.595684692124833
+        },
+        {
+          "label": "Funeral and burial services",
+          "annualizedRate": 1.64425605412068,
+          "weight": 0.145745654540221
+        },
+        {
+          "label": "Proprietary and public higher education",
+          "annualizedRate": 1.70590054489232,
+          "weight": 0.54675687090617
+        },
+        {
+          "label": "Nonprofit private higher education services to households",
+          "annualizedRate": 1.70592890820728,
+          "weight": 0.401552296332289
+        },
+        {
+          "label": "Commercial and vocational schools ",
+          "annualizedRate": 1.74260478779215,
+          "weight": 0.412777488093025
+        },
+        {
+          "label": "Nursing homes",
+          "annualizedRate": 1.84525064635665,
+          "weight": 1.27332082374191
+        },
+        {
+          "label": "Nonprescription drugs",
+          "annualizedRate": 1.85440197006974,
+          "weight": 0.610493429892157
         },
         {
           "label": "Tools, hardware, and supplies",
-          "annualizedRate": 18.6602115677536,
-          "weight": 0.247037644629754
+          "annualizedRate": 1.93524298358724,
+          "weight": 0.244585885113022
         },
         {
-          "label": "Therapeutic medical equipment",
-          "annualizedRate": 18.8410921548938,
-          "weight": 0.248189200548531
+          "label": "Standard clothing issued to military personnel",
+          "annualizedRate": 2.25995624689119,
+          "weight": 0.00226632674426551
         },
         {
-          "label": "Other medical products",
-          "annualizedRate": 18.8539186363814,
-          "weight": 0.0445238647514913
+          "label": "Proprietary hospitals",
+          "annualizedRate": 2.28354847320069,
+          "weight": 0.894502756159341
         },
         {
-          "label": "Spectator sports",
-          "annualizedRate": 19.5747501182459,
-          "weight": 0.22115653650928
+          "label": "Government hospitals",
+          "annualizedRate": 2.28372584662401,
+          "weight": 1.61519909591746
         },
         {
-          "label": "Educational books",
-          "annualizedRate": 20.1553718525525,
-          "weight": 0.0434390012604424
+          "label": "Social advocacy and civic and social organizations",
+          "annualizedRate": 2.29079037951913,
+          "weight": 0.115183506605322
         },
         {
-          "label": "Other fuels",
-          "annualizedRate": 24.2232281259158,
-          "weight": 0.0291623755647125
+          "label": "Nonprofit hospitals' services to households",
+          "annualizedRate": 2.29309090935376,
+          "weight": 5.20627143613577
         },
         {
-          "label": "Games, toys, and hobbies",
-          "annualizedRate": 24.3609084594825,
-          "weight": 0.705174607667343
+          "label": "Tenant-occupied mobile homes",
+          "annualizedRate": 2.62814873921692,
+          "weight": 0.0694622494494844
         },
         {
-          "label": "Jewelry",
-          "annualizedRate": 24.6963045818682,
-          "weight": 0.419410893336621
+          "label": "Group housing",
+          "annualizedRate": 2.62854824573994,
+          "weight": 0.0159707291704503
         },
         {
-          "label": "Clothing repair, rental, and alterations",
-          "annualizedRate": 25.1669108679351,
-          "weight": 0.0326748434250758
+          "label": "Tenant-occupied stationary homes and landlord durables",
+          "annualizedRate": 2.63652046043894,
+          "weight": 3.53100802887273
         },
         {
-          "label": "Miscellaneous personal care services",
-          "annualizedRate": 25.1672430149163,
-          "weight": 0.609555450952187
+          "label": "Foundations and grantmaking and giving services to households",
+          "annualizedRate": 2.83204085363868,
+          "weight": 0.0487016320524063
         },
         {
-          "label": "Repair and hire of footwear",
-          "annualizedRate": 25.1679073350831,
-          "weight": 0.00204078828848956
+          "label": "Social assistance",
+          "annualizedRate": 2.91049162611132,
+          "weight": 1.12612933257032
         },
         {
-          "label": "Fuel oil",
-          "annualizedRate": 26.8929040767609,
-          "weight": 0.125030517343388
+          "label": "Child care",
+          "annualizedRate": 2.94239833926581,
+          "weight": 0.319370232592093
         },
         {
-          "label": "Vegetables (fresh)",
-          "annualizedRate": 29.2664412526442,
-          "weight": 0.317487079120205
+          "label": "Day care and nursery schools",
+          "annualizedRate": 2.95117736059495,
+          "weight": 0.0989865882686146
+        },
+        {
+          "label": "New light trucks",
+          "annualizedRate": 2.99814206458111,
+          "weight": 1.61922171501149
+        },
+        {
+          "label": "Rental value of farm dwellings",
+          "annualizedRate": 3.21167859026825,
+          "weight": 0.136906536729417
+        },
+        {
+          "label": "Owner-occupied stationary homes",
+          "annualizedRate": 3.21923942218931,
+          "weight": 11.4569070387806
+        },
+        {
+          "label": "Owner-occupied mobile homes",
+          "annualizedRate": 3.21923942218931,
+          "weight": 0.442842906878496
+        },
+        {
+          "label": "Elementary and secondary school lunches",
+          "annualizedRate": 3.57618127254424,
+          "weight": 0.0328506500876216
+        },
+        {
+          "label": "Housing at schools",
+          "annualizedRate": 3.57996326001299,
+          "weight": 0.220383644323479
+        },
+        {
+          "label": "Other road transportation service",
+          "annualizedRate": 3.76602436587547,
+          "weight": 0.18704070016812
+        },
+        {
+          "label": "Intercity buses",
+          "annualizedRate": 3.77836561048927,
+          "weight": 0.00553054686907847
+        },
+        {
+          "label": "Water transportation ",
+          "annualizedRate": 3.77876752321588,
+          "weight": 0.0351746328938743
+        },
+        {
+          "label": "Railway transportation",
+          "annualizedRate": 3.77896851164103,
+          "weight": 0.00626233534814659
+        },
+        {
+          "label": "Labor organization dues",
+          "annualizedRate": 3.89111707001801,
+          "weight": 0.0865683595329131
+        },
+        {
+          "label": "Other personal business services",
+          "annualizedRate": 3.98151800019701,
+          "weight": 0.122980380218666
+        },
+        {
+          "label": "Other purchased meals",
+          "annualizedRate": 4.1390353450359,
+          "weight": 5.10906775070707
+        },
+        {
+          "label": "Prescription drugs",
+          "annualizedRate": 4.17129787438641,
+          "weight": 2.84957990240957
+        },
+        {
+          "label": "Audio-video, photographic, and information processing equipment services",
+          "annualizedRate": 4.17307132077091,
+          "weight": 0.79240717562511
+        },
+        {
+          "label": "Mineral waters, soft drinks, and vegetable juices",
+          "annualizedRate": 4.17478414115721,
+          "weight": 0.547670497734582
+        },
+        {
+          "label": "Food supplied to military",
+          "annualizedRate": 4.23841970713585,
+          "weight": 0.0123073516934184
+        },
+        {
+          "label": "Food supplied to civilians",
+          "annualizedRate": 4.23850758390944,
+          "weight": 0.161255135214774
+        },
+        {
+          "label": "Higher education school lunches",
+          "annualizedRate": 4.24690245009764,
+          "weight": 0.108007544428763
+        },
+        {
+          "label": "Domestic services",
+          "annualizedRate": 4.36994104953851,
+          "weight": 0.173571357071575
+        },
+        {
+          "label": "Household cleaning products",
+          "annualizedRate": 4.38589973784155,
+          "weight": 0.194939580660365
+        },
+        {
+          "label": "Net health insurance ",
+          "annualizedRate": 4.64183661121715,
+          "weight": 1.36375213942796
+        },
+        {
+          "label": "Commercial banks",
+          "annualizedRate": 4.69535824978966,
+          "weight": 1.29173971800597
+        },
+        {
+          "label": "Elementary and secondary schools",
+          "annualizedRate": 4.83929765952955,
+          "weight": 0.218432208379297
+        },
+        {
+          "label": "Financial service charges, fees, and commissions ",
+          "annualizedRate": 4.9201693514058,
+          "weight": 2.70725813093505
+        },
+        {
+          "label": "Communication",
+          "annualizedRate": 5.04188832969261,
+          "weight": 1.46627348780456
+        },
+        {
+          "label": "Electric appliances for personal care",
+          "annualizedRate": 5.51110644496113,
+          "weight": 0.0613416148726739
+        },
+        {
+          "label": "Hair, dental, shaving, and miscellaneous personal care products except electrical products",
+          "annualizedRate": 5.52131007933205,
+          "weight": 0.595352060997984
+        },
+        {
+          "label": "Tax preparation and other related services",
+          "annualizedRate": 5.93324932315759,
+          "weight": 0.244501618560887
+        },
+        {
+          "label": "Processed fruits and vegetables",
+          "annualizedRate": 6.91966796645018,
+          "weight": 0.223248707096073
+        },
+        {
+          "label": "Water supply and sewage maintenance",
+          "annualizedRate": 6.95467517359806,
+          "weight": 0.466295618862207
+        },
+        {
+          "label": "Women's and girls' clothing",
+          "annualizedRate": 7.76406317309745,
+          "weight": 1.24467906617935
+        },
+        {
+          "label": "Luggage and similar personal items",
+          "annualizedRate": 7.84161861979537,
+          "weight": 0.252600077729241
+        },
+        {
+          "label": "Motor vehicle maintenance and repair ",
+          "annualizedRate": 8.02388150702706,
+          "weight": 1.28184061567094
+        },
+        {
+          "label": "Tobacco",
+          "annualizedRate": 8.22973580504495,
+          "weight": 0.480545536336424
+        },
+        {
+          "label": "Parking fees and tolls",
+          "annualizedRate": 8.31106024936367,
+          "weight": 0.139651852296345
+        },
+        {
+          "label": "Veterinary and other services for pets",
+          "annualizedRate": 8.34519040515107,
+          "weight": 0.366555066706067
+        },
+        {
+          "label": "Hairdressing salons and personal grooming establishments",
+          "annualizedRate": 8.34797324551137,
+          "weight": 0.467107238811719
+        },
+        {
+          "label": "Package tours",
+          "annualizedRate": 8.58376314659608,
+          "weight": 0.119716160093853
+        },
+        {
+          "label": "Amusement parks, campgrounds, and related recreational services",
+          "annualizedRate": 8.591999634729,
+          "weight": 0.421802879334865
+        },
+        {
+          "label": "Fats and oils",
+          "annualizedRate": 8.9487625198265,
+          "weight": 0.148530885842372
+        },
+        {
+          "label": "Electricity",
+          "annualizedRate": 9.0323058583585,
+          "weight": 1.3115556630028
+        },
+        {
+          "label": "Garbage and trash collection",
+          "annualizedRate": 9.09822803708431,
+          "weight": 0.202479219535612
         },
         {
           "label": "Household paper products",
-          "annualizedRate": 40.4016225945095,
-          "weight": 0.2926285882249
+          "annualizedRate": 10.4589162990862,
+          "weight": 0.293748765661326
         },
         {
-          "label": "Flowers, seeds, and potted plants",
-          "annualizedRate": 41.7036604216737,
-          "weight": 0.391773551285965
-        },
-        {
-          "label": "Moving, storage, and freight services",
-          "annualizedRate": 43.3716675141244,
-          "weight": 0.111327446526122
+          "label": "Major household appliances",
+          "annualizedRate": 10.9606163908982,
+          "weight": 0.371096590357981
         },
         {
           "label": "Televisions",
-          "annualizedRate": 47.8469915088804,
-          "weight": 0.174173944255534
+          "annualizedRate": 11.4509658734059,
+          "weight": 0.175349824829795
         },
         {
-          "label": "Newspapers and periodicals",
-          "annualizedRate": 68.8612490448862,
-          "weight": 0.478700461587184
+          "label": "Fruit (fresh)",
+          "annualizedRate": 11.7280999832899,
+          "weight": 0.288950007271316
+        },
+        {
+          "label": "Cereals",
+          "annualizedRate": 12.005866956699,
+          "weight": 0.375243391739367
+        },
+        {
+          "label": "Nonelectric cookware and tableware",
+          "annualizedRate": 12.8384639999324,
+          "weight": 0.146384306303772
+        },
+        {
+          "label": "Food products, not elsewhere classified",
+          "annualizedRate": 13.4453417741148,
+          "weight": 1.17691101793595
         },
         {
           "label": "Other video equipment",
-          "annualizedRate": 108.234055291658,
-          "weight": 0.0529093259978776
+          "annualizedRate": 13.7384394306869,
+          "weight": 0.0536201376480823
         },
         {
-          "label": "Intracity mass transit",
-          "annualizedRate": 115.967790447018,
-          "weight": 0.0974109599401262
+          "label": "Fresh milk",
+          "annualizedRate": 14.706641519034,
+          "weight": 0.145559381109186
         },
         {
-          "label": "Taxicabs and ride sharing services",
-          "annualizedRate": 115.977650414042,
-          "weight": 0.22823038001034
+          "label": "Spectator sports",
+          "annualizedRate": 14.8045784628401,
+          "weight": 0.220250591872739
+        },
+        {
+          "label": "Window coverings",
+          "annualizedRate": 15.1561499142168,
+          "weight": 0.163206571158956
+        },
+        {
+          "label": "Other medical products",
+          "annualizedRate": 15.260806687124,
+          "weight": 0.0445814411611682
+        },
+        {
+          "label": "Therapeutic medical equipment",
+          "annualizedRate": 15.260806687124,
+          "weight": 0.248581893716904
+        },
+        {
+          "label": "Life insurance ",
+          "annualizedRate": 15.8484958660722,
+          "weight": 0.581776275940848
+        },
+        {
+          "label": "Coffee, tea, and other beverage materials",
+          "annualizedRate": 15.874959870138,
+          "weight": 0.126124853137813
+        },
+        {
+          "label": "Fish and seafood",
+          "annualizedRate": 16.3360662290162,
+          "weight": 0.105067085267417
+        },
+        {
+          "label": "Moving, storage, and freight services",
+          "annualizedRate": 17.5780865724924,
+          "weight": 0.110619807544952
+        },
+        {
+          "label": "Beef and veal",
+          "annualizedRate": 17.7467889511906,
+          "weight": 0.303856316835849
+        },
+        {
+          "label": "Watches",
+          "annualizedRate": 19.5389172760133,
+          "weight": 0.0893890714885939
+        },
+        {
+          "label": "Clocks, lamps, lighting fixtures, and other household decorative items",
+          "annualizedRate": 23.0317213687376,
+          "weight": 0.313928387356841
+        },
+        {
+          "label": "Lubricants and fluids",
+          "annualizedRate": 23.2958229063278,
+          "weight": 0.063244264918251
+        },
+        {
+          "label": "Calculators, typewriters, and other information processing equipment",
+          "annualizedRate": 24.6581138885981,
+          "weight": 0.00188490971881182
+        },
+        {
+          "label": "Telephone and related communication equipment",
+          "annualizedRate": 24.6655703757829,
+          "weight": 0.175908645122902
+        },
+        {
+          "label": "Air transportation ",
+          "annualizedRate": 32.5016426566066,
+          "weight": 1.05631671166722
+        },
+        {
+          "label": "Museums and libraries",
+          "annualizedRate": 32.6388518539949,
+          "weight": 0.081401489362523
+        },
+        {
+          "label": "Live entertainment, excluding sports",
+          "annualizedRate": 32.6449543940977,
+          "weight": 0.323512598891788
+        },
+        {
+          "label": "Motion picture theaters",
+          "annualizedRate": 32.6540746151168,
+          "weight": 0.0541124317158191
+        },
+        {
+          "label": "Vegetables (fresh)",
+          "annualizedRate": 34.6664049244571,
+          "weight": 0.318984380484948
+        },
+        {
+          "label": "Miscellaneous household products",
+          "annualizedRate": 36.2148247889318,
+          "weight": 0.104916292489912
+        },
+        {
+          "label": "Jewelry",
+          "annualizedRate": 39.1644185886049,
+          "weight": 0.429178420187533
+        },
+        {
+          "label": "Household linens",
+          "annualizedRate": 43.4238408520815,
+          "weight": 0.342348390834832
+        },
+        {
+          "label": "Professional association dues",
+          "annualizedRate": 46.3851276182682,
+          "weight": 0.0571726380828312
+        },
+        {
+          "label": "Legal services",
+          "annualizedRate": 46.3921892177022,
+          "weight": 0.822277450816163
+        },
+        {
+          "label": "Recreational books",
+          "annualizedRate": 51.3037125183591,
+          "weight": 0.168701637374504
+        },
+        {
+          "label": "Other fuels",
+          "annualizedRate": 59.4560400225726,
+          "weight": 0.0267568478437453
+        },
+        {
+          "label": "Sewing items",
+          "annualizedRate": 60.3065930615615,
+          "weight": 0.00559263801275698
+        },
+        {
+          "label": "Clothing materials",
+          "annualizedRate": 60.3079355204346,
+          "weight": 0.0138064093050852
+        },
+        {
+          "label": "Hotels and motels",
+          "annualizedRate": 79.7126896623088,
+          "weight": 0.771726389698476
+        },
+        {
+          "label": "Video discs, tapes, and permanent digital downloads",
+          "annualizedRate": 146.201779971647,
+          "weight": 0.0669830387840354
         }
       ],
       "notes": [
@@ -1515,7 +1523,7 @@
         {
           "period": "202510",
           "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
-          "retainedFromArchive": false,
+          "retainedFromArchive": true,
           "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
           "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
           "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
@@ -1527,158 +1535,171 @@
         },
         {
           "period": "202511",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202512",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202601",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202602",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202603",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202604",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202605",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202606",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202607",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202608",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202609",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         },
         {
           "period": "202610",
-          "fetchedAt": "2026-12-13T01:12:06.397026+00:00",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
           "retainedFromArchive": false,
-          "pageSha": "5a0e8def2311997be909fbe5f61be284fb542356bdec004cce7342bab0f5199a",
-          "chartSha": "fa7252162d4951c04d9c984db881e929420d2b18488f8103ea4b23cd7b12f54e",
-          "detailSha": "b1c04e06348e6842bdea36cd917c4ef4de1f7e4b0472a311f758a6fc166cf996",
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
           "resourceFetchedAt": {
-            "page": "2026-12-13T01:12:04.984092+00:00",
-            "chart": "2026-12-13T01:12:05.624988+00:00",
-            "detail": "2026-12-13T01:12:06.397026+00:00"
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
+          }
+        },
+        {
+          "period": "202611",
+          "fetchedAt": "2026-12-25T02:36:05.802712+00:00",
+          "retainedFromArchive": false,
+          "pageSha": "cbffe56655f0b03792a8c4d2079b816ecaffadc11277e961145866a6319cd7d3",
+          "chartSha": "8e389e46147e3dbe4d31f479a55dee0dbed32a579db3bac54639922db45b71c7",
+          "detailSha": "385365aa86fed7bbf29c1b451ae03a9bf03c5e80dc121339945754bd9fa05fa0",
+          "resourceFetchedAt": {
+            "page": "2026-12-25T02:36:02.881064+00:00",
+            "chart": "2026-12-25T02:36:04.300985+00:00",
+            "detail": "2026-12-25T02:36:05.802712+00:00"
           }
         }
       ]
@@ -8960,7 +8981,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             1.6948,
@@ -9761,16 +9783,17 @@
             3.573947988,
             3.823333966,
             3.453010337,
-            3.371786992,
-            3.455187104,
-            3.669250241,
-            3.844588778
+            3.376514901,
+            3.463046947,
+            3.703732729,
+            3.899366148,
+            3.750244055
           ],
           "color": "#c94c4c",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 3.844588778,
+          "latestObservation": "20261130",
+          "latestValue": 3.750244055,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -9779,7 +9802,7 @@
             "rawUnit": "%",
             "transformation": "iFinD直接值",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         },
         {
@@ -10587,7 +10610,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             2.0708,
@@ -11388,16 +11412,17 @@
             3.083872407,
             3.161709771,
             3.041234253,
-            2.995338825,
-            3.047076102,
-            3.142429494,
-            3.261117446
+            2.99929568,
+            3.05576173,
+            3.180242634,
+            3.320095938,
+            3.413079152
           ],
           "color": "#765a9b",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 3.261117446,
+          "latestObservation": "20261130",
+          "latestValue": 3.413079152,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -11406,7 +11431,7 @@
             "rawUnit": "%",
             "transformation": "iFinD直接值",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         },
         {
@@ -12214,7 +12239,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             0.5286,
@@ -13016,15 +13042,16 @@
             4.449115736,
             3.435587072,
             3.335209316,
-            3.581805604,
-            3.948478639,
-            4.445344409
+            3.583535109,
+            3.95020061,
+            4.473779447,
+            3.769655137
           ],
           "color": "#ba7a2e",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 4.445344409,
+          "latestObservation": "20261130",
+          "latestValue": 3.769655137,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -13033,7 +13060,7 @@
             "rawUnit": "%",
             "transformation": "iFinD直接值",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         },
         {
@@ -13841,7 +13868,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             3.093,
@@ -14642,16 +14670,17 @@
             3.342523183,
             3.542471774,
             3.46123313,
-            3.389344541,
-            3.399098889,
-            3.543741416,
-            3.575305241
+            3.393871715,
+            3.410381581,
+            3.59252227,
+            3.641181887,
+            3.743147769
           ],
           "color": "#2f7fa3",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 3.575305241,
+          "latestObservation": "20261130",
+          "latestValue": 3.743147769,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -14660,7 +14689,7 @@
             "rawUnit": "%",
             "transformation": "iFinD直接值",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         }
       ]
@@ -22612,7 +22641,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             2.0708,
@@ -23413,16 +23443,17 @@
             3.083872407,
             3.161709771,
             3.041234253,
-            2.995338825,
-            3.047076102,
-            3.142429494,
-            3.261117446
+            2.99929568,
+            3.05576173,
+            3.180242634,
+            3.320095938,
+            3.413079152
           ],
           "color": "#765a9b",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 3.261117446,
+          "latestObservation": "20261130",
+          "latestValue": 3.413079152,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -23431,7 +23462,7 @@
             "rawUnit": "%",
             "transformation": "iFinD直接值",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         },
         {
@@ -24237,7 +24268,8 @@
             "20260630",
             "20260731",
             "20260831",
-            "20260930"
+            "20260930",
+            "20261130"
           ],
           "values": [
             -0.0708,
@@ -25037,15 +25069,16 @@
             -0.283872407,
             -0.261709771,
             -0.441234253,
-            -0.495338825,
-            -0.647076102,
-            -0.542429494
+            -0.49929568,
+            -0.65576173,
+            -0.580242634,
+            -0.513079152
           ],
           "color": "#9aa0a6",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20260930",
-          "latestValue": -0.542429494,
+          "latestObservation": "20261130",
+          "latestValue": -0.513079152,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -25054,7 +25087,7 @@
             "rawUnit": "%",
             "transformation": "核心CPI同比减核心PCE同比，结果单位为百分点",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20260930"
+            "latestObservation": "20261130"
           }
         }
       ]
@@ -33835,7 +33868,8 @@
             "20260731",
             "20260831",
             "20260930",
-            "20261031"
+            "20261031",
+            "20261130"
           ],
           "values": [
             0.1489,
@@ -34647,16 +34681,17 @@
             0.2481,
             0.4605,
             0.15,
-            0.0902,
-            0.388,
-            0.3887,
-            0.2697
+            0.0962,
+            0.3962,
+            0.4384,
+            0.291,
+            0.3623
           ],
           "color": "#2f7fa3",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261031",
-          "latestValue": 0.2697,
+          "latestObservation": "20261130",
+          "latestValue": 0.3623,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -34665,7 +34700,7 @@
             "rawUnit": "2017年=100",
             "transformation": "由月度指数计算环比：(I_t / I_t-1 - 1) × 100%",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261031"
+            "latestObservation": "20261130"
           }
         }
       ]
@@ -102573,7 +102608,7 @@
       "cpiYoy": 3.7,
       "coreCpiYoy": 2.9,
       "period": "202611",
-      "pcePeriod": "202610",
+      "pcePeriod": "202611",
       "latestYoyPeriods": {
         "cpiYoy": "202611",
         "coreCpiYoy": "202611"
@@ -112438,7 +112473,7 @@
       "id": "energy-nowcast",
       "eyebrow": "LEADING · ENERGY",
       "title": "汽油零售价与CPI能源",
-      "description": "EIA周频全美汽油零售价先按月取算术平均，再计算同比，与CPI能源同比对齐。它的领先主要来自发布时间更早，而不是固定跨月领先；最新月内均值仅覆盖至2026-12-04。",
+      "description": "EIA周频全美汽油零售价先按月取算术平均，再计算同比，与CPI能源同比对齐。它的领先主要来自发布时间更早，而不是固定跨月领先；最新月内均值仅覆盖至2026-12-18。",
       "unit": "%",
       "reference": 0,
       "defaultRange": "10Y",
@@ -113234,13 +113269,13 @@
             36.4555,
             38.8009,
             22.3405,
-            20.1599
+            17.7941
           ],
           "color": "#c94c4c",
           "frequency": "月",
           "defaultActive": true,
-          "latestObservation": "20261204",
-          "latestValue": 20.1599,
+          "latestObservation": "20261218",
+          "latestValue": 17.7941,
           "source": {
             "provider": "iFinD EDB",
             "institution": "iFinD 经济数据库",
@@ -113249,9 +113284,9 @@
             "rawUnit": "美元/加仑",
             "transformation": "周频价格按月取算术平均，再计算12个月同比",
             "url": "https://ft.51ifind.com",
-            "latestObservation": "20261204"
+            "latestObservation": "20261218"
           },
-          "observationCoverageEnd": "20261204",
+          "observationCoverageEnd": "20261218",
           "displayPeriod": "202612"
         },
         {
@@ -118569,8 +118604,8 @@
     ],
     "cpiSeasonality": {
       "metadataVerified": true,
-      "baseGeneratedAt": "2026-12-13T01:10:08.056564+00:00",
-      "checkedAt": "2026-12-13T01:10:23.352194+00:00",
+      "baseGeneratedAt": "2026-12-25T02:35:10.520994+00:00",
+      "checkedAt": "2026-12-25T02:35:39.706616+00:00",
       "series": {
         "cpi_mom": {
           "metadata": {
@@ -118592,7 +118627,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:10.661730+00:00",
+          "retrievedAt": "2026-12-25T02:35:14.884301+00:00",
           "points": 824,
           "first": "19470228",
           "last": "20261130",
@@ -118619,7 +118654,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:11.142444+00:00",
+          "retrievedAt": "2026-12-25T02:35:15.743986+00:00",
           "points": 824,
           "first": "19470228",
           "last": "20261130",
@@ -118646,7 +118681,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:16.047320+00:00",
+          "retrievedAt": "2026-12-25T02:35:24.435158+00:00",
           "points": 179,
           "first": "20111130",
           "last": "20261130",
@@ -118673,7 +118708,7 @@
           },
           "seasonalAdjustment": "NSA",
           "classification": "registered-NSA-exception",
-          "retrievedAt": "2026-12-13T01:10:16.650669+00:00",
+          "retrievedAt": "2026-12-25T02:35:25.456987+00:00",
           "points": 884,
           "first": "19530228",
           "last": "20261130",
@@ -118700,7 +118735,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:11.349933+00:00",
+          "retrievedAt": "2026-12-25T02:35:16.118784+00:00",
           "points": 704,
           "first": "19570228",
           "last": "20261130",
@@ -118727,7 +118762,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:17.073979+00:00",
+          "retrievedAt": "2026-12-25T02:35:26.268057+00:00",
           "points": 179,
           "first": "20111130",
           "last": "20261130",
@@ -118754,7 +118789,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:17.534290+00:00",
+          "retrievedAt": "2026-12-25T02:35:27.213287+00:00",
           "points": 824,
           "first": "19470228",
           "last": "20261130",
@@ -118781,7 +118816,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:17.984681+00:00",
+          "retrievedAt": "2026-12-25T02:35:28.396902+00:00",
           "points": 764,
           "first": "19520229",
           "last": "20261130",
@@ -118808,7 +118843,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:18.729625+00:00",
+          "retrievedAt": "2026-12-25T02:35:29.576744+00:00",
           "points": 764,
           "first": "19520229",
           "last": "20261130",
@@ -118835,7 +118870,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:11.687468+00:00",
+          "retrievedAt": "2026-12-25T02:35:16.572902+00:00",
           "points": 704,
           "first": "19570228",
           "last": "20261130",
@@ -118862,7 +118897,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:19.239919+00:00",
+          "retrievedAt": "2026-12-25T02:35:30.634867+00:00",
           "points": 824,
           "first": "19470228",
           "last": "20261130",
@@ -118889,7 +118924,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:19.644575+00:00",
+          "retrievedAt": "2026-12-25T02:35:31.595264+00:00",
           "points": 200,
           "first": "20100228",
           "last": "20261130",
@@ -118916,7 +118951,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:20.115131+00:00",
+          "retrievedAt": "2026-12-25T02:35:32.430806+00:00",
           "points": 200,
           "first": "20100228",
           "last": "20261130",
@@ -118943,7 +118978,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:11.959155+00:00",
+          "retrievedAt": "2026-12-25T02:35:17.027038+00:00",
           "points": 693,
           "first": "19690131",
           "last": "20261130",
@@ -118970,7 +119005,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:12.343400+00:00",
+          "retrievedAt": "2026-12-25T02:35:17.599069+00:00",
           "points": 752,
           "first": "19530228",
           "last": "20261130",
@@ -118997,7 +119032,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:20.712740+00:00",
+          "retrievedAt": "2026-12-25T02:35:33.675960+00:00",
           "points": 548,
           "first": "19810228",
           "last": "20261130",
@@ -119024,7 +119059,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:21.082249+00:00",
+          "retrievedAt": "2026-12-25T02:35:34.559580+00:00",
           "points": 179,
           "first": "20111130",
           "last": "20261130",
@@ -119051,7 +119086,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:21.570070+00:00",
+          "retrievedAt": "2026-12-25T02:35:35.285610+00:00",
           "points": 716,
           "first": "19560229",
           "last": "20261130",
@@ -119078,7 +119113,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:21.994607+00:00",
+          "retrievedAt": "2026-12-25T02:35:37.000328+00:00",
           "points": 179,
           "first": "20111130",
           "last": "20261130",
@@ -119105,7 +119140,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:22.417709+00:00",
+          "retrievedAt": "2026-12-25T02:35:37.954023+00:00",
           "points": 452,
           "first": "19890228",
           "last": "20261130",
@@ -119132,7 +119167,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:22.925056+00:00",
+          "retrievedAt": "2026-12-25T02:35:38.843861+00:00",
           "points": 179,
           "first": "20111130",
           "last": "20261130",
@@ -119159,7 +119194,7 @@
           },
           "seasonalAdjustment": "NSA",
           "classification": "registered-NSA-exception",
-          "retrievedAt": "2026-12-13T01:10:23.352194+00:00",
+          "retrievedAt": "2026-12-25T02:35:39.706616+00:00",
           "points": 585,
           "first": "19780131",
           "last": "20261130",
@@ -119186,7 +119221,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:13.488299+00:00",
+          "retrievedAt": "2026-12-25T02:35:19.736486+00:00",
           "points": 500,
           "first": "19850228",
           "last": "20261130",
@@ -119213,7 +119248,7 @@
           },
           "seasonalAdjustment": "SA",
           "classification": "strict-SA",
-          "retrievedAt": "2026-12-13T01:10:10.860485+00:00",
+          "retrievedAt": "2026-12-25T02:35:15.271244+00:00",
           "points": 704,
           "first": "19570228",
           "last": "20261130",
@@ -120651,7 +120686,7 @@
     "medicalServices": {
       "schemaVersion": "cpi-medical-services-04",
       "entityAlias": "Medical care services",
-      "baseGeneratedAt": "2026-12-13T01:10:08.056564+00:00",
+      "baseGeneratedAt": "2026-12-25T02:35:10.520994+00:00",
       "series": {
         "medical_services_mom": {
           "metadata": {
@@ -120671,7 +120706,7 @@
             "displayid": "G005464084",
             "decimal": 2
           },
-          "retrievedAt": "2026-12-13T01:10:21.570070+00:00",
+          "retrievedAt": "2026-12-25T02:35:35.285610+00:00",
           "observations": {
             "dates": [
               "19560229",
@@ -122110,7 +122145,7 @@
               -0.1
             ]
           },
-          "rawPayloadSHA256": "29c9fddaa681dbdaf1a5adbe18d91b890eeaf50ea2b4f993c225bf91f2a525b4"
+          "rawPayloadSHA256": "68b8145149dba80919b34fa6c406ca1e846ae5ee594c19af9fe91be3b990af40"
         },
         "medical_services_yoy": {
           "metadata": {
@@ -122130,7 +122165,7 @@
             "displayid": "G005419364",
             "decimal": 2
           },
-          "retrievedAt": "2026-12-13T01:10:21.305442+00:00",
+          "retrievedAt": "2026-12-25T02:35:34.954578+00:00",
           "observations": {
             "dates": [
               "19360731",
@@ -123969,7 +124004,7 @@
               2.5
             ]
           },
-          "rawPayloadSHA256": "44a12c387f1e36faacc513e2fae78c3a19b32d4cc145888ee1dfef42339de95b"
+          "rawPayloadSHA256": "54767b4e1c2b12d8916630fb8709f97f9f8930a20bd4da9b4aeae8a95d0c0111"
         },
         "weight_medical_services": {
           "metadata": {
@@ -123989,7 +124024,7 @@
             "displayid": "G019184786",
             "decimal": 2
           },
-          "retrievedAt": "2026-12-13T01:10:27.494524+00:00",
+          "retrievedAt": "2026-12-25T02:35:47.328398+00:00",
           "observations": {
             "dates": [
               "20150131",
@@ -124276,7 +124311,7 @@
               6.819
             ]
           },
-          "rawPayloadSHA256": "ef8df972f62d3f400b4f8721a27fc623b1bec8cb3f6c4e34a44c4be668f0a6bd"
+          "rawPayloadSHA256": "890a6a52d05f4ee19cac77a19983806d0f830a1aec54521807b5e325336f16bf"
         },
         "cpi_housing_yoy": {
           "metadata": {
@@ -124296,7 +124331,7 @@
             "displayid": "G005419358",
             "decimal": 2
           },
-          "retrievedAt": "2026-12-13T01:10:12.650315+00:00",
+          "retrievedAt": "2026-12-25T02:35:17.972757+00:00",
           "observations": {
             "dates": [
               "19531231",
@@ -126051,13 +126086,13 @@
               3.7
             ]
           },
-          "rawPayloadSHA256": "938c0819d495205102747ba4f6abf0a343c0f81bdf4adb228aed5e9cd4cad39f"
+          "rawPayloadSHA256": "8f96e5655dde285c135d2110d5e490dfb9bc00de5126200471f28655a820e7a6"
         }
       },
       "historyPolicy": "Single corrected service sources for complete available histories; preserve gaps; no parent splicing; no FRED-vintage equality claim."
     }
   },
   "rawSnapshots": {
-    "ifind": "data/raw/inflation-repair-20261213/final/fresh_ifind_inflation.json"
+    "ifind": "data/raw/daily-refresh/20261225-102443-manual/inflation/current_ifind_inflation.json"
   }
 }
