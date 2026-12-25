@@ -1,0 +1,133 @@
+{
+  "archiveHashes": {
+    "data/raw/daily-refresh/20261225-102443-manual/consumption/20261225T023619+0000_ifind_consumption.json": "5ba3c460d02156c6a96588f441ac07639dfbe92d3eaf4bcf25b71d14ce9dd58f",
+    "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_employment.json": "62ea33a82fd5eda6d2ece04542166acd6807795874bed9740da80a4bc68a1d7f",
+    "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_bls_sector_wages.json": "c08fa78fead69e13c98daa64d5b457629fe8e7cfee6377d974381230615ece42",
+    "data/raw/daily-refresh/20261225-102443-manual/employment/20261225T023438+0000_ifind_employment.json": "b0542be1da110ced961907fffe71258f5db3915a25675973d64f04f1c2103a6d",
+    "data/raw/daily-refresh/20261225-102443-manual/gdp/20261225T023436+0000_ifind_gdp.json": "c50cef03c5e42fd21469abedb227dc9572e059e9b744a18410b1fc799f53ba28",
+    "data/raw/daily-refresh/20261225-102443-manual/inflation/current_ifind_inflation.json": "3ac9747edbb65d165eecbcf550307a2192473f111c2cb6a9ab0a3db34c18558a",
+    "data/raw/daily-refresh/20261225-102443-manual/late_modules/20261225T023714+0000_us_late_modules_sources.json": "f7d9d07ca2c97fb9afbfa4c3a4f58dca0407b5f9efe0a1bf7e15f7536f8dc593"
+  },
+  "baseline": "10026755bd57c3f1af3f7fe1ac72e2ca0fa04b40",
+  "capacityHistoryDifferences": {
+    "197805": [
+      "85.4885",
+      "85.5004"
+    ],
+    "200711": [
+      "81.1065",
+      "80.9219"
+    ],
+    "201107": [
+      "76.1431",
+      "76.0276"
+    ]
+  },
+  "dataPins": {
+    "src/data/usConsumptionData.json": "e6192c6bbf27418c0a99ffe6530b0f632c5c06da31c51f95bd6af742ec2a69f1",
+    "src/data/usEmploymentData.json": "a1dd0aa3f84010b3e6b6d6966fe7a002f78a49a683dc42337ff14e62b59103ee",
+    "src/data/usGdpData.json": "09abd1295f9c85c78708384d7816f6a796149ca6b3cef88205e457efca6dd236",
+    "src/data/usInflationData.json": "72de6aca320bf79a14c258a08017c241a9f2f11c032c4a4f75663b6dbbcd9fa3",
+    "src/data/usLateModulesData.json": "8563cf5efd53aa2b949398ad77740fb20be2a8ab82fd464bce7c13e9d4cb436e"
+  },
+  "distPins": {
+    "assets/giscus-DZvWg_5m.js": "2689ae2219028960cf7cc9917d9aa1f00e7a297f1cf2e245fcef90b1665fa92a",
+    "assets/index-5t65Uzia.css": "47df5a7ee7bcd682098be6e0b9e752c5a32b814528e1c14e4aa7da2e0e9bb1fd",
+    "assets/index-CWMMPG4Z.js": "9fa1a72d79cebcfc5c8b2fb55e5a93a03c98c9284c4812d294546c785933570c",
+    "index.html": "50d57cf1e6703ba1a8509e0418b915ec8e2b58f8cf025f95e4d3e5ab38e89f4a",
+    "replay-rate-liftoff/01-nominal.svg": "5927e50b5f98ff3775c61164e45d7c9021b89104f50232339e3c582c2abd2424",
+    "replay-rate-liftoff/02-real-bei.svg": "866b64caa7dfd435984a5211b296b4ac090e7a42ceb747fce1e184fe8c5cc13d",
+    "replay-rate-liftoff/03-spreads.svg": "4b6cd5c650b99fc0a4c66df61312f3af07e26ee2023f38f73fbab98319a75062",
+    "replay-rate-liftoff/04-dollar.svg": "be218d14050ffe94df26245eeb11215947ab1572a6149175c8f5312edd14f609",
+    "replay-rate-liftoff/05-bei.svg": "4c9182477fedb4fdc594fdee18e32c56658cdd42e0e67029a26d63569e22b64f",
+    "replay-rate-liftoff/06-event-window.svg": "3b2f09023b9d6745703c83efc2602afb74af0ad89aa353be1081802beb45b9e7",
+    "taper-charts/curve.svg": "9a8799516cb0a080fd25582103ff63058a37246f57364a55bdc9469b7e839c4d",
+    "taper-charts/dollar.svg": "d38a0639066e180494f1c0d142b459c21ad384683c543f08203b46094f891f9d",
+    "taper-charts/equity.svg": "2d0dbda1395d5e6caaf4ca9d48ed6066b91fa8983f568521ce8d788e2f421217",
+    "taper-charts/nominal.svg": "4829316a20fb5309d0171db565ba9f758abeb789307fb7bc8d3c9fceb426ed6f",
+    "taper-charts/oil.svg": "9cc90587bda69d4e3a2c359a24ef51333c6fc8987183f74ca11e05274228cb1f",
+    "taper-charts/real-bei.svg": "93b7edf3fcc47d385224b946cfe5eea5a1d5a7431611469fe0fe28027770a6a2"
+  },
+  "endpointChanges": [
+    {
+      "code": "DFEDTARL",
+      "entireSeriesRecomputed": true,
+      "id": "fed_target_lower",
+      "new": "20261224",
+      "old": "20261206",
+      "oldRawRetained": true,
+      "period": "202612"
+    },
+    {
+      "code": "DFEDTARU",
+      "entireSeriesRecomputed": true,
+      "id": "fed_target_upper",
+      "new": "20261224",
+      "old": "20261206",
+      "oldRawRetained": true,
+      "period": "202612"
+    },
+    {
+      "code": "IOER→IORB",
+      "entireSeriesRecomputed": true,
+      "id": "reserve_rate",
+      "new": "20261225",
+      "old": "20261207",
+      "oldRawRetained": true,
+      "period": "202612"
+    },
+    {
+      "code": "DTWEXBGS",
+      "entireSeriesRecomputed": true,
+      "id": "broad_dollar_current",
+      "new": "20261130",
+      "old": "20261127",
+      "oldRawRetained": true,
+      "period": "202611"
+    }
+  ],
+  "evidence": {
+    "audit-current.json": "f1e05051c2733d019a3adf614e22a9a048437dd8fc4a40ea8508f908c4d1511b",
+    "candidate-validation.json": "b427242cc036e09b38563403d2888a4d2a9564bbb40b0d0b101bfb56c3231cdd",
+    "cross-checks-final.json": "9b72622367e00be1457118063c2c74e6db8e6246875c0af17dbbc9a120fd17ce",
+    "fred-identity-validation.json": "15ce009ffad99c96cd0eb06e7e2ad6cde42654c0d7bf43efbad0e007b1c5873b",
+    "fresh-cpi-official-comparison.json": "2fcd1bbb65f7243d248c4863dd2805872c1ecc7a7456909f86500472dda04782",
+    "ip-and-capacity-proof.json": "317ad32b6ac325b28ed4aa47cb15ed35b31eeb5c769e90c3674366eee0aec114",
+    "official/frb-archive.html": "b211896583b79e0baed3b8e86c77721ee4b905073326bdeadb67eeddd3618cc2",
+    "official/ip_sa.txt": "fcdec08b004f67da3d5c98f32bf5e2c067d37598c292fc5a1b0752670092df2b",
+    "official/korea-0-direct.html": "7df14c2c64c8ea817051d47fe1361ea1a2f6bcb6353a99638ddafe8bfb4fcd97",
+    "raw-snapshot-catalog.json": "3ffb0870070c81356cd281174353b9de21fc8abbc26793288b47fe1cdc6ea269",
+    "series-delta.json": "1117379a2c2b8147c56d714d387ebaa950632dc94b23efdcc2c76e8647a88321"
+  },
+  "industrialProduction": {
+    "basis": "2022=100",
+    "catalogBasis": "2017=100",
+    "code": "G006598549",
+    "observations": 1295,
+    "officialURL": "https://www.federalreserve.gov/releases/g17/Current/ipdisk/ip_sa.txt"
+  },
+  "korea": {
+    "code": "G012203163",
+    "final": "100.3",
+    "officialURL": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186545&nttSnUrl=055104141f73c4536c59a69ad7fcddda",
+    "period": "20261130",
+    "publicationDate": "2026-12-15"
+  },
+  "schema": "macro-inputs-05",
+  "seriesHashes": {
+    "broad_dollar_current": "a32e92aa10ea9fea6cc06411da33244705f3e5fbe5987b2ab54f858291625b7f",
+    "fed_target_lower": "bf83533ec6bf4689757e972fa0a796e3c76c34af498066f2f381dbee3c00900c",
+    "fed_target_upper": "6e689c83e31c1c70bb9238f3eaf35912bf8290f3113b0888e4cf171afe848535",
+    "industrial_production": "ae5c62f87feedf53ac1f9407ff06291760d9415f04b413878217b0d6c9e9af2d",
+    "industrial_production_yoy": "4d22358a23346124dd8c5e5a22f82ce587e6face01d2f76f93ad6e70efeb6817",
+    "korea_exports": "5644aca48705030ab803ee04cdebb6cc8d2f79506bd186536bc06af482b04270",
+    "reserve_rate": "8240569577fde9224a202d1bb6ba0591160a69ea95b0ae2487a5835a55e920f4"
+  },
+  "vintages": {
+    "src/data/usConsumptionData.json": "2026-12-25T02:36:19+00:00",
+    "src/data/usEmploymentData.json": "2026-12-25T02:34:38+00:00",
+    "src/data/usGdpData.json": "2026-12-25T02:34:36+00:00",
+    "src/data/usInflationData.json": "2026-12-25T02:35:10.520994+00:00",
+    "src/data/usLateModulesData.json": "2026-12-25T02:37:14+00:00"
+  }
+}

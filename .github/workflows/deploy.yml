@@ -47,10 +47,10 @@ jobs:
           VITE_CUSTOM_COMMENTS_ENABLED: "true"
           VITE_COMMENTS_API: https://macro-replay-comments.handizheng232.workers.dev
         run: npm run build
-      - name: Verify aggressive hikes and QT replay and complete publication history
+      - name: Verify nine-module data and complete publication history
         run: |
-          python -B -m unittest discover -s scripts -p 'test_aggressive_depth_release*.py' -v
-          python -B scripts/verify_aggressive_depth_release.py --legacy-tests --dist dist
+          python -B -m unittest discover -s scripts -p 'test_macro_refresh_v5.py' -v
+          python -B scripts/verify_macro_refresh_v5_publish.py --legacy-tests --dist dist
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
